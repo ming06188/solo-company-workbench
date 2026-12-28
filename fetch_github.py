@@ -18,6 +18,14 @@ TRENDING_URLS = {
     "daily": "https://github.com/trending?since=daily",
     "weekly": "https://github.com/trending?since=weekly",
 }
+# GitHub Trending main board only lists ~10-25 repos per period. Merge per-language
+# Trending boards (same "stars today / this week" ranking) to reach a stable top 30.
+LANGUAGES = [
+    "python", "javascript", "typescript", "go", "rust", "c++", "java", "shell",
+    "html", "vue", "jupyter-notebook", "c#", "php", "ruby", "swift", "kotlin",
+    "dart", "sql",
+]
+TARGET_COUNT = 30
 CACHE_FILE = os.path.join(ROOT, ".github-trending-cache.json")
 DETAIL_CACHE = os.path.join(ROOT, ".github-repo-details.json")
 TRANS_CACHE = os.path.join(ROOT, ".github-translations.json")
@@ -127,6 +135,46 @@ def parse_trending(page, period):
     return out
 
 
+def trending_sources(period):
+    """Main board first, then per-language boards with the same period ranking."""
+    sources = [("main", TRENDING_URLS[period])]
+    for lang in LANGUAGES:
+        sources.append((lang, "https://github.com/trending/" + urllib.parse.quote(lang) + "?since=" + period))
+    return sources
+
+
+def collect_period(period, limit=TARGET_COUNT, max_workers=8):
+    """Return (top_items, ok_sources, total_sources, failed_labels)."""
+    sources = trending_sources(period)
+
+    def fetch_one(src):
+        label, url = src
+        try:
+            page, _ = get(url, timeout=25)
+            return label, parse_trending(page, period), None
+        except Exception as e:
+            return label, [], str(e)
+
+    merged = {}
+    ok = 0
+    failed = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=max_workers) as ex:
+        for label, items, err in ex.map(fetch_one, sources):
+            if err:
+                failed.append(label)
+                continue
+            ok += 1
+            for item in items:
+                # Main board entry wins when a repo appears in multiple boards.
+                if item["full_name"] not in merged or label == "main":
+                    merged[item["full_name"]] = item
+    ranked = sorted(merged.values(), key=lambda x: (-x["period_stars"], -x["stars"], x["full_name"]))
+    top = ranked[:limit]
+    for i, item in enumerate(top, 1):
+        item["rank"] = i
+    return top, ok, len(sources), failed
+
+
 def load_json(path, default):
     if os.path.exists(path):
         try:
@@ -151,6 +199,8 @@ def enrich_one(full_name):
         lic = (d.get("license") or {}).get("spdx_id") or ""
         if lic == "NOASSERTION":
             lic = "自定义协议"
+        rem = headers.get("X-RateLimit-Remaining") if headers else None
+        has_quota = rem is None or int(rem) > 3
         return {
             "topics": (d.get("topics") or [])[:6],
             "homepage": (d.get("homepage") or "").strip(),
@@ -159,7 +209,11 @@ def enrich_one(full_name):
             "pushed_at": (d.get("pushed_at") or "")[:10],
             "open_issues": d.get("open_issues_count", 0),
             "archived": bool(d.get("archived")),
-        }, headers.get("X-RateLimit-Remaining") is not None and int(headers.get("X-RateLimit-Remaining")) > 3
+        }, has_quota
+    except urllib.error.HTTPError as e:
+        if e.code in (403, 429):
+            return None, False
+        return None, True
     except Exception:
         return None, True
 
@@ -196,17 +250,21 @@ def main():
     warnings = []
     result = {"collectedAt": now.isoformat(timespec="minutes"), "source": "https://github.com/trending", "daily": [], "weekly": []}
 
-    for period, url in TRENDING_URLS.items():
+    for period in ("daily", "weekly"):
+        label_cn = "日榜" if period == "daily" else "周榜"
         try:
-            page, _ = get(url, timeout=25)
-            items = parse_trending(page, period)
+            items, ok, total, failed = collect_period(period)
             if not items:
                 raise ValueError("no trending items parsed")
             result[period] = items
-            print("OK: %s trending -> %d repos" % (period, len(items)))
+            print("OK: %s trending -> %d repos (%d/%d boards)" % (period, len(items), ok, total))
+            if failed:
+                print("  skipped boards:", ", ".join(failed[:8]))
+            if len(items) < TARGET_COUNT:
+                warnings.append("%s 仅采集到 %d 个项目（目标 %d 个）" % (label_cn, len(items), TARGET_COUNT))
         except Exception as e:
             print("WARN: %s fetch failed: %s" % (period, e))
-            warnings.append("%s 榜单抓取失败" % ("日榜" if period == "daily" else "周榜"))
+            warnings.append("%s 榜单抓取失败" % label_cn)
             result[period] = cache.get(period, [])
             if not result[period]:
                 warnings.append("且无可用缓存")
@@ -217,9 +275,11 @@ def main():
             for item in result[period]:
                 repos[item["full_name"]] = item
         stale_cutoff = (now - dt.timedelta(hours=48)).isoformat()
-        # Refresh details older than 48h, or missing entirely.
-        todo = [name for name in repos
-                if name not in details or details[name].get("_cached_at", "") < stale_cutoff]
+        # Refresh details older than 48h or missing; high-gain repos go first
+        # so an unauthenticated GitHub API quota affects only lower-ranked items.
+        ordered = sorted(repos.values(), key=lambda x: -x["period_stars"])
+        todo = [x["full_name"] for x in ordered
+                if x["full_name"] not in details or details[x["full_name"]].get("_cached_at", "") < stale_cutoff]
         if todo:
             print("Enriching %d repos via GitHub API..." % len(todo))
             with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:

@@ -468,5 +468,396 @@
     "open_issues": 151,
     "archived": false,
     "_cached_at": "2026-12-28T22:30+08:00"
+  },
+  "stablyai/orca": {
+    "topics": [
+      "ade",
+      "agent-ide",
+      "ai-agents",
+      "automation",
+      "bot",
+      "claude-code"
+    ],
+    "homepage": "https://orca.dev",
+    "license": "MIT",
+    "created_at": "2026-03-17",
+    "pushed_at": "2026-12-28",
+    "open_issues": 14722,
+    "archived": false,
+    "_cached_at": "2026-12-28T23:11+08:00"
+  },
+  "ccch1mneyyy/dsh-Go": {
+    "topics": [
+      "ai-agent",
+      "android",
+      "android-app",
+      "coding-agent",
+      "deepseek",
+      "deepseek-harness"
+    ],
+    "homepage": "go.chimneys.ai",
+    "license": "AGPL-3.0",
+    "created_at": "2026-10-25",
+    "pushed_at": "2026-12-28",
+    "open_issues": 2207,
+    "archived": false,
+    "_cached_at": "2026-12-28T23:11+08:00"
+  },
+  "mattpocock/skills": {
+    "topics": [],
+    "homepage": "https://aihero.dev/skills",
+    "license": "MIT",
+    "created_at": "2026-02-03",
+    "pushed_at": "2026-12-27",
+    "open_issues": 228,
+    "archived": false,
+    "_cached_at": "2026-12-28T23:11+08:00"
+  },
+  "google-research/harness2": {
+    "topics": [],
+    "homepage": "",
+    "license": "Apache-2.0",
+    "created_at": "2026-10-06",
+    "pushed_at": "2026-11-02",
+    "open_issues": 252,
+    "archived": false,
+    "_cached_at": "2026-12-28T23:11+08:00"
+  },
+  "ruvnet/RuView": {
+    "topics": [
+      "claude",
+      "claude-code",
+      "esp32",
+      "firmware",
+      "home-assistant",
+      "home-automation"
+    ],
+    "homepage": "https://cognitum.one",
+    "license": "MIT",
+    "created_at": "2025-06-07",
+    "pushed_at": "2026-12-28",
+    "open_issues": 476,
+    "archived": false,
+    "_cached_at": "2026-12-28T23:11+08:00"
+  },
+  "Ikaleio/dubias": {
+    "topics": [],
+    "homepage": "https://lm.ikale.io",
+    "license": "MIT",
+    "created_at": "2026-09-13",
+    "pushed_at": "2026-12-27",
+    "open_issues": 13,
+    "archived": false,
+    "_cached_at": "2026-12-28T23:11+08:00"
+  },
+  "MengTo/Skills": {
+    "topics": [],
+    "homepage": "https://designcode.io",
+    "license": "MIT",
+    "created_at": "2026-02-03",
+    "pushed_at": "2026-12-21",
+    "open_issues": 25,
+    "archived": false,
+    "_cached_at": "2026-12-28T23:11+08:00"
+  },
+  "alibaba/open-code-review": {
+    "topics": [
+      "agent",
+      "agent-skills",
+      "code-review",
+      "code-review-assistant",
+      "harness",
+      "repository-level-context"
+    ],
+    "homepage": "https://open-codereview.ai",
+    "license": "Apache-2.0",
+    "created_at": "2026-05-18",
+    "pushed_at": "2026-12-28",
+    "open_issues": 346,
+    "archived": false,
+    "_cached_at": "2026-12-28T23:11+08:00"
+  },
+  "earendil-works/pi": {
+    "topics": [],
+    "homepage": "",
+    "license": "MIT",
+    "created_at": "2025-08-09",
+    "pushed_at": "2026-12-28",
+    "open_issues": 347,
+    "archived": false,
+    "_cached_at": "2026-12-28T23:11+08:00"
+  },
+  "realidkroo/Mochy-Music": {
+    "topics": [
+      "music",
+      "music-player",
+      "player",
+      "player-video",
+      "players"
+    ],
+    "homepage": "https://mochy.fun/",
+    "license": "GPL-3.0",
+    "created_at": "2026-06-15",
+    "pushed_at": "2026-12-27",
+    "open_issues": 300,
+    "archived": false,
+    "_cached_at": "2026-12-28T23:11+08:00"
+  },
+  "KnifeLemon/Filee": {
+    "topics": [
+      "audio-converter",
+      "avalonia",
+      "batch-conversion",
+      "converter",
+      "csharp",
+      "document-converter"
+    ],
+    "homepage": "https://filee.sh",
+    "license": "MIT",
+    "created_at": "2026-09-29",
+    "pushed_at": "2026-12-25",
+    "open_issues": 209,
+    "archived": false,
+    "_cached_at": "2026-12-28T23:11+08:00"
+  },
+  "shanraisshan/claude-code-best-practice": {
+    "topics": [
+      "agentic-ai",
+      "agentic-coding",
+      "agentic-engineering",
+      "agentic-workflow",
+      "ai",
+      "ai-agents"
+    ],
+    "homepage": "https://linkedin.com/in/shanraisshan",
+    "license": "MIT",
+    "created_at": "2025-10-31",
+    "pushed_at": "2026-12-28",
+    "open_issues": 87,
+    "archived": false,
+    "_cached_at": "2026-12-28T23:11+08:00"
+  },
+  "BaaRai/ARTEX": {
+    "topics": [
+      "ai",
+      "ai-agents",
+      "artex",
+      "autonomous-agents",
+      "bug-bounty",
+      "docker"
+    ],
+    "homepage": "",
+    "license": "AGPL-3.0",
+    "created_at": "2026-10-08",
+    "pushed_at": "2026-12-28",
+    "open_issues": 309,
+    "archived": false,
+    "_cached_at": "2026-12-28T23:11+08:00"
+  },
+  "anhao/ai-pose-gallery-zh": {
+    "topics": [
+      "ai-art",
+      "character-design",
+      "character-reference",
+      "character-sheet",
+      "chinese",
+      "cloudflare-pages"
+    ],
+    "homepage": "https://ai-pose-gallery.anhao.app",
+    "license": "MIT",
+    "created_at": "2026-10-27",
+    "pushed_at": "2026-12-24",
+    "open_issues": 24,
+    "archived": false,
+    "_cached_at": "2026-12-28T23:11+08:00"
+  },
+  "thesysdev/openui": {
+    "topics": [
+      "ag-ui",
+      "agent",
+      "agents",
+      "ai",
+      "generative-ui",
+      "javascript"
+    ],
+    "homepage": "https://www.openui.com",
+    "license": "MIT",
+    "created_at": "2024-12-02",
+    "pushed_at": "2026-12-28",
+    "open_issues": 335,
+    "archived": false,
+    "_cached_at": "2026-12-28T23:11+08:00"
+  },
+  "heygen-com/hyperframes": {
+    "topics": [
+      "agent-skills",
+      "ai",
+      "ai-agents",
+      "ai-video",
+      "ai-video-editor",
+      "animation"
+    ],
+    "homepage": "https://hyperframes.studio",
+    "license": "Apache-2.0",
+    "created_at": "2026-03-10",
+    "pushed_at": "2026-12-28",
+    "open_issues": 301,
+    "archived": false,
+    "_cached_at": "2026-12-28T23:11+08:00"
+  },
+  "obra/superpowers": {
+    "topics": [
+      "ai",
+      "brainstorming",
+      "coding",
+      "obra",
+      "sdlc",
+      "skills"
+    ],
+    "homepage": "",
+    "license": "MIT",
+    "created_at": "2025-10-09",
+    "pushed_at": "2026-12-25",
+    "open_issues": 255,
+    "archived": false,
+    "_cached_at": "2026-12-28T23:11+08:00"
+  },
+  "tashfeenahmed/freellmapi": {
+    "topics": [],
+    "homepage": "https://freellmapi.co",
+    "license": "MIT",
+    "created_at": "2026-04-21",
+    "pushed_at": "2026-12-28",
+    "open_issues": 89,
+    "archived": false,
+    "_cached_at": "2026-12-28T23:11+08:00"
+  },
+  "OpenBMB/VoxCPM": {
+    "topics": [
+      "audio",
+      "deeplearning",
+      "minicpm",
+      "multilingual",
+      "python",
+      "pytorch"
+    ],
+    "homepage": "https://voxcpm.com",
+    "license": "Apache-2.0",
+    "created_at": "2025-09-16",
+    "pushed_at": "2026-11-09",
+    "open_issues": 206,
+    "archived": false,
+    "_cached_at": "2026-12-28T23:11+08:00"
+  },
+  "Jakeschincariol/youtube-agent-skill": {
+    "topics": [],
+    "homepage": "",
+    "license": "MIT",
+    "created_at": "2026-09-16",
+    "pushed_at": "2026-09-16",
+    "open_issues": 187,
+    "archived": false,
+    "_cached_at": "2026-12-28T23:11+08:00"
+  },
+  "DaxPerera/after-effects-mcp": {
+    "topics": [
+      "after-effects",
+      "ai",
+      "automation",
+      "javascript",
+      "mcp",
+      "model-context-protocol"
+    ],
+    "homepage": "",
+    "license": "MIT",
+    "created_at": "2025-04-12",
+    "pushed_at": "2026-04-01",
+    "open_issues": 28,
+    "archived": false,
+    "_cached_at": "2026-12-28T23:11+08:00"
+  },
+  "Companion-Inc/feynman": {
+    "topics": [
+      "ai-agent",
+      "arxiv",
+      "cli",
+      "literature-review",
+      "pi-coding-agent",
+      "research"
+    ],
+    "homepage": "https://feynman.is",
+    "license": "MIT",
+    "created_at": "2026-03-19",
+    "pushed_at": "2026-12-28",
+    "open_issues": 6,
+    "archived": false,
+    "_cached_at": "2026-12-28T23:11+08:00"
+  },
+  "google/filament": {
+    "topics": [
+      "3d-graphics",
+      "android",
+      "gltf",
+      "gltf-viewer",
+      "graphics",
+      "metal"
+    ],
+    "homepage": "https://google.github.io/filament/",
+    "license": "Apache-2.0",
+    "created_at": "2018-08-03",
+    "pushed_at": "2026-12-23",
+    "open_issues": 247,
+    "archived": false,
+    "_cached_at": "2026-12-28T23:11+08:00"
+  },
+  "Donchitos/Claude-Code-Game-Studios": {
+    "topics": [
+      "ai-agents",
+      "ai-assisted-development",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "game-design"
+    ],
+    "homepage": "",
+    "license": "MIT",
+    "created_at": "2026-02-12",
+    "pushed_at": "2026-11-09",
+    "open_issues": 114,
+    "archived": false,
+    "_cached_at": "2026-12-28T23:11+08:00"
+  },
+  "cathrynlavery/diagram-design": {
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "data-visualization",
+      "diagrams",
+      "drawio"
+    ],
+    "homepage": "https://diagramdesign.dev",
+    "license": "MIT",
+    "created_at": "2026-04-16",
+    "pushed_at": "2026-12-26",
+    "open_issues": 39,
+    "archived": false,
+    "_cached_at": "2026-12-28T23:11+08:00"
+  },
+  "goldmansachs/gs-quant": {
+    "topics": [
+      "derivatives",
+      "goldman-sachs",
+      "gs-quant",
+      "risk-management",
+      "trading-strategies"
+    ],
+    "homepage": "https://developer.gs.com/discover/products/gs-quant/",
+    "license": "Apache-2.0",
+    "created_at": "2018-12-14",
+    "pushed_at": "2026-12-16",
+    "open_issues": 115,
+    "archived": false,
+    "_cached_at": "2026-12-28T23:11+08:00"
   }
 }
