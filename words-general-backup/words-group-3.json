@@ -1,0 +1,61 @@
+[
+  {"g":"日常起居","w":"awake","pos":"adj.","uk":"/əˈweɪk/","us":"/əˈweɪk/","cn":"醒着的","p":"stay awake","pc":"保持清醒","en":"I stayed awake too long reading last night.","zc":"昨晚看书太晚没睡。","tip":"awake 作表语形容词，不能放在名词前； waking 才可作定语。"},
+  {"g":"日常起居","w":"blanket","pos":"n.","uk":"/ˈblæŋkɪt/","us":"/ˈblæŋkɪt/","cn":"毯子","p":"wrap up in a blanket","pc":"裹上毯子","en":"I wrapped up in a blanket during the cold evening.","zc":"傍晚天冷，我裹上了毯子。","tip":"wrap up in 强调把身体裹住保暖。"},
+  {"g":"日常起居","w":"pillow","pos":"n.","uk":"/ˈpɪləʊ/","us":"/ˈpɪloʊ/","cn":"枕头","p":"fluff the pillow","pc":"拍松枕头","en":"I fluff the pillow before going to bed.","zc":"睡前我把枕头拍松。","tip":"fluff 指拍打使蓬松，很地道的卧室动作词。"},
+  {"g":"日常起居","w":"sweep","pos":"v.","uk":"/swiːp/","us":"/swiːp/","cn":"扫地；清扫","p":"sweep the floor","pc":"扫地","en":"I sweep the floor after breakfast.","zc":"早饭后我扫一下地。","tip":"过去式 swept；拖地是 mop the floor。"},
+  {"g":"日常起居","w":"errand","pos":"n.","uk":"/ˈerənd/","us":"/ˈerənd/","cn":"跑腿差事","p":"run errands","pc":"出门办杂事","en":"I run errands once in the afternoon.","zc":"我下午集中出门办一次杂事。","tip":"固定搭配 run errands，指取快递、买东西等小事。"},
+
+  {"g":"作息与健康","w":"stamina","pos":"n.","uk":"/ˈstæmɪnə/","us":"/ˈstæmɪnə/","cn":"耐力；体力","p":"build stamina","pc":"增强耐力","en":"Regular walks build stamina over time.","zc":"坚持散步能逐步增强耐力。","tip":"不可数名词，重音在首音节 STAM-i-na。"},
+  {"g":"作息与健康","w":"immunity","pos":"n.","uk":"/ɪˈmjuːnəti/","us":"/ɪˈmjuːnəti/","cn":"免疫力","p":"boost immunity","pc":"增强免疫力","en":"Enough sleep helps boost immunity.","zc":"睡眠充足有助于增强免疫力。","tip":"形容词 immune，常搭配 immune to（对…免疫）。"},
+  {"g":"作息与健康","w":"sunrise","pos":"n.","uk":"/ˈsʌnraɪz/","us":"/ˈsʌnraɪz/","cn":"日出","p":"wake up at sunrise","pc":"日出时起床","en":"Waking up at sunrise makes the morning feel longer.","zc":"日出时起床会让早晨显得更充裕。","tip":"对应 sunset（日落）；两者都不可数。"},
+  {"g":"作息与健康","w":"drowsy","pos":"adj.","uk":"/ˈdraʊzi/","us":"/ˈdraʊzi/","cn":"昏昏欲睡的","p":"feel drowsy","pc":"犯困","en":"I feel drowsy after a heavy lunch.","zc":"午饭吃太饱后我会犯困。","tip":"比 sleepy 更强调「迷糊、睁不开眼」。"},
+  {"g":"作息与健康","w":"wellness","pos":"n.","uk":"/ˈwelnəs/","us":"/ˈwelnəs/","cn":"身心健康；养生","p":"wellness routine","pc":"养生作息","en":"My wellness routine starts with a glass of water.","zc":"我的养生作息从一杯水开始。","tip":"比 health 更宽泛，涵盖作息、饮食与心理状态。"},
+
+  {"g":"饮食与购物","w":"simmer","pos":"v.","uk":"/ˈsɪmə(r)/","us":"/ˈsɪmər/","cn":"小火慢炖","p":"simmer for ten minutes","pc":"小火煮十分钟","en":"Let the soup simmer for ten minutes.","zc":"让汤小火煮十分钟。","tip":"比 boil（大火煮沸）火候小，适合煲汤。"},
+  {"g":"饮食与购物","w":"fresh","pos":"adj.","uk":"/freʃ/","us":"/freʃ/","cn":"新鲜的","p":"fresh produce","pc":"新鲜蔬果","en":"I buy fresh produce at the weekend market.","zc":"我在周末市场买新鲜蔬果。","tip":"produce 作「农产品」时读 /ˈprɒdjuːs/，重音在前。"},
+  {"g":"饮食与购物","w":"basket","pos":"n.","uk":"/ˈbɑːskɪt/","us":"/ˈbæskɪt/","cn":"篮子；购物篮","p":"a shopping basket","pc":"购物篮","en":"I carry a shopping basket for small buys.","zc":"买少量东西时我提个购物篮。","tip":"超市大推车是 cart（美）或 trolley（英）。"},
+  {"g":"饮食与购物","w":"flavor","pos":"n.","uk":"/ˈfleɪvə(r)/","us":"/ˈfleɪvər/","cn":"味道；风味","p":"a mild flavor","pc":"清淡的风味","en":"This tea has a mild, floral flavor.","zc":"这款茶有清淡的花香。","tip":"英式拼 flavour；taste 偏「尝起来的感觉」。"},
+  {"g":"饮食与购物","w":"leftovers","pos":"n.","uk":"/ˈleftəʊvəz/","us":"/ˈleftoʊvərz/","cn":"剩菜；剩余物","p":"heat up leftovers","pc":"热剩菜","en":"I heat up leftovers instead of ordering takeout.","zc":"我热剩菜吃，不点外卖。","tip":"恒用复数；「外卖」英式 takeaway、美式 takeout。"},
+
+  {"g":"出行交通","w":"boarding","pos":"n.","uk":"/ˈbɔːdɪŋ/","us":"/ˈbɔːrdɪŋ/","cn":"登机；上车","p":"boarding pass","pc":"登机牌","en":"Keep your boarding pass until you leave the plane.","zc":"下飞机前请保管好登机牌。","tip":"动词 board 指上车/上船/登机，不用 board on。"},
+  {"g":"出行交通","w":"shuttle","pos":"n.","uk":"/ˈʃʌtl/","us":"/ˈʃʌtl/","cn":"接驳车；班车","p":"take the shuttle","pc":"坐接驳车","en":"Take the shuttle from the station to the terminal.","zc":"从车站坐接驳车到航站楼。","tip":"机场、园区、酒店往返专线常用 shuttle。"},
+  {"g":"出行交通","w":"detour","pos":"n./v.","uk":"/ˈdiːtʊə(r)/","us":"/ˈdiːtʊr/","cn":"绕路；绕行","p":"take a detour","pc":"绕道走","en":"We took a detour to avoid the roadworks.","zc":"我们绕道避开施工路段。","tip":"因封路或拥堵临时绕行，不是有意兜风。"},
+  {"g":"出行交通","w":"fare","pos":"n.","uk":"/feə(r)/","us":"/fer/","cn":"车费；票价","p":"a flat fare","pc":"统一票价","en":"The metro charges a flat fare within the city.","zc":"市内地铁按统一票价收费。","tip":"与 fair（公平的）同音，靠语境区分。"},
+  {"g":"出行交通","w":"transit","pos":"n.","uk":"/ˈtrænzɪt/","us":"/ˈtrænsɪt/","cn":"公共交通；中转","p":"public transit","pc":"公共交通","en":"Public transit is cheaper than driving downtown.","zc":"进市区坐公共交通比开车便宜。","tip":"美式常说 public transit，英式常说 public transport。"},
+
+  {"g":"天气与季节","w":"sunny","pos":"adj.","uk":"/ˈsʌni/","us":"/ˈsʌni/","cn":"晴朗的","p":"a sunny morning","pc":"晴朗的早晨","en":"It is sunny but cold in Liwan today.","zc":"今天荔湾晴，但气温偏低。","tip":"sunny 强调有阳光，clear 强调无云，两者不完全等同。"},
+  {"g":"天气与季节","w":"chilly","pos":"adj.","uk":"/ˈtʃɪli/","us":"/ˈtʃɪli/","cn":"微冷的","p":"a chilly evening","pc":"微凉的傍晚","en":"Bring a jacket for the chilly evening.","zc":"傍晚偏凉，带件外套吧。","tip":"程度比 cold 轻，介于 cool 与 cold 之间。"},
+  {"g":"天气与季节","w":"downpour","pos":"n.","uk":"/ˈdaʊnpɔː(r)/","us":"/ˈdaʊnpɔːr/","cn":"倾盆大雨","p":"caught in a downpour","pc":"遇上暴雨","en":"We were caught in a downpour on the way home.","zc":"回家路上碰上了一场倾盆大雨。","tip":"雨势最强的说法之一，比 heavy rain 更形象。"},
+  {"g":"天气与季节","w":"seasonal","pos":"adj.","uk":"/ˈsiːznl/","us":"/ˈsiːznl/","cn":"季节性的","p":"seasonal allergies","pc":"季节性过敏","en":"Seasonal changes affect my sleep schedule.","zc":"季节变化会影响我的作息。","tip":"由 season 加 -al 构成，重音在首音节。"},
+  {"g":"天气与季节","w":"sunshine","pos":"n.","uk":"/ˈsʌnʃaɪn/","us":"/ˈsʌnʃaɪn/","cn":"阳光","p":"enjoy the sunshine","pc":"晒太阳","en":"I sit by the window to enjoy the sunshine.","zc":"我坐在窗边晒晒太阳。","tip":"不可数名词；「晒太阳」也可说 get some sun。"},
+
+  {"g":"职场与协作","w":"brief","pos":"n./v.","uk":"/briːf/","us":"/briːf/","cn":"简报；简要介绍","p":"a project brief","pc":"项目简报","en":"Read the project brief before the kickoff.","zc":"开工前先读一下项目简报。","tip":"作动词可说 brief sb on sth（向某人简要说明）。"},
+  {"g":"职场与协作","w":"align","pos":"v.","uk":"/əˈlaɪn/","us":"/əˈlaɪn/","cn":"对齐；达成一致","p":"align on priorities","pc":"就优先级达成一致","en":"Let's align on priorities before building.","zc":"动手前我们先对齐一下优先级。","tip":"职场高频词：align with（与…一致）、get aligned。"},
+  {"g":"职场与协作","w":"escalate","pos":"v.","uk":"/ˈeskəleɪt/","us":"/ˈeskəleɪt/","cn":"升级上报","p":"escalate an issue","pc":"上报问题","en":"Escalate the issue if it blocks delivery.","zc":"如果问题卡住了交付就上报。","tip":"名词 escalation，指把问题提交给更高层级处理。"},
+  {"g":"职场与协作","w":"onboard","pos":"v.","uk":"/ˈɒnbɔːd/","us":"/ˈɑːnbɔːrd/","cn":"带新人入职；引导上手","p":"onboard a new hire","pc":"带新人入职","en":"A short checklist helps onboard a new hire.","zc":"一份简短清单能帮助新人快速上手。","tip":"名词 onboarding 指「入职引导流程」。"},
+  {"g":"职场与协作","w":"negotiate","pos":"v.","uk":"/nɪˈɡəʊʃieɪt/","us":"/nɪˈɡoʊʃieɪt/","cn":"协商；谈判","p":"negotiate a deadline","pc":"协商截止日期","en":"I negotiated a later deadline with the client.","zc":"我和客户协商推迟了截止日期。","tip":"名词 negotiation，常用 negotiate with sb。"},
+
+  {"g":"效率与决策","w":"automate","pos":"v.","uk":"/ˈɔːtəmeɪt/","us":"/ˈɔːtəmeɪt/","cn":"使自动化","p":"automate routine tasks","pc":"让常规任务自动化","en":"Automate the backup so you never forget it.","zc":"把备份自动化，就不会再忘了。","tip":"名词 automation /ˌɔːtəˈmeɪʃn/，重音在 ma。"},
+  {"g":"效率与决策","w":"template","pos":"n.","uk":"/ˈtempleteɪt/","us":"/ˈtemplət/","cn":"模板","p":"reuse a template","pc":"复用模板","en":"I reuse a template for every weekly report.","zc":"每份周报我都复用同一个模板。","tip":"美音常弱读为 /ˈtemplət/，与「寺庙 temple」同源。"},
+  {"g":"效率与决策","w":"checklist","pos":"n.","uk":"/ˈtʃeklɪst/","us":"/ˈtʃeklɪst/","cn":"清单","p":"go through a checklist","pc":"逐项核对清单","en":"Go through the checklist before publishing.","zc":"发布前按清单逐项核对。","tip":"go through 强调逐条过一遍，比 look at 更仔细。"},
+  {"g":"效率与决策","w":"quantify","pos":"v.","uk":"/ˈkwɒntɪfaɪ/","us":"/ˈkwɑːntɪfaɪ/","cn":"量化","p":"quantify the impact","pc":"量化影响","en":"It is hard to quantify the value of sleep.","zc":"睡眠的价值很难量化。","tip":"形容词 quantitative（定量的），反义 qualitative（定性的）。"},
+  {"g":"效率与决策","w":"scope","pos":"n.","uk":"/skəʊp/","us":"/skoʊp/","cn":"范围；范畴","p":"define the scope","pc":"界定范围","en":"Define the scope before writing any code.","zc":"写代码之前先界定范围。","tip":"scope creep 指「需求不断膨胀」，项目常用词。"},
+
+  {"g":"数码与信息","w":"browser","pos":"n.","uk":"/ˈbraʊzə(r)/","us":"/ˈbraʊzər/","cn":"浏览器","p":"open a browser","pc":"打开浏览器","en":"Open the link in your phone browser.","zc":"用手机浏览器打开这个链接。","tip":"动词 browse 兼指「浏览网页」和「随便翻看」。"},
+  {"g":"数码与信息","w":"screenshot","pos":"n.","uk":"/ˈskriːnʃɒt/","us":"/ˈskriːnʃɑːt/","cn":"截图","p":"take a screenshot","pc":"截屏","en":"Take a screenshot of the receipt for your records.","zc":"把小票截图留个记录。","tip":"固定搭配 take a screenshot，不说 make a screenshot。"},
+  {"g":"数码与信息","w":"subscribe","pos":"v.","uk":"/səbˈskraɪb/","us":"/səbˈskraɪb/","cn":"订阅","p":"subscribe to a newsletter","pc":"订阅电子通讯","en":"I subscribe to two AI newsletters.","zc":"我订阅了两份 AI 电子通讯。","tip":"必须接 to：subscribe to；名词 subscription。"},
+  {"g":"数码与信息","w":"encryption","pos":"n.","uk":"/ɪnˈkrɪpʃn/","us":"/ɪnˈkrɪpʃn/","cn":"加密","p":"end-to-end encryption","pc":"端到端加密","en":"The link uses HTTPS encryption in transit.","zc":"该链接在传输中使用 HTTPS 加密。","tip":"动词 encrypt，反义 decrypt（解密）。"},
+  {"g":"数码与信息","w":"bandwidth","pos":"n.","uk":"/ˈbændwɪdθ/","us":"/ˈbændwɪdθ/","cn":"带宽","p":"low bandwidth","pc":"低带宽","en":"The page stays light on low bandwidth.","zc":"这个页面在低带宽下也很轻量。","tip":"不可数名词，网络与计算机场景高频词。"},
+
+  {"g":"情绪与社交","w":"tense","pos":"adj.","uk":"/tens/","us":"/tens/","cn":"紧张的；紧绷的","p":"a tense conversation","pc":"紧张的对话","en":"The room felt tense before the announcement.","zc":"公布消息前屋里气氛很紧张。","tip":"名词 tension；与 tight（紧的）不同，tense 偏气氛或情绪。"},
+  {"g":"情绪与社交","w":"empathy","pos":"n.","uk":"/ˈempəθi/","us":"/ˈempəθi/","cn":"共情；同理心","p":"show empathy","pc":"表达共情","en":"A short reply can still show empathy.","zc":"简短的回复也能传递共情。","tip":"注意与 sympathy（同情）区分：empathy 是设身处地。"},
+  {"g":"情绪与社交","w":"compliment","pos":"n./v.","uk":"/ˈkɒmplɪment/","us":"/ˈkɑːmplɪment/","cn":"赞美；称赞","p":"pay a compliment","pc":"表达赞美","en":"She paid me a compliment on the report.","zc":"她夸了我的报告。","tip":"别与 complement（补充物）混淆，拼法只差一个 i。"},
+  {"g":"情绪与社交","w":"awkward","pos":"adj.","uk":"/ˈɔːkwəd/","us":"/ˈɔːkwərd/","cn":"尴尬的；别扭的","p":"an awkward silence","pc":"尴尬的沉默","en":"There was an awkward pause after the question.","zc":"问题之后出现了尴尬的停顿。","tip":"美音含 /w/ 音 /ˈɔːkwərd/，英音常读 /ˈɔːkəd/。"},
+  {"g":"情绪与社交","w":"trust","pos":"n./v.","uk":"/trʌst/","us":"/trʌst/","cn":"信任","p":"build trust","pc":"建立信任","en":"Consistent delivery builds trust with clients.","zc":"稳定交付能建立客户信任。","tip":"形容词 trustworthy（值得信赖的），常用来形容人或服务。"},
+
+  {"g":"学习与成长","w":"memorize","pos":"v.","uk":"/ˈmeməraɪz/","us":"/ˈmeməraɪz/","cn":"背诵；记住","p":"memorize a phrase","pc":"记住一个短语","en":"Use the phrase in a sentence to memorize it.","zc":"把短语放进句子里用一遍，更容易记住。","tip":"英式也拼 memorise；名词 memorization。"},
+  {"g":"学习与成长","w":"flashcard","pos":"n.","uk":"/ˈflæʃkɑːd/","us":"/ˈflæʃkɑːrd/","cn":"单词卡；抽认卡","p":"review flashcards","pc":"复习单词卡","en":"I review flashcards on the metro.","zc":"我在地铁上刷单词卡。","tip":"由 flash（一闪）+ card 构成，指正反两面的记忆卡。"},
+  {"g":"学习与成长","w":"proficiency","pos":"n.","uk":"/prəˈfɪʃnsi/","us":"/prəˈfɪʃnsi/","cn":"熟练度；精通","p":"language proficiency","pc":"语言熟练度","en":"Daily practice improves language proficiency.","zc":"每天练习能提升语言熟练度。","tip":"形容词 proficient，固定搭配 proficient in English。"},
+  {"g":"学习与成长","w":"curiosity","pos":"n.","uk":"/ˌkjʊəriˈɒsəti/","us":"/ˌkjʊriˈɑːsəti/","cn":"好奇心","p":"curiosity drives learning","pc":"好奇心驱动学习","en":"Curiosity keeps daily study interesting.","zc":"好奇心让每天的学习不枯燥。","tip":"形容词 curious，重音位置从 CUrious 移到 cu-ri-OS-i-ty。"},
+  {"g":"学习与成长","w":"spaced","pos":"adj.","uk":"/speɪst/","us":"/speɪst/","cn":"间隔的","p":"spaced repetition","pc":"间隔重复","en":"Spaced repetition beats cramming for retention.","zc":"就长期记忆而言，间隔重复胜过临时突击。","tip":"spaced repetition 是二语习得中公认高效的复习法。"}
+]

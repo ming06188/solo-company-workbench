@@ -1,0 +1,61 @@
+[
+  {"g":"日常起居","w":"kettle","pos":"n.","uk":"/ˈketl/","us":"/ˈketl/","cn":"水壶；烧水壶","p":"boil the kettle","pc":"烧一壶水","en":"I boil the kettle before starting work.","zc":"开工前我先烧一壶水。","tip":"英式常说 put the kettle on（烧水），很日常。"},
+  {"g":"日常起居","w":"duvet","pos":"n.","uk":"/ˈduːveɪ/","us":"/ˈduːveɪ/","cn":"羽绒被；被褥","p":"pull up the duvet","pc":"把被子拉好","en":"I pulled up the duvet against the morning chill.","zc":"早上冷，我把被子往上拉了拉。","tip":"源自法语，读 /ˈduːveɪ/，美式也说 comforter。"},
+  {"g":"日常起居","w":"shelf","pos":"n.","uk":"/ʃelf/","us":"/ʃelf/","cn":"架子；搁板","p":"put it back on the shelf","pc":"放回架子上","en":"Put the mug back on the shelf after washing.","zc":"洗完杯子放回架子上。","tip":"复数是不规则变化 shelves，不是 shelves 的拼写需留意。"},
+  {"g":"日常起居","w":"vacuum","pos":"n./v.","uk":"/ˈvækjuːm/","us":"/ˈvækjuːm/","cn":"吸尘器；吸尘","p":"vacuum the carpet","pc":"给地毯吸尘","en":"I vacuum the carpet once a week.","zc":"我每周给地毯吸一次尘。","tip":"作动词直接接地点，不说 vacuum the dust。"},
+  {"g":"日常起居","w":"spare key","pos":"n.","uk":"/speə kiː/","us":"/sper kiː/","cn":"备用钥匙","p":"keep a spare key","pc":"留一把备用钥匙","en":"I keep a spare key with a trusted friend.","zc":"我在一位信得过的朋友那儿放了把备用钥匙。","tip":"spare 表示「备用的」，也可说 spare tire（备胎）。"},
+
+  {"g":"作息与健康","w":"pulse","pos":"n.","uk":"/pʌls/","us":"/pʌls/","cn":"脉搏","p":"check your pulse","pc":"测脉搏","en":"Check your pulse after a brisk walk.","zc":"快走之后测一下脉搏。","tip":"也可引申为「节奏」：the pulse of the city。"},
+  {"g":"作息与健康","w":"breathe","pos":"v.","uk":"/briːð/","us":"/briːð/","cn":"呼吸","p":"breathe deeply","pc":"深呼吸","en":"Breathe deeply before an important call.","zc":"重要电话前先深呼吸。","tip":"动词 breathe /briːð/，名词 breath /breθ/，尾音不同。"},
+  {"g":"作息与健康","w":"mindful","pos":"adj.","uk":"/ˈmaɪndfl/","us":"/ˈmaɪndfl/","cn":"留心的；专注当下的","p":"be mindful of","pc":"留意…","en":"Be mindful of your posture while reading.","zc":"看书时留意一下坐姿。","tip":"mindfulness（正念）是常见健康与效率概念。"},
+  {"g":"作息与健康","w":"nutrition","pos":"n.","uk":"/njuːˈtrɪʃn/","us":"/nuːˈtrɪʃn/","cn":"营养","p":"balanced nutrition","pc":"均衡营养","en":"Balanced nutrition matters more than perfect meals.","zc":"均衡营养比每顿都完美更重要。","tip":"美音 /nuː/ 无 /j/ 音；形容词 nutritional。"},
+  {"g":"作息与健康","w":"bedtime","pos":"n.","uk":"/ˈbedtaɪm/","us":"/ˈbedtaɪm/","cn":"就寝时间","p":"stick to a bedtime","pc":"固定就寝时间","en":"Sticking to a bedtime improves sleep quality.","zc":"固定就寝时间能提升睡眠质量。","tip":"stick to 表示「坚持遵守」，比 keep 更有纪律感。"},
+
+  {"g":"饮食与购物","w":"roast","pos":"v./n.","uk":"/rəʊst/","us":"/roʊst/","cn":"烘烤；烤肉","p":"roast vegetables","pc":"烤蔬菜","en":"I roast vegetables with a little olive oil.","zc":"我加一点橄榄油烤蔬菜。","tip":"烤箱烘烤用 roast，面包店烤制也用 roast/bake。"},
+  {"g":"饮食与购物","w":"slice","pos":"n./v.","uk":"/slaɪs/","us":"/slaɪs/","cn":"薄片；切成片","p":"cut into slices","pc":"切成薄片","en":"Cut the apple into thin slices for a snack.","zc":"把苹果切成薄片当零食。","tip":"a slice of bread / pizza 是常见量词搭配。"},
+  {"g":"饮食与购物","w":"bakery","pos":"n.","uk":"/ˈbeɪkəri/","us":"/ˈbeɪkəri/","cn":"面包店；烘焙坊","p":"pick up bread at the bakery","pc":"在面包店买面包","en":"I pick up fresh bread at the bakery.","zc":"我在面包店买新鲜面包。","tip":"动词 bake（烘焙）， baker（面包师）， bakery（店）。"},
+  {"g":"饮食与购物","w":"coupon","pos":"n.","uk":"/ˈkuːpɒn/","us":"/ˈkuːpɑːn/","cn":"优惠券","p":"use a coupon","pc":"使用优惠券","en":"I used a coupon on my grocery order.","zc":"买菜时我用了一张优惠券。","tip":"美音常读 /ˈkjuːpɑːn/，两种读法都正确。"},
+  {"g":"饮食与购物","w":"organic","pos":"adj.","uk":"/ɔːˈɡænɪk/","us":"/ɔːrˈɡænɪk/","cn":"有机的","p":"organic produce","pc":"有机蔬果","en":"The market sells organic produce on Saturdays.","zc":"这家市场周六有有机蔬果卖。","tip":"重音在第二音节 or-GAN-ic。"},
+
+  {"g":"出行交通","w":"map","pos":"n.","uk":"/mæp/","us":"/mæp/","cn":"地图","p":"check the map","pc":"查看地图","en":"Check the map before you change trains.","zc":"换乘前先查一下地图。","tip":"手机导航也常说 maps app 或 mapping app。"},
+  {"g":"出行交通","w":"curb","pos":"n.","uk":"/kɜːb/","us":"/kɜːrb/","cn":"路缘；人行道边缘","p":"pull up at the curb","pc":"靠边停车","en":"The taxi pulled up at the curb.","zc":"出租车在路边停了下来。","tip":"英式拼 kerb；curb 作动词还有「抑制」之意。"},
+  {"g":"出行交通","w":"taxi","pos":"n.","uk":"/ˈtæksi/","us":"/ˈtæksi/","cn":"出租车","p":"hail a taxi","pc":"招手打车","en":"I hailed a taxi outside the station.","zc":"我在车站外打了辆出租车。","tip":"hail a taxi 是「路边扬招」，网约车是 ride-hailing。"},
+  {"g":"出行交通","w":"interchange","pos":"n.","uk":"/ˈɪntətʃeɪndʒ/","us":"/ˈɪntərtʃeɪndʒ/","cn":"换乘枢纽；立交","p":"an interchange station","pc":"换乘站","en":"Transfer at the central interchange station.","zc":"在中心换乘站转车。","tip":"比简单的 transfer 更指「大型换乘节点」。"},
+  {"g":"出行交通","w":"depart","pos":"v.","uk":"/dɪˈpɑːt/","us":"/dɪˈpɑːrt/","cn":"出发；离站","p":"depart from Gate 4","pc":"从4号登机口出发","en":"The flight will depart from Gate 4 at noon.","zc":"航班中午从4号登机口起飞。","tip":"名词 departure；反义 arrive。"},
+
+  {"g":"天气与季节","w":"sleet","pos":"n.","uk":"/sliːt/","us":"/sliːt/","cn":"雨夹雪","p":"freezing sleet","pc":"冰冷的雨夹雪","en":"Freezing sleet made the pavement slippery.","zc":"冰冷的雨夹雪让人行道很滑。","tip":"与 hail（冰雹）、snow（雪）区分，sleet 是半融化的雪。"},
+  {"g":"天气与季节","w":"thunder","pos":"n.","uk":"/ˈθʌndə(r)/","us":"/ˈθʌndər/","cn":"雷；雷声","p":"a crack of thunder","pc":"一声炸雷","en":"A crack of thunder woke me up.","zc":"一声炸雷把我吵醒了。","tip":"形容词 thundery（有雷的），lightning 是闪电。"},
+  {"g":"天气与季节","w":"mild","pos":"adj.","uk":"/maɪld/","us":"/maɪld/","cn":"温和的；不严寒的","p":"a mild winter","pc":"暖冬","en":"Liwan has a surprisingly mild winter.","zc":"荔湾的冬天出人意料地温和。","tip":"形容天气指不冷不烈；形容食物指「不辣」。"},
+  {"g":"天气与季节","w":"cloudy","pos":"adj.","uk":"/ˈklaʊdi/","us":"/ˈklaʊdi/","cn":"多云的","p":"a cloudy sky","pc":"多云的天空","en":"It turned cloudy right after lunch.","zc":"午饭后天转多云了。","tip":"overcast 是厚厚一层阴云，cloudy 云量可多可少。"},
+  {"g":"天气与季节","w":"typhoon","pos":"n.","uk":"/taɪˈfuːn/","us":"/taɪˈfuːn/","cn":"台风","p":"a typhoon warning","pc":"台风预警","en":"A typhoon warning was issued for the coast.","zc":"沿海地区发布了台风预警。","tip":"西北太平洋称 typhoon，大西洋与东太平洋称 hurricane。"},
+
+  {"g":"职场与协作","w":"concise","pos":"adj.","uk":"/kənˈsaɪs/","us":"/kənˈsaɪs/","cn":"简洁的","p":"keep it concise","pc":"保持简洁","en":"Keep the status update concise and factual.","zc":"进度同步请保持简洁、基于事实。","tip":"concise 强调简明扼要，brief 强调篇幅短。"},
+  {"g":"职场与协作","w":"invoice","pos":"n./v.","uk":"/ˈɪnvɔɪs/","us":"/ˈɪnvɔɪs/","cn":"发票；开票","p":"send an invoice","pc":"开具并发送发票","en":"I send the invoice on the last day of the month.","zc":"我每月最后一天给客户开发票。","tip":"invoice 是给客户开的账单，receipt 是收款收据。"},
+  {"g":"职场与协作","w":"client","pos":"n.","uk":"/ˈklaɪənt/","us":"/ˈklaɪənt/","cn":"客户","p":"meet a client","pc":"会见客户","en":"I meet one client a week to keep it personal.","zc":"我每周见一位客户，保持亲近感。","tip":"客户群体总称 a client base；customer 偏零售消费者。"},
+  {"g":"职场与协作","w":"retainer","pos":"n.","uk":"/rɪˈteɪnə(r)/","us":"/rɪˈteɪnər/","cn":"顾问费；预付服务费","p":"a monthly retainer","pc":"月度顾问费","en":"The contract includes a monthly retainer.","zc":"合同里包含一笔月度顾问费。","tip":"与 retain（保留）同源，指预付锁定服务的费用。"},
+  {"g":"职场与协作","w":"quarterly","pos":"adj./adv.","uk":"/ˈkwɔːtəli/","us":"/ˈkwɔːrtərli/","cn":"季度的；按季度","p":"a quarterly review","pc":"季度复盘","en":"I do a quarterly review of pricing and costs.","zc":"我每季度复盘一次定价与成本。","tip":"对应 weekly / monthly / yearly，quarter 是一季度。"},
+
+  {"g":"效率与决策","w":"minimize","pos":"v.","uk":"/ˈmɪnɪmaɪz/","us":"/ˈmɪnɪmaɪz/","cn":"最小化；尽量减少","p":"minimize distractions","pc":"减少干扰","en":"Close extra tabs to minimize distractions.","zc":"关掉多余标签页以减少干扰。","tip":"反义 maximize；名词 minimum / maximal。"},
+  {"g":"效率与决策","w":"momentum","pos":"n.","uk":"/məˈmentəm/","us":"/məˈmentəm/","cn":"势头；惯性","p":"keep your momentum","pc":"保持势头","en":"Small wins keep your momentum going.","zc":"一个个小成果能让你保持推进势头。","tip":"物理上的「动量」，引申为持续推进的节奏。"},
+  {"g":"效率与决策","w":"default","pos":"n./adj.","uk":"/dɪˈfɔːlt/","us":"/dɪˈfɔːlt/","cn":"默认；默认值","p":"set as default","pc":"设为默认","en":"Set the quiet mode as default on your phone.","zc":"把手机静音模式设为默认。","tip":"by default 表示「默认情况下」，技术文档高频。"},
+  {"g":"效率与决策","w":"parallel","pos":"adj.","uk":"/ˈpærəlel/","us":"/ˈpærəlel/","cn":"并行的；平行的","p":"run tasks in parallel","pc":"并行推进任务","en":"Run research and drafting in parallel.","zc":"资料检索和起草可以并行推进。","tip":"in parallel 对应 in sequence（串行）。"},
+  {"g":"效率与决策","w":"iterate","pos":"v.","uk":"/ˈɪtəreɪt/","us":"/ˈɪtəreɪt/","cn":"迭代；反复打磨","p":"iterate on the draft","pc":"反复打磨草稿","en":"Ship a small version, then iterate on it.","zc":"先发布一个小版本，再不断迭代。","tip":"名词 iteration，产品与写作都常用 iterate on。"},
+
+  {"g":"数码与信息","w":"search","pos":"v./n.","uk":"/sɜːtʃ/","us":"/sɜːrtʃ/","cn":"搜索","p":"search the web","pc":"上网搜索","en":"I search the web for primary sources.","zc":"我上网搜索一手来源。","tip":"search for sth 强调「找」，search sth 强调「搜查某处」。"},
+  {"g":"数码与信息","w":"snippet","pos":"n.","uk":"/ˈsnɪpɪt/","us":"/ˈsnɪpɪt/","cn":"片段；摘要","p":"a code snippet","pc":"一段代码","en":"A short snippet is enough to show the idea.","zc":"一小段代码就足以说明思路。","tip":"搜索引擎结果里的摘要也叫 snippet。"},
+  {"g":"数码与信息","w":"pin","pos":"v./n.","uk":"/pɪn/","us":"/pɪn/","cn":"置顶；图钉","p":"pin a note","pc":"置顶笔记","en":"Pin the checklist so you can find it fast.","zc":"把清单置顶，方便随时找到。","tip":"手机与协作软件里「置顶」几乎都用 pin。"},
+  {"g":"数码与信息","w":"scroll","pos":"v.","uk":"/skrəʊl/","us":"/skroʊl/","cn":"滚动屏幕","p":"scroll down","pc":"向下滚动","en":"Scroll down to see the seven-day forecast.","zc":"向下滚动可以看到七天预报。","tip":"向上滚动是 scroll up，别与 swipe（滑动切换）混用。"},
+  {"g":"数码与信息","w":"beta","pos":"n./adj.","uk":"/ˈbiːtə/","us":"/ˈbiːtə/","cn":"测试版；公测","p":"a beta release","pc":"公测版本","en":"The feature is still in beta.","zc":"这个功能还在公测阶段。","tip":"in beta 是固定说法，正式版叫 stable release。"},
+
+  {"g":"情绪与社交","w":"calm","pos":"adj./v.","uk":"/kɑːm/","us":"/kɑːlm/","cn":"平静的；使平静","p":"stay calm","pc":"保持冷静","en":"Stay calm and check the facts first.","zc":"先冷静下来，把事实核对清楚。","tip":"美音含 /l/ 音 /kɑːlm/，英音常读 /kɑːm/。"},
+  {"g":"情绪与社交","w":"proud","pos":"adj.","uk":"/praʊd/","us":"/praʊd/","cn":"自豪的","p":"be proud of","pc":"为…感到骄傲","en":"I am proud of finishing my first month solo.","zc":"独立运作满一个月，我挺自豪的。","tip":"固定搭配 proud of；名词 pride。"},
+  {"g":"情绪与社交","w":"overwhelmed","pos":"adj.","uk":"/ˌəʊvəˈwelmd/","us":"/ˌoʊvərˈwelmd/","cn":"不知所措的；压力爆棚的","p":"feel overwhelmed","pc":"感到喘不过气","en":"I feel overwhelmed when everything is due at once.","zc":"所有事都挤在同一天到期时，我会觉得喘不过气。","tip":"动词 overwhelm 原意「淹没」，引申为情绪被压垮。"},
+  {"g":"情绪与社交","w":"genuine","pos":"adj.","uk":"/ˈdʒenjuɪn/","us":"/ˈdʒenjuɪn/","cn":"真诚的；真实的","p":"a genuine interest","pc":"真诚的兴趣","en":"Clients notice a genuine interest in their problem.","zc":"客户能感受到你对他们问题的真诚关注。","tip":"副词 genuinely，常用于 genuinely care / appreciate。"},
+  {"g":"情绪与社交","w":"reconcile","pos":"v.","uk":"/ˈrekənsaɪl/","us":"/ˈrekənsaɪl/","cn":"和解；调和","p":"reconcile differences","pc":"弥合分歧","en":"A short call reconciled our differences.","zc":"一通简短的电话弥合了我们的分歧。","tip":"也用于财务「对账」：reconcile accounts。"},
+
+  {"g":"学习与成长","w":"dedicate","pos":"v.","uk":"/ˈdedɪkeɪt/","us":"/ˈdedɪkeɪt/","cn":"投入；专用于","p":"dedicate an hour to reading","pc":"每天留一小时读书","en":"I dedicate the first hour to reading.","zc":"我把第一个小时专门用来读书。","tip":"dedicate time / energy to sth，to 是介词。"},
+  {"g":"学习与成长","w":"tactic","pos":"n.","uk":"/ˈtæktɪk/","us":"/ˈtæktɪk/","cn":"策略；具体做法","p":"a useful study tactic","pc":"实用的学习策略","en":"Shadowing is a useful speaking tactic.","zc":"跟读是练口语的实用做法。","tip":"tactic 是具体招数，strategy 是整体方略。"},
+  {"g":"学习与成长","w":"annotate","pos":"v.","uk":"/ˈænəteɪt/","us":"/ˈænəteɪt/","cn":"做批注","p":"annotate the text","pc":"给文章做批注","en":"Annotate the article with your own questions.","zc":"读文章时把自己的疑问批注在旁边。","tip":"名词 annotation，阅读与代码场景都常用。"},
+  {"g":"学习与成长","w":"reinforce","pos":"v.","uk":"/ˌriːɪnˈfɔːs/","us":"/ˌriːɪnˈfɔːrs/","cn":"强化；巩固","p":"reinforce what you learned","pc":"巩固所学","en":"Using a word in context reinforces memory.","zc":"在语境中使用一个词能巩固记忆。","tip":"re-（再）+ inforce（加强），比 strengthen 更偏「反复加固」。"},
+  {"g":"学习与成长","w":"plateau","pos":"n./v.","uk":"/ˈplætəʊ/","us":"/ˈplætoʊ/","cn":"平台期；停滞","p":"hit a learning plateau","pc":"遇到学习瓶颈期","en":"Hit a plateau? Change the material, not the goal.","zc":"遇到瓶颈期？换材料，别换目标。","tip":"也可指高原，读音重音在首音节。"}
+]

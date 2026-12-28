@@ -1,0 +1,61 @@
+[
+  {"g":"日常起居","w":"drawer","pos":"n.","uk":"/drɔː(r)/","us":"/drɔːr/","cn":"抽屉","p":"open a drawer","pc":"打开抽屉","en":"I keep stationery in the top drawer.","zc":"我把文具放在最上面的抽屉里。","tip":"注意与 draw（画、拉）同形，drawer 重音在首音节。"},
+  {"g":"日常起居","w":"mirror","pos":"n.","uk":"/ˈmɪrə(r)/","us":"/ˈmɪrər/","cn":"镜子","p":"check the mirror","pc":"照镜子","en":"I check the mirror before a video call.","zc":"视频通话前我会照一下镜子。","tip":"也可作动词「映出、反映」：mirrors the market。"},
+  {"g":"日常起居","w":"rinse","pos":"v.","uk":"/rɪns/","us":"/rɪns/","cn":"冲洗；漂洗","p":"rinse the cup","pc":"冲一下杯子","en":"Rinse the cup before putting it away.","zc":"杯子收起来前先冲一下。","tip":"rinse 是快速冲水，wash 更彻底，scrub 是用力刷。"},
+  {"g":"日常起居","w":"organize","pos":"v.","uk":"/ˈɔːɡənaɪz/","us":"/ˈɔːrɡənaɪz/","cn":"整理；组织","p":"organize your desk","pc":"整理桌面","en":"I organize my desk at the end of each day.","zc":"每天结束时我会整理桌面。","tip":"英式拼 organise；名词 organization。"},
+  {"g":"日常起居","w":"hallway","pos":"n.","uk":"/ˈhɔːlweɪ/","us":"/ˈhɔːlweɪ/","cn":"走廊；玄关","p":"leave keys in the hallway","pc":"把钥匙放玄关","en":"I leave my keys in the hallway by the door.","zc":"我把钥匙放在门边的玄关。","tip":"美式也常说 entryway 指入户玄关。"},
+
+  {"g":"作息与健康","w":"yawn","pos":"v./n.","uk":"/jɔːn/","us":"/jɔːn/","cn":"打哈欠","p":"yawn during a meeting","pc":"开会时打哈欠","en":"I yawned through the long afternoon meeting.","zc":"长长的下午会上我一直打哈欠。","tip":"yawn 是不及物动词，不说 yawn my mouth。"},
+  {"g":"作息与健康","w":"dehydration","pos":"n.","uk":"/ˌdiːhaɪˈdreɪʃn/","us":"/ˌdiːhaɪˈdreɪʃn/","cn":"脱水","p":"signs of dehydration","pc":"脱水征兆","en":"Dry mouth can be a sign of dehydration.","zc":"口干可能是脱水的征兆。","tip":"动词 dehydrate，形容词 dehydrated。"},
+  {"g":"作息与健康","w":"circadian","pos":"adj.","uk":"/sɜːˈkeɪdiən/","us":"/sɜːrˈkeɪdiən/","cn":"昼夜节律的","p":"circadian rhythm","pc":"生物钟","en":"Regular light exposure steadies your circadian rhythm.","zc":"规律见光能稳定你的生物钟。","tip":"circadian rhythm 是睡眠科普高频短语。"},
+  {"g":"作息与健康","w":"relax","pos":"v.","uk":"/rɪˈlæks/","us":"/rɪˈlæks/","cn":"放松","p":"relax your shoulders","pc":"放松肩膀","en":"Relax your shoulders and unclench your jaw.","zc":"放松肩膀，松开咬紧的下巴。","tip":"relax 侧重松开紧张，unwind 侧重从忙碌中缓下来。"},
+  {"g":"作息与健康","w":"alert","pos":"adj.","uk":"/əˈlɜːt/","us":"/əˈlɜːrt/","cn":"清醒机敏的","p":"feel alert","pc":"头脑清醒","en":"A short nap leaves me feeling alert.","zc":"小睡一会儿让我头脑清醒。","tip":"与第 2 组的 alarm 同源概念：alert 是警觉，alarm 是警报。"},
+
+  {"g":"饮食与购物","w":"boil","pos":"v.","uk":"/bɔɪl/","us":"/bɔɪl/","cn":"煮沸；水开","p":"boil water","pc":"烧开水","en":"Boil water for tea before the guests arrive.","zc":"客人到之前把泡茶的水烧开。","tip":"boil 是大火滚沸，simmer 是小火微沸。"},
+  {"g":"饮食与购物","w":"chop","pos":"v.","uk":"/tʃɒp/","us":"/tʃɑːp/","cn":"切碎","p":"chop onions","pc":"切洋葱","en":"I chop onions quickly with a sharp knife.","zc":"用快刀切洋葱很快。","tip":"slice 切片，dice 切丁，chop 切碎，粒度依次不同。"},
+  {"g":"饮食与购物","w":"seasoning","pos":"n.","uk":"/ˈsiːznɪŋ/","us":"/ˈsiːznɪŋ/","cn":"调味料","p":"add seasoning","pc":"加调味料","en":"Add a little seasoning to taste.","zc":"按口味加一点调味料。","tip":"由 season（给食物调味）派生，与「季节」同词。"},
+  {"g":"饮食与购物","w":"deli","pos":"n.","uk":"/ˈdeli/","us":"/ˈdeli/","cn":"熟食店","p":"grab lunch at the deli","pc":"在熟食店吃午饭","en":"I grab a quick lunch at the deli downstairs.","zc":"我在楼下熟食店随便吃个午饭。","tip":"全称 delicatessen，口语几乎都缩成 deli。"},
+  {"g":"饮食与购物","w":"bulk","pos":"n./adj.","uk":"/bʌlk/","us":"/bʌlk/","cn":"大量；散装","p":"buy in bulk","pc":"批量采购","en":"Buying staples in bulk saves money and trips.","zc":"主食类批量采购既省钱又少跑腿。","tip":"固定搭配 in bulk；bulk order 是大宗订单。"},
+
+  {"g":"出行交通","w":"station","pos":"n.","uk":"/ˈsteɪʃn/","us":"/ˈsteɪʃn/","cn":"车站","p":"get off at the station","pc":"在车站下车","en":"Get off at the third station and transfer.","zc":"在第三站下车换乘。","tip":"火车站、地铁站、客运站都用 station。"},
+  {"g":"出行交通","w":"seat","pos":"n.","uk":"/siːt/","us":"/siːt/","cn":"座位","p":"take a seat","pc":"请坐","en":"Take a seat and I will be with you shortly.","zc":"请坐，我马上就来。","tip":"take a seat 比 sit down 更礼貌、正式。"},
+  {"g":"出行交通","w":"reserve","pos":"v.","uk":"/rɪˈzɜːv/","us":"/rɪˈzɜːrv/","cn":"预订；预留","p":"reserve a seat","pc":"预订座位","en":"I reserved a window seat for the trip.","zc":"我为这趟行程订了个靠窗座位。","tip":"名词 reservation；英式也常用 book a seat。"},
+  {"g":"出行交通","w":"terminal","pos":"n.","uk":"/ˈtɜːmɪnl/","us":"/ˈtɜːrmɪnl/","cn":"航站楼；终点站","p":"Terminal 2","pc":"二号航站楼","en":"The shuttle runs between Terminal 1 and Terminal 2.","zc":"接驳车往返于一号与二号航站楼。","tip":"重音在首音节 TER-mi-nal；也指电脑终端。"},
+  {"g":"出行交通","w":"passenger","pos":"n.","uk":"/ˈpæsɪndʒə(r)/","us":"/ˈpæsɪndʒər/","cn":"乘客","p":"a passenger train","pc":"客运列车","en":"The passenger train leaves every twenty minutes.","zc":"客运列车每二十分钟发一班。","tip":"拼写中间是 en-ger，别漏掉 e。"},
+
+  {"g":"天气与季节","w":"hail","pos":"n./v.","uk":"/heɪl/","us":"/heɪl/","cn":"冰雹；下冰雹","p":"a hail storm","pc":"冰雹阵","en":"A sudden hail storm damaged the car roof.","zc":"一阵突如其来的冰雹砸坏了车顶。","tip":"与第 4 组的 sleet（雨夹雪）不同，hail 是硬冰粒。"},
+  {"g":"天气与季节","w":"mist","pos":"n.","uk":"/mɪst/","us":"/mɪst/","cn":"薄雾","p":"morning mist","pc":"晨雾","en":"Morning mist hung over the river.","zc":"河面上萦绕着晨雾。","tip":"雾由薄到厚：mist → fog → smog（雾霾）。"},
+  {"g":"天气与季节","w":"thermometer","pos":"n.","uk":"/θəˈmɒmɪtə(r)/","us":"/θərˈmɑːmɪtər/","cn":"温度计","p":"read the thermometer","pc":"看温度计","en":"Read the thermometer before deciding what to wear.","zc":"决定穿什么之前先看一眼温度计。","tip":"重音在 mo 上：ther-MOM-e-ter；开头 th 读 /θ/。"},
+  {"g":"天气与季节","w":"dry","pos":"adj.","uk":"/draɪ/","us":"/draɪ/","cn":"干燥的","p":"dry air","pc":"干燥空气","en":"Indoor heating makes the air dry in winter.","zc":"冬天室内暖气让空气很干。","tip":"「天气干燥」说 dry weather，也可指「不下雨的」。"},
+  {"g":"天气与季节","w":"season","pos":"n.","uk":"/ˈsiːzn/","us":"/ˈsiːzn/","cn":"季节","p":"the rainy season","pc":"雨季","en":"The rainy season brings humid afternoons.","zc":"雨季带来 humid 的午后。","tip":"广州常见说法：the wet season / rainy season。"},
+
+  {"g":"职场与协作","w":"deliverable","pos":"n.","uk":"/dɪˈlɪvərəbl/","us":"/dɪˈlɪvərəbl/","cn":"交付物","p":"define the deliverables","pc":"明确交付物","en":"Define the deliverables before quoting a price.","zc":"报价前先把交付物界定清楚。","tip":"合同与项目计划里高频，通常指具体可验收的成果。"},
+  {"g":"职场与协作","w":"stakeholder","pos":"n.","uk":"/ˈsteɪkhəʊldə(r)/","us":"/ˈsteɪkhoʊldər/","cn":"利益相关方","p":"align with stakeholders","pc":"与相关方对齐","en":"Keep every stakeholder informed of major changes.","zc":"重大变动要让每位相关方知情。","tip":"由 stake（ stake 利害关系）+ holder 构成。"},
+  {"g":"职场与协作","w":"contract","pos":"n.","uk":"/ˈkɒntrækt/","us":"/ˈkɑːntrækt/","cn":"合同","p":"sign a contract","pc":"签合同","en":"We signed a six-month service contract.","zc":"我们签了一份六个月的服务合同。","tip":"名词重音在前，动词 contract（收缩/签约）重音在后。"},
+  {"g":"职场与协作","w":"pitch","pos":"n./v.","uk":"/pɪtʃ/","us":"/pɪtʃ/","cn":"推介；提案陈述","p":"pitch an idea","pc":"推介一个想法","en":"I pitched the idea in three short slides.","zc":"我用三页短幻灯片推介了这个想法。","tip":"sales pitch 指「推销说辞」，不必有幻灯片。"},
+  {"g":"职场与协作","w":"agreement","pos":"n.","uk":"/əˈɡriːmənt/","us":"/əˈɡriːmənt/","cn":"协议；一致","p":"reach an agreement","pc":"达成协议","en":"We reached an agreement on the scope.","zc":"我们就范围达成了一致。","tip":"come to / reach an agreement 是固定说法。"},
+
+  {"g":"效率与决策","w":"interrupt","pos":"v.","uk":"/ˌɪntəˈrʌpt/","us":"/ˌɪntərˈrʌpt/","cn":"打断；中断","p":"avoid interruptions","pc":"避免被打断","en":"I block two hours to avoid interruptions.","zc":"我预留两小时不被打扰的时段。","tip":"名词 interruption，重音在 rup 上。"},
+  {"g":"效率与决策","w":"context","pos":"n.","uk":"/ˈkɒntekst/","us":"/ˈkɑːntekst/","cn":"语境；上下文","p":"switch context","pc":"切换上下文","en":"Switching context costs more time than you think.","zc":"切换上下文的耗时代价比想象中高。","tip":"in context 表示「结合上下文」，out of context 是「断章取义」。"},
+  {"g":"效率与决策","w":"timer","pos":"n.","uk":"/ˈtaɪmə(r)/","us":"/ˈtaɪmər/","cn":"计时器","p":"set a 25-minute timer","pc":"设个25分钟计时器","en":"Set a 25-minute timer and write without stopping.","zc":"设个25分钟计时器，中途不停笔地写。","tip":"番茄工作法常用 a 25-minute timer。"},
+  {"g":"效率与决策","w":"priority","pos":"n.","uk":"/praɪˈɒrəti/","us":"/praɪˈɔːrəti/","cn":"优先级；优先事项","p":"top priority","pc":"最高优先级","en":"Sleep is a top priority during a busy launch.","zc":"忙碌上线期间，睡眠是最高优先级。","tip":"动词 prioritize 在第 1 组；give sth top priority 很地道。"},
+  {"g":"效率与决策","w":"simplify","pos":"v.","uk":"/ˈsɪmplɪfaɪ/","us":"/ˈsɪmplɪfaɪ/","cn":"简化","p":"simplify the workflow","pc":"简化工作流","en":"Simplify the workflow before adding features.","zc":"加功能之前先把工作流简化。","tip":"形容词 simple，名词 simplicity。"},
+
+  {"g":"数码与信息","w":"link","pos":"n./v.","uk":"/lɪŋk/","us":"/lɪŋk/","cn":"链接；连接","p":"share a link","pc":"分享链接","en":"I shared the link with my team.","zc":"我把链接分享给了团队。","tip":"shareable link 指「可分享链接」，short link 是短链。"},
+  {"g":"数码与信息","w":"domain","pos":"n.","uk":"/dəˈmeɪn/","us":"/dəˈmeɪn/","cn":"域名；领域","p":"a custom domain","pc":"自定义域名","en":"A custom domain makes the site easier to remember.","zc":"自定义域名让网站更好记。","tip":"重音在第二音节 do-MAIN；也指「专业领域」。"},
+  {"g":"数码与信息","w":"firewall","pos":"n.","uk":"/ˈfaɪəwɔːl/","us":"/ˈfaɪərwɔːl/","cn":"防火墙","p":"behind a firewall","pc":"在防火墙之内","en":"The office network sits behind a firewall.","zc":"办公室网络位于防火墙之后。","tip":"复合词 fire + wall，网络安全基础词。"},
+  {"g":"数码与信息","w":"login","pos":"n./v.","uk":"/ˈlɒɡɪn/","us":"/ˈlɑːɡɪn/","cn":"登录","p":"log in to your account","pc":"登录账号","en":"Log in to your account on the new device.","zc":"在新设备上登录你的账号。","tip":"作动词短语写 log in（分开），作名词写 login。"},
+  {"g":"数码与信息","w":"tab","pos":"n.","uk":"/tæb/","us":"/tæb/","cn":"标签页","p":"open a new tab","pc":"新开标签页","en":"Open the brief in a new tab.","zc":"在新标签页里打开这份简报。","tip":"close a tab 关闭标签页；keep tabs on 另有「留意」之意。"},
+
+  {"g":"情绪与社交","w":"frustrated","pos":"adj.","uk":"/frʌˈstreɪtɪd/","us":"/ˈfrʌstreɪtɪd/","cn":"受挫的；懊恼的","p":"feel frustrated by delays","pc":"因延误感到懊恼","en":"I felt frustrated by the slow upload.","zc":"上传太慢让我挺懊恼。","tip":"动词 frustrate，名词 frustration，重音随词性变化。"},
+  {"g":"情绪与社交","w":"lonely","pos":"adj.","uk":"/ˈləʊnli/","us":"/ˈloʊnli/","cn":"孤独的","p":"feel lonely working alone","pc":"独自工作感到孤单","en":"Working from home can feel lonely sometimes.","zc":"在家办公有时会觉得孤单。","tip":"lonely 带感情色彩，alone 只陈述「独自」的状态。"},
+  {"g":"情绪与社交","w":"supportive","pos":"adj.","uk":"/səˈpɔːtɪv/","us":"/səˈpɔːrtɪv/","cn":"支持的；给力的","p":"a supportive friend","pc":"支持你的朋友","en":"A supportive community makes solo work easier.","zc":"一个互相支持的社群能让独立工作更轻松。","tip":"动词 support，重音在第二音节 sup-PORT-ive。"},
+  {"g":"情绪与社交","w":"sincere","pos":"adj.","uk":"/sɪnˈsɪə(r)/","us":"/sɪnˈsɪr/","cn":"诚恳的；真挚的","p":"a sincere apology","pc":"诚恳的道歉","en":"She gave a sincere apology for the mix-up.","zc":"她为弄混一事诚恳道歉。","tip":"副词 sincerely，邮件落款 Yours sincerely 很常见。"},
+  {"g":"情绪与社交","w":"cheerful","pos":"adj.","uk":"/ˈtʃɪəfl/","us":"/ˈtʃɪrfl/","cn":"开朗的；轻快的","p":"a cheerful tone","pc":"轻快的语气","en":"A cheerful greeting sets a friendly tone.","zc":"一句明快的问候能定下友好的基调。","tip":"cheer up 是「振作起来」，cheerful 是形容词。"},
+
+  {"g":"学习与成长","w":"absorb","pos":"v.","uk":"/əbˈzɔːb/","us":"/əbˈzɔːrb/","cn":"吸收；理解消化","p":"absorb new vocabulary","pc":"消化新词汇","en":"I need time to absorb what I read today.","zc":"我需要时间消化今天读到的内容。","tip":"名词 absorption；absorb 也指「吸水分、吸光」。"},
+  {"g":"学习与成长","w":"drill","pos":"n./v.","uk":"/drɪl/","us":"/drɪl/","cn":"反复操练；练习","p":"drill a tricky phrase","pc":"反复练一个难短语","en":"Drill the pronunciation until it feels natural.","zc":"把发音反复练到自然为止。","tip":"比 practice 更强调重复、高强度的针对性训练。"},
+  {"g":"学习与成长","w":"quiz","pos":"n./v.","uk":"/kwɪz/","us":"/kwɪz/","cn":"小测验","p":"take a quick quiz","pc":"做个小测验","en":"A quick quiz helps you spot weak words.","zc":"小测验能帮你找出薄弱单词。","tip":"比 exam / test 轻量，常指随堂或自测题。"},
+  {"g":"学习与成长","w":"summarize","pos":"v.","uk":"/ˈsʌməraɪz/","us":"/ˈsʌməraɪz/","cn":"总结；概括","p":"summarize what you read","pc":"总结所读内容","en":"Summarize the article in three sentences.","zc":"用三句话概括这篇文章。","tip":"名词 summary /ˈsʌməri/，注意重音前移。"},
+  {"g":"学习与成长","w":"exposure","pos":"n.","uk":"/ɪkˈspəʊʒə(r)/","us":"/ɪkˈspoʊʒər/","cn":"接触；暴露","p":"daily exposure to English","pc":"每天接触英语","en":"Daily exposure to English builds intuition.","zc":"每天接触英语能慢慢培养语感。","tip":"动词 expose，搭配 expose sb to sth。"}
+]

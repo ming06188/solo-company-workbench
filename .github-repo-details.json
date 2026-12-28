@@ -1,0 +1,472 @@
+{
+  "Thysrael/Horizon": {
+    "topics": [
+      "aggregator",
+      "feishu-bot",
+      "llm",
+      "mcp",
+      "news",
+      "openclaw"
+    ],
+    "homepage": "https://www.horizon1123.top",
+    "license": "MIT",
+    "created_at": "2026-02-20",
+    "pushed_at": "2026-12-27",
+    "open_issues": 45,
+    "archived": false,
+    "_cached_at": "2026-12-27T22:25+08:00"
+  },
+  "0x0funky/agent-sprite-forge": {
+    "topics": [
+      "agent-skills",
+      "antigravity",
+      "claude-code",
+      "codex",
+      "gemini",
+      "grok"
+    ],
+    "homepage": "",
+    "license": "MIT",
+    "created_at": "2026-04-23",
+    "pushed_at": "2026-12-27",
+    "open_issues": 21,
+    "archived": false,
+    "_cached_at": "2026-12-27T22:25+08:00"
+  },
+  "Panniantong/Agent-Reach": {
+    "topics": [
+      "agent-infrastructure",
+      "ai-agent",
+      "ai-search",
+      "automation",
+      "bilibili",
+      "claude-code"
+    ],
+    "homepage": "https://agent-reach.ai",
+    "license": "MIT",
+    "created_at": "2026-02-24",
+    "pushed_at": "2026-12-24",
+    "open_issues": 278,
+    "archived": false,
+    "_cached_at": "2026-12-27T22:25+08:00"
+  },
+  "sergebulaev/linkedin-skills": {
+    "topics": [
+      "agent-skill",
+      "agent-skills",
+      "ai-agents",
+      "ai-content",
+      "ai-marketing",
+      "anthropic"
+    ],
+    "homepage": "https://cccrafts.ai",
+    "license": "MIT",
+    "created_at": "2026-04-14",
+    "pushed_at": "2026-12-23",
+    "open_issues": 15,
+    "archived": false,
+    "_cached_at": "2026-12-27T22:25+08:00"
+  },
+  "google/or-tools": {
+    "topics": [
+      "combinatorial-optimization",
+      "linear-programming",
+      "operations-research",
+      "optimization",
+      "or-tools"
+    ],
+    "homepage": "https://developers.google.com/optimization/",
+    "license": "Apache-2.0",
+    "created_at": "2015-02-21",
+    "pushed_at": "2026-12-24",
+    "open_issues": 141,
+    "archived": false,
+    "_cached_at": "2026-12-27T22:25+08:00"
+  },
+  "opendatalab/MinerU": {
+    "topics": [
+      "ai4science",
+      "document-analysis",
+      "docx",
+      "extract-data",
+      "layout-analysis",
+      "ocr"
+    ],
+    "homepage": "https://opendatalab.github.io/MinerU/",
+    "license": "自定义协议",
+    "created_at": "2024-02-29",
+    "pushed_at": "2026-12-27",
+    "open_issues": 12,
+    "archived": false,
+    "_cached_at": "2026-12-27T22:25+08:00"
+  },
+  "google-gemini/demolab": {
+    "topics": [],
+    "homepage": "",
+    "license": "Apache-2.0",
+    "created_at": "2026-10-20",
+    "pushed_at": "2026-12-24",
+    "open_issues": 13,
+    "archived": false,
+    "_cached_at": "2026-12-27T22:25+08:00"
+  },
+  "openai/whisper": {
+    "topics": [],
+    "homepage": "",
+    "license": "MIT",
+    "created_at": "2022-09-16",
+    "pushed_at": "2026-08-31",
+    "open_issues": 226,
+    "archived": false,
+    "_cached_at": "2026-12-27T22:25+08:00"
+  },
+  "HeyPuter/everything": {
+    "topics": [
+      "adobe",
+      "cad",
+      "microsoft",
+      "office",
+      "photoshop",
+      "saas"
+    ],
+    "homepage": "",
+    "license": "MIT",
+    "created_at": "2026-10-13",
+    "pushed_at": "2026-12-18",
+    "open_issues": 87,
+    "archived": false,
+    "_cached_at": "2026-12-27T22:25+08:00"
+  },
+  "agegr/pi-web": {
+    "topics": [],
+    "homepage": "https://agegr.github.io/pi-web/",
+    "license": "MIT",
+    "created_at": "2026-03-22",
+    "pushed_at": "2026-12-27",
+    "open_issues": 9,
+    "archived": false,
+    "_cached_at": "2026-12-27T22:25+08:00"
+  },
+  "lusor-ai/lusor": {
+    "topics": [
+      "android",
+      "android-automation",
+      "blood",
+      "herdr-layout",
+      "herdr-mod",
+      "ios-automation"
+    ],
+    "homepage": "https://lusor.ai",
+    "license": "MIT",
+    "created_at": "2026-10-01",
+    "pushed_at": "2026-12-27",
+    "open_issues": 15,
+    "archived": false,
+    "_cached_at": "2026-12-27T22:25+08:00"
+  },
+  "NVIDIA/warp": {
+    "topics": [
+      "cuda",
+      "differentiable-programming",
+      "gpu",
+      "gpu-acceleration",
+      "nvidia",
+      "nvidia-warp"
+    ],
+    "homepage": "https://nvidia.github.io/warp/stable/",
+    "license": "Apache-2.0",
+    "created_at": "2022-03-18",
+    "pushed_at": "2026-12-22",
+    "open_issues": 671,
+    "archived": false,
+    "_cached_at": "2026-12-27T22:25+08:00"
+  },
+  "google/GNM": {
+    "topics": [
+      "3dmm",
+      "digital-human",
+      "gnm",
+      "parametric-model"
+    ],
+    "homepage": "https://google.github.io/GNM/",
+    "license": "Apache-2.0",
+    "created_at": "2026-03-23",
+    "pushed_at": "2026-12-21",
+    "open_issues": 78,
+    "archived": false,
+    "_cached_at": "2026-12-27T22:26+08:00"
+  },
+  "openhackai/OpenHack": {
+    "topics": [
+      "agents",
+      "ai",
+      "cybersecurity",
+      "hacking",
+      "llm",
+      "pentest"
+    ],
+    "homepage": "https://openhack.com",
+    "license": "AGPL-3.0",
+    "created_at": "2026-05-23",
+    "pushed_at": "2026-12-27",
+    "open_issues": 98,
+    "archived": false,
+    "_cached_at": "2026-12-27T22:26+08:00"
+  },
+  "Leonxlnx/cinetic": {
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "launch-video",
+      "motion-design",
+      "remotion"
+    ],
+    "homepage": "",
+    "license": "MIT",
+    "created_at": "2026-09-28",
+    "pushed_at": "2026-12-26",
+    "open_issues": 72,
+    "archived": false,
+    "_cached_at": "2026-12-27T22:26+08:00"
+  },
+  "deepseek-ai/3FS": {
+    "topics": [
+      "ai-infra",
+      "distributed-file-system",
+      "erasure-coding",
+      "kvcache",
+      "rdma"
+    ],
+    "homepage": "",
+    "license": "MIT",
+    "created_at": "2025-02-27",
+    "pushed_at": "2026-12-25",
+    "open_issues": 253,
+    "archived": false,
+    "_cached_at": "2026-12-27T22:26+08:00"
+  },
+  "kalil0321/reverse-api-engineer": {
+    "topics": [],
+    "homepage": "https://reverseapi.dev",
+    "license": "MIT",
+    "created_at": "2025-12-23",
+    "pushed_at": "2026-12-26",
+    "open_issues": 23,
+    "archived": false,
+    "_cached_at": "2026-12-27T22:26+08:00"
+  },
+  "fastrepl/anarlog": {
+    "topics": [
+      "ai-notetaker",
+      "byok",
+      "gpui",
+      "local-first",
+      "mcp",
+      "meeting-notes"
+    ],
+    "homepage": "https://anarlog.so",
+    "license": "MIT",
+    "created_at": "2024-12-09",
+    "pushed_at": "2026-12-27",
+    "open_issues": 31,
+    "archived": false,
+    "_cached_at": "2026-12-27T22:26+08:00"
+  },
+  "sickn33/agentic-awesome-skills": {
+    "topics": [
+      "agent-skills",
+      "agentic-skills",
+      "ai-agent-skills",
+      "ai-agents",
+      "ai-coding",
+      "ai-workflows"
+    ],
+    "homepage": "https://aaskills.tech/",
+    "license": "MIT",
+    "created_at": "2026-01-14",
+    "pushed_at": "2026-12-27",
+    "open_issues": 28,
+    "archived": false,
+    "_cached_at": "2026-12-27T22:26+08:00"
+  },
+  "HKUDS/Vibe-Trading": {
+    "topics": [
+      "ai-agent",
+      "algorithmic-trading",
+      "backtesting",
+      "fintech",
+      "llm",
+      "mcp"
+    ],
+    "homepage": "https://vibetrading.wiki/",
+    "license": "MIT",
+    "created_at": "2026-04-01",
+    "pushed_at": "2026-12-27",
+    "open_issues": 127,
+    "archived": false,
+    "_cached_at": "2026-12-27T22:26+08:00"
+  },
+  "mlflow/mlflow": {
+    "topics": [
+      "agentops",
+      "agents",
+      "ai",
+      "ai-governance",
+      "apache-spark",
+      "evaluation"
+    ],
+    "homepage": "https://mlflow.org",
+    "license": "Apache-2.0",
+    "created_at": "2018-06-05",
+    "pushed_at": "2026-12-27",
+    "open_issues": 1320,
+    "archived": false,
+    "_cached_at": "2026-12-27T22:26+08:00"
+  },
+  "hacksider/Deep-Live-Cam": {
+    "topics": [
+      "ai",
+      "ai-deep-fake",
+      "ai-face",
+      "ai-webcam",
+      "artificial-intelligence",
+      "deep-fake"
+    ],
+    "homepage": "https://deeplivecam.net/",
+    "license": "AGPL-3.0",
+    "created_at": "2023-09-24",
+    "pushed_at": "2026-12-27",
+    "open_issues": 57,
+    "archived": false,
+    "_cached_at": "2026-12-27T22:26+08:00"
+  },
+  "NVIDIA/garak": {
+    "topics": [
+      "ai",
+      "llm-evaluation",
+      "llm-security",
+      "security-scanners",
+      "vulnerability-assessment"
+    ],
+    "homepage": "https://discord.gg/uVch4puUCs",
+    "license": "Apache-2.0",
+    "created_at": "2023-05-10",
+    "pushed_at": "2026-12-22",
+    "open_issues": 768,
+    "archived": false,
+    "_cached_at": "2026-12-27T22:26+08:00"
+  },
+  "immich-app/immich": {
+    "topics": [
+      "backup-tool",
+      "flutter",
+      "google-photos",
+      "google-photos-alternative",
+      "javascript",
+      "mobile-app"
+    ],
+    "homepage": "https://immich.app",
+    "license": "AGPL-3.0",
+    "created_at": "2022-02-03",
+    "pushed_at": "2026-12-26",
+    "open_issues": 663,
+    "archived": false,
+    "_cached_at": "2026-12-27T22:26+08:00"
+  },
+  "Ray-lea/Argus": {
+    "topics": [
+      "gpui",
+      "process-manager",
+      "rust",
+      "system-monitor",
+      "task-manager",
+      "windows"
+    ],
+    "homepage": "https://argustask.com",
+    "license": "AGPL-3.0",
+    "created_at": "2026-10-12",
+    "pushed_at": "2026-12-27",
+    "open_issues": 245,
+    "archived": false,
+    "_cached_at": "2026-12-27T22:35+08:00"
+  },
+  "Jakubantalik/transitions.dev": {
+    "topics": [
+      "design",
+      "motion",
+      "motionskill",
+      "product",
+      "skill",
+      "ui-design"
+    ],
+    "homepage": "https://transitions.dev/",
+    "license": "自定义协议",
+    "created_at": "2026-04-21",
+    "pushed_at": "2026-12-27",
+    "open_issues": 25,
+    "archived": false,
+    "_cached_at": "2026-12-27T22:35+08:00"
+  },
+  "thisnick/agent-wechat": {
+    "topics": [],
+    "homepage": "https://thisnick.github.io/agent-wechat/",
+    "license": "MIT",
+    "created_at": "2026-02-01",
+    "pushed_at": "2026-12-28",
+    "open_issues": 66,
+    "archived": false,
+    "_cached_at": "2026-12-28T22:30+08:00"
+  },
+  "BitterSecurity/Decepticon": {
+    "topics": [
+      "agent",
+      "ai",
+      "ai-penetration-testing",
+      "aof",
+      "autonomous-exploit-testing",
+      "cybersecurity"
+    ],
+    "homepage": "https://decepticon.red",
+    "license": "Apache-2.0",
+    "created_at": "2025-06-06",
+    "pushed_at": "2026-12-28",
+    "open_issues": 107,
+    "archived": false,
+    "_cached_at": "2026-12-28T22:30+08:00"
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "topics": [
+      "ai-skills",
+      "antigravity",
+      "claude",
+      "claude-code",
+      "codex",
+      "command-line"
+    ],
+    "homepage": "https://www.uupm.cc/",
+    "license": "MIT",
+    "created_at": "2025-11-30",
+    "pushed_at": "2026-12-27",
+    "open_issues": 230,
+    "archived": false,
+    "_cached_at": "2026-12-28T22:30+08:00"
+  },
+  "Gamer92000/echo-dot-assist": {
+    "topics": [
+      "assist",
+      "echo-dot",
+      "esphome-api",
+      "home-assistant",
+      "music-assistant",
+      "sendspin"
+    ],
+    "homepage": "",
+    "license": "MIT",
+    "created_at": "2026-09-21",
+    "pushed_at": "2026-12-28",
+    "open_issues": 151,
+    "archived": false,
+    "_cached_at": "2026-12-28T22:30+08:00"
+  }
+}

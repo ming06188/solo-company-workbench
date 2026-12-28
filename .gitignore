@@ -1,0 +1,6 @@
+.workbuddy/
+.wbapp_*.genie
+__pycache__/
+*.pyc
+.check.js
+.harness.js

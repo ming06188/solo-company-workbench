@@ -1,0 +1,61 @@
+[
+  {"g":"日常起居","w":"routine","pos":"n.","uk":"/ruːˈtiːn/","us":"/ruːˈtiːn/","cn":"日常安排；例行公事","p":"daily routine","pc":"日常作息","en":"A short morning routine helps me start the day calmly.","zc":"早晨简短的固定流程能让我平静地开始一天。","tip":"英音重音在第二音节；habit 指长期习惯，routine 指固定流程。"},
+  {"g":"日常起居","w":"schedule","pos":"n./v.","uk":"/ˈʃedjuːl/","us":"/ˈskedʒuːl/","cn":"日程；安排","p":"on schedule","pc":"按计划进行","en":"The delivery arrived right on schedule.","zc":"快递准点送达。","tip":"英美读音差别很大，美音近似「斯凯朱尔」。"},
+  {"g":"日常起居","w":"habit","pos":"n.","uk":"/ˈhæbɪt/","us":"/ˈhæbɪt/","cn":"习惯","p":"build a habit","pc":"养成习惯","en":"It takes time to build a habit of drinking water.","zc":"养成喝水习惯需要时间。","tip":"build / form a habit 是「养成习惯」，break a habit 是「改掉习惯」。"},
+  {"g":"日常起居","w":"tidy","pos":"adj./v.","uk":"/ˈtaɪdi/","us":"/ˈtaɪdi/","cn":"整洁的；收拾","p":"tidy up","pc":"整理收拾","en":"I tidy up my desk before closing the laptop.","zc":"关电脑前我会收拾一下桌面。","tip":"tidy up 指随手整理，比 clean 更轻，不强调大扫除。"},
+  {"g":"日常起居","w":"rest","pos":"n./v.","uk":"/rest/","us":"/rest/","cn":"休息","p":"take a rest","pc":"休息一下","en":"Take a short rest after two hours of focused work.","zc":"专注工作两小时后休息一小会儿。","tip":"break 更偏工作间隙的短暂中断，rest 泛指休息恢复。"},
+
+  {"g":"作息与健康","w":"sleep","pos":"v./n.","uk":"/sliːp/","us":"/sliːp/","cn":"睡觉","p":"sleep in","pc":"睡懒觉","en":"I slept in on Sunday and felt refreshed.","zc":"周日睡了个懒觉，感觉精神恢复了。","tip":"sleep in 是「睡到晚些/赖床」，不是「在外面睡」。"},
+  {"g":"作息与健康","w":"hydrate","pos":"v.","uk":"/ˈhaɪdreɪt/","us":"/ˈhaɪdreɪt/","cn":"补水","p":"stay hydrated","pc":"保持水分充足","en":"Remember to stay hydrated in dry weather.","zc":"干燥天气记得补水。","tip":"比 drink water 更强调维持身体水分，常见于健康提醒。"},
+  {"g":"作息与健康","w":"exercise","pos":"n./v.","uk":"/ˈeksəsaɪz/","us":"/ˈeksərsaɪz/","cn":"锻炼；运动","p":"get some exercise","pc":"做点运动","en":"A twenty-minute walk is enough exercise for today.","zc":"散步二十分钟就够今天的运动量了。","tip":"表示「运动」时不可数，用 some exercise；表示「练习题」时可数。"},
+  {"g":"作息与健康","w":"recover","pos":"v.","uk":"/rɪˈkʌvə(r)/","us":"/rɪˈkʌvər/","cn":"恢复","p":"recover from","pc":"从…中恢复","en":"It took a week to recover from the flu.","zc":"花了一周才从流感中恢复。","tip":"固定搭配 recover from，不直接接宾语。"},
+  {"g":"作息与健康","w":"energy","pos":"n.","uk":"/ˈenədʒi/","us":"/ˈenədʒi/","cn":"精力；能量","p":"energy level","pc":"精力状态","en":"My energy level drops after lunch.","zc":"午饭后我的精力会下降。","tip":"说「没精神」用 low energy，比 tired 更中性。"},
+
+  {"g":"饮食与购物","w":"ingredient","pos":"n.","uk":"/ɪnˈɡriːdiənt/","us":"/ɪnˈɡriːdiənt/","cn":"食材；成分","p":"key ingredient","pc":"关键食材","en":"Fresh garlic is the key ingredient in this dish.","zc":"新鲜大蒜是这道菜的关键食材。","tip":"拼写 in-gre-di-ent，重音在第二音节。"},
+  {"g":"饮食与购物","w":"recipe","pos":"n.","uk":"/ˈresəpi/","us":"/ˈresəpi/","cn":"食谱；做法","p":"follow a recipe","pc":"照着食谱做","en":"I followed a simple recipe for dinner.","zc":"我照着一份简单的食谱做了晚饭。","tip":"读 /ˈresəpi/，不要读成 /ˈresɪpi/。"},
+  {"g":"饮食与购物","w":"order","pos":"v./n.","uk":"/ˈɔːdə(r)/","us":"/ˈɔːrdər/","cn":"点餐；订购","p":"place an order","pc":"下单","en":"I placed an order for coffee before the meeting.","zc":"开会前我下单了一杯咖啡。","tip":"place an order 比单用 order 更正式，常用于电商和餐厅。"},
+  {"g":"饮食与购物","w":"receipt","pos":"n.","uk":"/rɪˈsiːt/","us":"/rɪˈsiːt/","cn":"收据；小票","p":"keep the receipt","pc":"保留小票","en":"Keep the receipt in case you need a refund.","zc":"保留小票，以防需要退款。","tip":"字母 p 不发音，读 /rɪˈsiːt/。"},
+  {"g":"饮食与购物","w":"discount","pos":"n.","uk":"/ˈdɪskaʊnt/","us":"/ˈdɪskaʊnt/","cn":"折扣","p":"get a discount","pc":"获得折扣","en":"Members get a ten percent discount.","zc":"会员可享九折优惠。","tip":"名词重音在前，动词 discount（打折）重音在后。"},
+
+  {"g":"出行交通","w":"commute","pos":"v./n.","uk":"/kəˈmjuːt/","us":"/kəˈmjuːt/","cn":"通勤","p":"commute to work","pc":"通勤上班","en":"I commute to work by metro every day.","zc":"我每天坐地铁通勤上班。","tip":"作名词可说 a long commute（通勤时间长）。"},
+  {"g":"出行交通","w":"destination","pos":"n.","uk":"/ˌdestɪˈneɪʃn/","us":"/ˌdestɪˈneɪʃn/","cn":"目的地","p":"reach the destination","pc":"到达目的地","en":"The train reached its destination on time.","zc":"列车准点到达目的地。","tip":"重音在 na 上：des-ti-NA-tion。"},
+  {"g":"出行交通","w":"transfer","pos":"v./n.","uk":"/trænsˈfɜː(r)/","us":"/trænsˈfɜːr/","cn":"换乘；转移","p":"transfer to","pc":"换乘到","en":"Transfer to Line 2 at the next station.","zc":"下一站换乘 2 号线。","tip":"地铁换乘用 transfer to，英式口语也说 change to。"},
+  {"g":"出行交通","w":"luggage","pos":"n.","uk":"/ˈlʌɡɪdʒ/","us":"/ˈlʌɡɪdʒ/","cn":"行李","p":"carry-on luggage","pc":"随身行李","en":"She only brought carry-on luggage.","zc":"她只带了随身行李。","tip":"不可数名词，不说 luggages；一件行李说 a piece of luggage。"},
+  {"g":"出行交通","w":"delay","pos":"n./v.","uk":"/dɪˈleɪ/","us":"/dɪˈleɪ/","cn":"延误；推迟","p":"a two-hour delay","pc":"延误两小时","en":"The flight had a two-hour delay.","zc":"航班延误了两小时。","tip":"名词与动词同形，延误原因可说 due to weather。"},
+
+  {"g":"天气与季节","w":"forecast","pos":"n./v.","uk":"/ˈfɔːkɑːst/","us":"/ˈfɔːrkæst/","cn":"预报","p":"weather forecast","pc":"天气预报","en":"The weather forecast says it may rain tonight.","zc":"天气预报说今晚可能下雨。","tip":"过去式与过去分词可用 forecast 或 forecasted。"},
+  {"g":"天气与季节","w":"humid","pos":"adj.","uk":"/ˈhjuːmɪd/","us":"/ˈhjuːmɪd/","cn":"潮湿闷热的","p":"humid weather","pc":"潮湿天气","en":"Liwan feels humid even in winter.","zc":"荔湾即便冬天也有些潮湿。","tip":"humid 强调「湿闷」，damp 偏「微潮、阴湿」。"},
+  {"g":"天气与季节","w":"breeze","pos":"n.","uk":"/briːz/","us":"/briːz/","cn":"微风","p":"a cool breeze","pc":"一阵凉风","en":"A cool breeze came off the river.","zc":"河面吹来一阵凉风。","tip":"比 wind 柔和，多用于舒适宜人的语境。"},
+  {"g":"天气与季节","w":"shower","pos":"n.","uk":"/ˈʃaʊə(r)/","us":"/ˈʃaʊər/","cn":"阵雨；淋浴","p":"a light shower","pc":"小阵雨","en":"There may be a light shower in the afternoon.","zc":"下午可能有小阵雨。","tip":"a light shower 是小阵雨，heavy shower 是急阵雨。"},
+  {"g":"天气与季节","w":"temperature","pos":"n.","uk":"/ˈtemprətʃə(r)/","us":"/ˈtemprətʃər/","cn":"温度","p":"drop in temperature","pc":"降温","en":"There will be a sharp drop in temperature tomorrow.","zc":"明天会明显降温。","tip":"气温高低用 high / low temperature，不用 big / small。"},
+
+  {"g":"职场与协作","w":"deadline","pos":"n.","uk":"/ˈdedlaɪn/","us":"/ˈdedlaɪn/","cn":"截止日期","p":"meet a deadline","pc":"赶上截止日期","en":"We worked late to meet the deadline.","zc":"我们加班赶上了截止日期。","tip":"错过用 miss a deadline，提前完成用 beat the deadline。"},
+  {"g":"职场与协作","w":"agenda","pos":"n.","uk":"/əˈdʒendə/","us":"/əˈdʒendə/","cn":"议程","p":"on the agenda","pc":"在议程上","en":"Budget review is on the agenda.","zc":"预算评审在议程之列。","tip":"agenda 是议程，calendar 才是日历。"},
+  {"g":"职场与协作","w":"task","pos":"n.","uk":"/tɑːsk/","us":"/tæsk/","cn":"任务","p":"complete a task","pc":"完成任务","en":"Break a big task into three small steps.","zc":"把大任务拆成三个小步骤。","tip":"美音 /tæsk/、英音 /tɑːsk/，差别明显。"},
+  {"g":"职场与协作","w":"colleague","pos":"n.","uk":"/ˈkɒliːɡ/","us":"/ˈkɑːliːɡ/","cn":"同事","p":"work with a colleague","pc":"与同事协作","en":"I discussed the draft with a colleague.","zc":"我和一位同事讨论了草稿。","tip":"拼写 col-league，注意中间是 eau。"},
+  {"g":"职场与协作","w":"feedback","pos":"n.","uk":"/ˈfiːdbæk/","us":"/ˈfiːdbæk/","cn":"反馈","p":"give feedback","pc":"给出反馈","en":"Could you give me feedback on this draft?","zc":"你能给这份草稿提点反馈吗？","tip":"不可数名词，不说 feedbacks。"},
+
+  {"g":"效率与决策","w":"prioritize","pos":"v.","uk":"/praɪˈɒrətaɪz/","us":"/praɪˈɔːrətaɪz/","cn":"排定优先级","p":"prioritize tasks","pc":"排定任务优先级","en":"Prioritize the three tasks that matter most.","zc":"优先处理最重要的三项任务。","tip":"名词 priority 为 /praɪˈɒrəti/（英）或 /praɪˈɔːrəti/（美）。"},
+  {"g":"效率与决策","w":"efficient","pos":"adj.","uk":"/ɪˈfɪʃnt/","us":"/ɪˈfɪʃnt/","cn":"高效的","p":"an efficient process","pc":"高效流程","en":"A checklist makes the workflow more efficient.","zc":"清单让流程更高效。","tip":"efficient 指省时省力，effective 指有效达成目标，别混用。"},
+  {"g":"效率与决策","w":"focus","pos":"v./n.","uk":"/ˈfəʊkəs/","us":"/ˈfoʊkəs/","cn":"专注；焦点","p":"focus on","pc":"专注于","en":"Turn off notifications to focus on writing.","zc":"关掉通知以专注写作。","tip":"固定搭配 focus on，不说 focus at。"},
+  {"g":"效率与决策","w":"confirm","pos":"v.","uk":"/kənˈfɜːm/","us":"/kənˈfɜːrm/","cn":"确认","p":"confirm details","pc":"确认细节","en":"Please confirm the meeting time by email.","zc":"请通过邮件确认会议时间。","tip":"名词 confirmation，常用于订单与预约。"},
+  {"g":"效率与决策","w":"follow-up","pos":"n.","uk":"/ˈfɒləʊ ʌp/","us":"/ˈfɑːloʊ ʌp/","cn":"跟进","p":"send a follow-up","pc":"发跟进消息","en":"I sent a short follow-up after the call.","zc":"通话后我发了一条简短的跟进消息。","tip":"作动词写 follow up（分开），作名词可加连字符。"},
+
+  {"g":"数码与信息","w":"download","pos":"v.","uk":"/ˌdaʊnˈləʊd/","us":"/ˌdaʊnˈloʊd/","cn":"下载","p":"download an app","pc":"下载应用","en":"Download the app before your trip.","zc":"出行前把这个应用下载好。","tip":"动词重音在后，名词重音在前 /ˈdaʊnləʊd/。"},
+  {"g":"数码与信息","w":"backup","pos":"n.","uk":"/ˈbækʌp/","us":"/ˈbækʌp/","cn":"备份","p":"make a backup","pc":"做备份","en":"Make a backup of your notes every week.","zc":"每周给笔记做一次备份。","tip":"动词写 back up（分开）：back up your files。"},
+  {"g":"数码与信息","w":"password","pos":"n.","uk":"/ˈpɑːswɜːd/","us":"/ˈpæswɜːrd/","cn":"密码","p":"reset a password","pc":"重置密码","en":"I had to reset my password again.","zc":"我又得重置一次密码。","tip":"pass 在此读 /pɑː/ 或 /pæ/，不读 /pɑːs/。"},
+  {"g":"数码与信息","w":"notification","pos":"n.","uk":"/ˌnəʊtɪfɪˈkeɪʃn/","us":"/ˌnoʊtɪfɪˈkeɪʃn/","cn":"通知","p":"turn off notifications","pc":"关闭通知","en":"Turn off notifications during deep work.","zc":"深度工作时关闭通知。","tip":"重音在 ca 上，动词是 notify /ˈnəʊtɪfaɪ/。"},
+  {"g":"数码与信息","w":"update","pos":"v./n.","uk":"/ˌʌpˈdeɪt/","us":"/ˌʌpˈdeɪt/","cn":"更新","p":"update software","pc":"更新软件","en":"Update the software before the trip.","zc":"出行前更新软件。","tip":"动词重音在后，名词重音常前置 /ˈʌpdeɪt/。"},
+
+  {"g":"情绪与社交","w":"grateful","pos":"adj.","uk":"/ˈɡreɪtfl/","us":"/ˈɡreɪtfl/","cn":"感激的","p":"be grateful for","pc":"感谢…","en":"I am grateful for a quiet morning.","zc":"我很珍惜一个安静的早晨。","tip":"grateful for + 事物，grateful to + 人。"},
+  {"g":"情绪与社交","w":"anxious","pos":"adj.","uk":"/ˈæŋkʃəs/","us":"/ˈæŋkʃəs/","cn":"焦虑的","p":"feel anxious about","pc":"对…感到焦虑","en":"She felt anxious about the deadline.","zc":"她对截止日期感到焦虑。","tip":"名词 anxiety /æŋˈzaɪəti/，重音移动到 zai。"},
+  {"g":"情绪与社交","w":"encourage","pos":"v.","uk":"/ɪnˈkʌrɪdʒ/","us":"/ɪnˈkɜːrɪdʒ/","cn":"鼓励","p":"encourage sb to do","pc":"鼓励某人做","en":"My friend encouraged me to keep writing.","zc":"朋友鼓励我继续写下去。","tip":"标准是 encourage sb to do，不用 encourage sb doing。"},
+  {"g":"情绪与社交","w":"apologize","pos":"v.","uk":"/əˈpɒlədʒaɪz/","us":"/əˈpɑːlədʒaɪz/","cn":"道歉","p":"apologize for","pc":"为…道歉","en":"He apologized for the late reply.","zc":"他为回复迟了而道歉。","tip":"英式拼 apologise；for + 事，to + 人。"},
+  {"g":"情绪与社交","w":"invite","pos":"v.","uk":"/ɪnˈvaɪt/","us":"/ɪnˈvaɪt/","cn":"邀请","p":"invite sb to","pc":"邀请某人参加","en":"They invited me to dinner on Sunday.","zc":"他们邀请我周日吃晚饭。","tip":"名词 invitation /ˌɪnvɪˈteɪʃn/，重音在 ta。"},
+
+  {"g":"学习与成长","w":"review","pos":"v./n.","uk":"/rɪˈvjuː/","us":"/rɪˈvjuː/","cn":"复习；回顾","p":"review notes","pc":"复习笔记","en":"Review your notes before going to bed.","zc":"睡前复习一下笔记。","tip":"既可用于复习功课，也可用于产品评测。"},
+  {"g":"学习与成长","w":"improve","pos":"v.","uk":"/ɪmˈpruːv/","us":"/ɪmˈpruːv/","cn":"改善；提高","p":"improve on","pc":"在…上改进","en":"We improved on last year's design.","zc":"我们在去年的设计上做了改进。","tip":"及物时直接接宾语：improve your English。"},
+  {"g":"学习与成长","w":"curious","pos":"adj.","uk":"/ˈkjʊəriəs/","us":"/ˈkjʊriəs/","cn":"好奇的","p":"be curious about","pc":"对…好奇","en":"Stay curious about how things work.","zc":"对事物的运作方式保持好奇。","tip":"名词 curiosity 为 /ˌkjʊəriˈɒsəti/（英）或 /ˌkjʊriˈɑːsəti/（美）。"},
+  {"g":"学习与成长","w":"persistent","pos":"adj.","uk":"/pəˈsɪstənt/","us":"/pərˈsɪstənt/","cn":"坚持不懈的","p":"stay persistent","pc":"保持坚持","en":"Stay persistent even when progress is slow.","zc":"哪怕进展缓慢也别放弃。","tip":"动词 persist /pəˈsɪst/，名词 persistence。"},
+  {"g":"学习与成长","w":"progress","pos":"n./v.","uk":"/ˈprəʊɡres/","us":"/ˈprɑːɡres/","cn":"进步；进展","p":"make progress","pc":"取得进展","en":"Small daily steps make real progress.","zc":"每天的小步行动带来实实在在的进步。","tip":"不可数名词，不说 progresses；动词重音在后 /prəˈɡres/。"}
+]

@@ -1,0 +1,61 @@
+[
+  {"g":"日常起居","w":"put away","pos":"phr.","uk":"/pʊt əˈweɪ/","us":"/pʊt əˈweɪ/","cn":"收起来；放好","p":"put away the dishes","pc":"收好碗筷","en":"I put away the dishes right after dinner.","zc":"晚饭后我立刻把碗筷收好。","tip":"put away 强调「归位收纳」，反义是 take out。"},
+  {"g":"日常起居","w":"hang","pos":"v.","uk":"/hæŋ/","us":"/hæŋ/","cn":"悬挂；晾晒","p":"hang your coat","pc":"挂外套","en":"Hang your coat by the door.","zc":"把外套挂在门边。","tip":"过去式 hung；「绞死」才用 hanged，日常几乎只用 hung。"},
+  {"g":"日常起居","w":"water","pos":"v.","uk":"/ˈwɔːtə(r)/","us":"/ˈwɔːtər/","cn":"浇水","p":"water the plants","pc":"给植物浇水","en":"I water the plants on Sunday mornings.","zc":"我周日早上给植物浇水。","tip":"作动词直接接植物，不说 water to the plants。"},
+  {"g":"日常起居","w":"mailbox","pos":"n.","uk":"/ˈmeɪlbɒks/","us":"/ˈmeɪlbɑːks/","cn":"信箱；邮箱","p":"check the mailbox","pc":"查看信箱","en":"I check the mailbox when I get home.","zc":"回家时我会顺手看看信箱。","tip":"美式 mailbox，英式常称 letter box 或 post box。"},
+  {"g":"日常起居","w":"switch","pos":"v./n.","uk":"/swɪtʃ/","us":"/swɪtʃ/","cn":"切换；开关","p":"switch off the lights","pc":"关灯","en":"Switch off the lights before leaving the room.","zc":"离开房间前把灯关掉。","tip":"switch off / on 英式常用；美式多用 turn off / on。"},
+
+  {"g":"作息与健康","w":"fatigue","pos":"n.","uk":"/fəˈtiːɡ/","us":"/fəˈtiːɡ/","cn":"疲劳；倦怠","p":"mental fatigue","pc":"脑力疲劳","en":"Short breaks prevent mental fatigue.","zc":"短暂休息能预防脑力疲劳。","tip":"比 tiredness 更正式，常见于健康与效率文章。"},
+  {"g":"作息与健康","w":"sip","pos":"v./n.","uk":"/sɪp/","us":"/sɪp/","cn":"小口喝","p":"sip water slowly","pc":"慢慢小口喝水","en":"Sip water throughout the day instead of chugging it.","zc":"全天小口喝水，别一次猛灌。","tip":"sip 是小口啜饮，chug 是一口气灌下。"},
+  {"g":"作息与健康","w":"rhythm","pos":"n.","uk":"/ˈrɪðəm/","us":"/ˈrɪðəm/","cn":"节奏；韵律","p":"a steady sleep rhythm","pc":"稳定的睡眠节奏","en":"A steady sleep rhythm is better than occasional long nights.","zc":"稳定的睡眠节奏胜过偶尔补觉。","tip":"字母 rh 开头，读 /r/，h 不发音。"},
+  {"g":"作息与健康","w":"recharge","pos":"v.","uk":"/ˌriːˈtʃɑːdʒ/","us":"/ˌriːˈtʃɑːrdʒ/","cn":"恢复精力；充电","p":"recharge over the weekend","pc":"周末恢复精力","en":"I take Sunday afternoon off to recharge.","zc":"周日下午我留空来恢复精力。","tip":"既可指给设备充电，也可指人恢复状态。"},
+  {"g":"作息与健康","w":"unwind","pos":"v.","uk":"/ʌnˈwaɪnd/","us":"/ʌnˈwaɪnd/","cn":"放松；解压","p":"unwind after work","pc":"下班后放松","en":"A short walk helps me unwind after work.","zc":"散步一小会儿能帮我下班后放松下来。","tip":"过去式 unwound；比 relax 更强调「从绷紧到松开」。"},
+
+  {"g":"饮食与购物","w":"grill","pos":"v./n.","uk":"/ɡrɪl/","us":"/ɡrɪl/","cn":"炙烤；烤架","p":"grill fish","pc":"烤鱼","en":"I grill fish with lemon and herbs.","zc":"我用柠檬和香草烤鱼。","tip":"grill 用烤架直火，roast 放烤箱慢烤。"},
+  {"g":"饮食与购物","w":"stir","pos":"v.","uk":"/stɜː(r)/","us":"/stɜːr/","cn":"搅拌","p":"stir the soup","pc":"搅动汤","en":"Stir the soup gently so it does not boil over.","zc":"轻轻搅动汤，别让它溢出来。","tip":"过去式 stirred，双写 r；stir-fry 是「炒菜」。"},
+  {"g":"饮食与购物","w":"dairy","pos":"n./adj.","uk":"/ˈdeəri/","us":"/ˈderi/","cn":"乳制品；乳品的","p":"dairy products","pc":"乳制品","en":"I keep dairy products on the middle shelf.","zc":"我把乳制品放在冰箱中层。","tip":"美音 /ˈderi/ 与「日记 diary」读音不同，注意区分。"},
+  {"g":"饮食与购物","w":"bargain","pos":"n./v.","uk":"/ˈbɑːɡən/","us":"/ˈbɑːrɡən/","cn":"便宜货；讨价还价","p":"a real bargain","pc":"真划算","en":"This jacket was a real bargain.","zc":"这件夹克买得真划算。","tip":"bargain for 还可表示「预料到」，如 more than I bargained for。"},
+  {"g":"饮食与购物","w":"cart","pos":"n.","uk":"/kɑːt/","us":"/kɑːrt/","cn":"购物车；手推车","p":"a shopping cart","pc":"购物车","en":"I left the cart by the checkout.","zc":"我把购物车落在收银台旁了。","tip":"美式 shopping cart，英式 shopping trolley。"},
+
+  {"g":"出行交通","w":"metro","pos":"n.","uk":"/ˈmetrəʊ/","us":"/ˈmetroʊ/","cn":"地铁","p":"take the metro","pc":"坐地铁","en":"I take the metro to avoid rush-hour traffic.","zc":"我坐地铁避开高峰期拥堵。","tip":"广州也说 subway；国际标识通常写 Metro。"},
+  {"g":"出行交通","w":"bridge","pos":"n.","uk":"/brɪdʒ/","us":"/brɪdʒ/","cn":"桥","p":"cross the bridge","pc":"过桥","en":"Cross the bridge and turn left at the corner.","zc":"过桥后在拐角左转。","tip":"cross 是「穿过」，across 是介词：walk across the bridge。"},
+  {"g":"出行交通","w":"aisle","pos":"n.","uk":"/aɪl/","us":"/aɪl/","cn":"过道；通道","p":"an aisle seat","pc":"靠过道座位","en":"I prefer an aisle seat on long flights.","zc":"长途飞行我更喜欢靠过道的座位。","tip":"字母 s 不发音，读 /aɪl/，与 isle（岛）同音。"},
+  {"g":"出行交通","w":"express","pos":"adj./n.","uk":"/ɪkˈspres/","us":"/ɪkˈspres/","cn":"特快的；快车","p":"an express train","pc":"特快列车","en":"The express train skips four small stations.","zc":"这趟特快跳过四个小站。","tip":"反义 local train（慢车/各站停靠）。"},
+  {"g":"出行交通","w":"parking","pos":"n.","uk":"/ˈpɑːkɪŋ/","us":"/ˈpɑːrkɪŋ/","cn":"停车；停车位","p":"parking space","pc":"停车位","en":"Finding a parking space downtown takes time.","zc":"在市中心找停车位要花点时间。","tip":"parking lot（美）= car park（英）停车场。"},
+
+  {"g":"天气与季节","w":"gust","pos":"n.","uk":"/ɡʌst/","us":"/ɡʌst/","cn":"一阵强风","p":"a gust of wind","pc":"一阵大风","en":"A gust of wind slammed the balcony door.","zc":"一阵大风把阳台门砰地关上了。","tip":"breeze 是微风，gust 是突然的短时强风。"},
+  {"g":"天气与季节","w":"dew","pos":"n.","uk":"/djuː/","us":"/duː/","cn":"露水","p":"morning dew","pc":"晨露","en":"Morning dew covered the grass.","zc":"草地上覆着晨露。","tip":"美音 /duː/ 与 due 同音；dew point 是气象「露点」。"},
+  {"g":"天气与季节","w":"freeze","pos":"v.","uk":"/friːz/","us":"/friːz/","cn":"结冰；冻住","p":"the river froze","pc":"河面结冰了","en":"The river froze during the cold snap.","zc":"寒潮期间河面结了冰。","tip":"过去式 froze，过去分词 frozen；freezing 是「极冷的」。"},
+  {"g":"天气与季节","w":"warm","pos":"adj.","uk":"/wɔːm/","us":"/wɔːrm/","cn":"温暖的","p":"a warm jacket","pc":"保暖外套","en":"A warm jacket is enough for Liwan in winter.","zc":"冬天在荔湾一件保暖外套就够了。","tip":"warm 是舒适的温度，hot 是热；keep warm 是「保暖」。"},
+  {"g":"天气与季节","w":"climate","pos":"n.","uk":"/ˈklaɪmət/","us":"/ˈklaɪmət/","cn":"气候","p":"a mild climate","pc":"温和气候","en":"Guangzhou has a subtropical climate.","zc":"广州属于亚热带气候。","tip":"climate 是长期气候，weather 是当天天气，别混用。"},
+
+  {"g":"职场与协作","w":"status","pos":"n.","uk":"/ˈsteɪtəs/","us":"/ˈsteɪtəs/","cn":"状态；进展","p":"a status update","pc":"进度同步","en":"I send a short status update every Friday.","zc":"我每周五发一条简短的进度同步。","tip":"重音在首音节；-status 结尾的词重音多在前。"},
+  {"g":"职场与协作","w":"budget","pos":"n./v.","uk":"/ˈbʌdʒɪt/","us":"/ˈbʌdʒɪt/","cn":"预算","p":"stay within budget","pc":"不超预算","en":"We finished the project within budget.","zc":"我们在预算内完成了项目。","tip":"on a tight budget 是「预算紧张」，over budget 是「超支」。"},
+  {"g":"职场与协作","w":"capacity","pos":"n.","uk":"/kəˈpæsəti/","us":"/kəˈpæsəti/","cn":"容量；承载能力","p":"limited capacity","pc":"产能有限","en":"A solo founder has limited capacity for meetings.","zc":"一人公司能承接的会议量有限。","tip":"重音在 pa 上：ca-PAC-i-ty；at capacity 是「满负荷」。"},
+  {"g":"职场与协作","w":"margin","pos":"n.","uk":"/ˈmɑːdʒɪn/","us":"/ˈmɑːrdʒɪn/","cn":"利润率；余地","p":"a slim margin","pc":"微薄利润","en":"Rising costs squeezed our profit margin.","zc":"成本上涨压缩了我们的利润率。","tip":"也可指页面「页边距」或「安全余量」。"},
+  {"g":"职场与协作","w":"retro","pos":"n.","uk":"/ˈretrəʊ/","us":"/ˈretroʊ/","cn":"复盘会","p":"a weekly retro","pc":"每周复盘","en":"Our weekly retro takes fifteen minutes.","zc":"我们的每周复盘只开十五分钟。","tip":"retrospective 的简称，敏捷团队常用词。"},
+
+  {"g":"效率与决策","w":"distraction","pos":"n.","uk":"/dɪˈstrækʃn/","us":"/dɪˈstrækʃn/","cn":"分心的事物","p":"block distractions","pc":"屏蔽干扰","en":"I block distractions with a single full-screen window.","zc":"我用一个全屏窗口屏蔽干扰。","tip":"动词 distract，形容词 distracted。"},
+  {"g":"效率与决策","w":"offload","pos":"v.","uk":"/ˌɒfˈləʊd/","us":"/ˌɔːfˈloʊd/","cn":"卸下；外包出去","p":"offload admin work","pc":"把行政事务交出去","en":"Offload repetitive admin work to a tool.","zc":"把重复行政工作交给工具处理。","tip":"offload sth onto sb 表示把负担转给他人或系统。"},
+  {"g":"效率与决策","w":"cadence","pos":"n.","uk":"/ˈkeɪdns/","us":"/ˈkeɪdns/","cn":"节奏；规律频率","p":"a steady publishing cadence","pc":"稳定发布节奏","en":"A steady cadence beats occasional bursts of effort.","zc":"稳定的节奏胜过偶尔的突击。","tip":"原指音乐或步伐的节拍，引申为工作频率。"},
+  {"g":"效率与决策","w":"eliminate","pos":"v.","uk":"/ɪˈlɪmɪneɪt/","us":"/ɪˈlɪmɪneɪt/","cn":"消除；剔除","p":"eliminate busywork","pc":"去掉无效忙碌","en":"Eliminate the steps that add no value.","zc":"把不创造价值的步骤全部剔除。","tip":"名词 elimination；比 remove 更彻底。"},
+  {"g":"效率与决策","w":"benchmark","pos":"n./v.","uk":"/ˈbentʃmɑːk/","us":"/ˈbentʃmɑːrk/","cn":"基准；对标","p":"set a benchmark","pc":"树立基准","en":"Use last month's numbers as a benchmark.","zc":"以上个月的数据作为基准。","tip":"商业中 benchmark against 指「与…对标」。"},
+
+  {"g":"数码与信息","w":"install","pos":"v.","uk":"/ɪnˈstɔːl/","us":"/ɪnˈstɔːl/","cn":"安装","p":"install an update","pc":"安装更新","en":"Install the update before the trip.","zc":"出行前把更新装好。","tip":"名词 installation；反义 uninstall（卸载）。"},
+  {"g":"数码与信息","w":"patch","pos":"n./v.","uk":"/pætʃ/","us":"/pætʃ/","cn":"补丁；修补","p":"apply a security patch","pc":"打安全补丁","en":"Apply the security patch as soon as it appears.","zc":"安全补丁一发布就尽快打上。","tip":"apply a patch 是打补丁的标准说法，安全更新常用 security patch。"},
+  {"g":"数码与信息","w":"encrypt","pos":"v.","uk":"/ɪnˈkrɪpt/","us":"/ɪnˈkrɪpt/","cn":"加密","p":"encrypt local files","pc":"加密本地文件","en":"The app encrypts your notes before syncing.","zc":"这个应用同步前会先加密你的笔记。","tip":"第 3 组有名词 encryption；反义 decrypt。"},
+  {"g":"数码与信息","w":"syntax","pos":"n.","uk":"/ˈsɪntæks/","us":"/ˈsɪntæks/","cn":"语法；句法","p":"syntax error","pc":"语法错误","en":"A missing bracket caused a syntax error.","zc":"少了一个括号导致语法错误。","tip":"既指编程语言语法，也指自然语言句法。"},
+  {"g":"数码与信息","w":"bookmark","pos":"n./v.","uk":"/ˈbʊkmɑːk/","us":"/ˈbʊkmɑːrk/","cn":"书签；加书签","p":"bookmark the page","pc":"给页面加书签","en":"Bookmark the page so you can open it tomorrow.","zc":"给页面加个书签，明天就能直接打开。","tip":"手机浏览器里也常说 add to bookmarks / favorites。"},
+
+  {"g":"情绪与社交","w":"content","pos":"adj.","uk":"/kənˈtent/","us":"/kənˈtent/","cn":"满足的；满意的","p":"feel content with","pc":"对…感到满足","en":"I feel content with a simple, quiet day.","zc":"简单安静的一天就让我很满足。","tip":"形容词重音在后 /kənˈtent/，名词「内容」重音在前 /ˈkɒntent/。"},
+  {"g":"情绪与社交","w":"nervous","pos":"adj.","uk":"/ˈnɜːvəs/","us":"/ˈnɜːrvəs/","cn":"紧张的","p":"feel nervous before a pitch","pc":"推介前紧张","en":"It is normal to feel nervous before a pitch.","zc":"推介前会紧张很正常。","tip":"比 anxious 程度轻，多指具体场合前的忐忑。"},
+  {"g":"情绪与社交","w":"honest","pos":"adj.","uk":"/ˈɒnɪst/","us":"/ˈɑːnɪst/","cn":"诚实的；坦诚的","p":"an honest answer","pc":"坦诚的回答","en":"An honest answer builds more trust than a polite one.","zc":"坦诚的回答比客套话更能建立信任。","tip":"h 不发音，读 /ˈɒnɪst/；名词 honesty。"},
+  {"g":"情绪与社交","w":"considerate","pos":"adj.","uk":"/kənˈsɪdərət/","us":"/kənˈsɪdərət/","cn":"体贴的；替人着想的","p":"be considerate of others","pc":"顾及他人","en":"Keeping replies short is considerate of busy clients.","zc":"回复简短是替忙碌客户着想。","tip":"重音在 si 上：con-SID-er-ate；反义 inconsiderate。"},
+  {"g":"情绪与社交","w":"bond","pos":"n./v.","uk":"/bɒnd/","us":"/bɑːnd/","cn":"纽带；建立默契","p":"build a bond with clients","pc":"与客户建立信任纽带","en":"Small personal touches build a bond with clients.","zc":"细小的人情味能与客户建立信任纽带。","tip":"也可指「债券」，金融语境需区分。"},
+
+  {"g":"学习与成长","w":"digest","pos":"v.","uk":"/daɪˈdʒest/","us":"/daɪˈdʒest/","cn":"消化；领会","p":"digest a long article","pc":"吃透一篇长文","en":"I need a quiet hour to digest a long article.","zc":"我需要安静的一小时来吃透一篇长文。","tip":"名词「摘要」读 /ˈdaɪdʒest/，重音在前。"},
+  {"g":"学习与成长","w":"recall","pos":"v./n.","uk":"/rɪˈkɔːl/","us":"/rɪˈkɔːl/","cn":"回忆；回忆起","p":"recall a phrase","pc":"回忆起一个短语","en":"Try to recall the phrase before checking the card.","zc":"翻卡前先试着回忆这个短语。","tip":"比 remember 更强调「主动从记忆中调取」。"},
+  {"g":"学习与成长","w":"draft","pos":"n./v.","uk":"/drɑːft/","us":"/dræft/","cn":"草稿；起草","p":"draft a short outline","pc":"草拟一份提纲","en":"Draft a short outline before writing the full post.","zc":"写完整文章前先草拟一份简短提纲。","tip":"first draft 是「初稿」，final draft 是「定稿」。"},
+  {"g":"学习与成长","w":"critique","pos":"n./v.","uk":"/krɪˈtiːk/","us":"/krɪˈtiːk/","cn":"点评；批判性评估","p":"give a gentle critique","pc":"给出温和的点评","en":"A gentle critique helps more than vague praise.","zc":"温和具体的点评比笼统夸奖更有帮助。","tip":"与 criticism（批评）不同，critique 更偏专业分析。"},
+  {"g":"学习与成长","w":"compile","pos":"v.","uk":"/kəmˈpaɪl/","us":"/kəmˈpaɪl/","cn":"汇编；编纂","p":"compile a word list","pc":"汇编词表","en":"I compile a word list from my reading each week.","zc":"我每周把阅读中遇到的词汇编成一张词表。","tip":"compiler 是「编译器」，同一词根 com-pile（收集在一起）。"}
+]

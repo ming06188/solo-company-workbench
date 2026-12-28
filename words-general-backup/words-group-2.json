@@ -1,0 +1,61 @@
+[
+  {"g":"日常起居","w":"alarm","pos":"n.","uk":"/əˈlɑːm/","us":"/əˈlɑːrm/","cn":"闹钟；警报","p":"set an alarm","pc":"设定闹钟","en":"I set an alarm for seven every morning.","zc":"我每天早上把闹钟定在七点。","tip":"闹钟是 alarm clock；警报响起可说 the alarm goes off。"},
+  {"g":"日常起居","w":"curtain","pos":"n.","uk":"/ˈkɜːtn/","us":"/ˈkɜːrtn/","cn":"窗帘","p":"draw the curtains","pc":"拉上窗帘","en":"Draw the curtains before the sun gets too bright.","zc":"太阳太晒之前把窗帘拉上。","tip":"英式常说 draw the curtains，美式也用 close the curtains。"},
+  {"g":"日常起居","w":"laundry","pos":"n.","uk":"/ˈlɔːndri/","us":"/ˈlɑːndri/","cn":"待洗衣物；洗衣","p":"do the laundry","pc":"洗衣服","en":"I do the laundry on Sunday evenings.","zc":"我周日晚上洗衣服。","tip":"不可数名词；「洗衣服」固定说 do the laundry。"},
+  {"g":"日常起居","w":"chore","pos":"n.","uk":"/tʃɔː(r)/","us":"/tʃɔːr/","cn":"家务杂事","p":"household chores","pc":"家务活","en":"I split the household chores with my partner.","zc":"我和伴侣分担家务活。","tip":"常以复数 chores 出现，指琐碎的日常杂务。"},
+  {"g":"日常起居","w":"nap","pos":"n./v.","uk":"/næp/","us":"/næp/","cn":"小睡；打盹","p":"take a nap","pc":"小睡一会儿","en":"A twenty-minute nap restores my afternoon focus.","zc":"小睡二十分钟能恢复我下午的专注力。","tip":"nap 是白天短睡，夜里睡觉用 sleep。"},
+
+  {"g":"作息与健康","w":"stretch","pos":"v./n.","uk":"/stretʃ/","us":"/stretʃ/","cn":"伸展；拉伸","p":"stretch your back","pc":"拉伸背部","en":"I stretch my back between long editing sessions.","zc":"长时间编辑间隙我会拉伸一下背部。","tip":"久坐办公常说 stretch your legs / back。"},
+  {"g":"作息与健康","w":"posture","pos":"n.","uk":"/ˈpɒstʃə(r)/","us":"/ˈpɑːstʃər/","cn":"坐姿；姿势","p":"good posture","pc":"良好姿势","en":"Good posture reduces neck strain at the desk.","zc":"良好坐姿能减轻伏案时的颈部劳损。","tip":"重音在首音节；「姿态、立场」也可用 posture。"},
+  {"g":"作息与健康","w":"insomnia","pos":"n.","uk":"/ɪnˈsɒmniə/","us":"/ɪnˈsɑːmniə/","cn":"失眠","p":"suffer from insomnia","pc":"受失眠困扰","en":"Too much late caffeine left me with insomnia.","zc":"太晚喝咖啡让我失眠了。","tip":"不可数名词，动词搭配 suffer from insomnia。"},
+  {"g":"作息与健康","w":"caffeine","pos":"n.","uk":"/ˈkæfiːn/","us":"/ˈkæfiːn/","cn":"咖啡因","p":"cut down on caffeine","pc":"减少咖啡因摄入","en":"I cut down on caffeine after two in the afternoon.","zc":"下午两点后我会减少咖啡因摄入。","tip":"「减少摄入」用 cut down on，比 reduce 更口语。"},
+  {"g":"作息与健康","w":"refresh","pos":"v.","uk":"/rɪˈfreʃ/","us":"/rɪˈfreʃ/","cn":"使恢复精神","p":"refresh yourself","pc":"提提神","en":"A short walk refreshes your mind after lunch.","zc":"午饭后散步一小会儿能让头脑重新清醒。","tip":"refresh 偏恢复精力，relax 偏放松紧张情绪。"},
+
+  {"g":"饮食与购物","w":"snack","pos":"n./v.","uk":"/snæk/","us":"/snæk/","cn":"零食；吃零食","p":"grab a snack","pc":"随手吃点零食","en":"I grab a snack instead of skipping lunch.","zc":"我会随手吃点东西，而不是不吃饭。","tip":"grab a snack 强调随手、快速地吃一点。"},
+  {"g":"饮食与购物","w":"beverage","pos":"n.","uk":"/ˈbevərɪdʒ/","us":"/ˈbevərɪdʒ/","cn":"饮品","p":"hot beverage","pc":"热饮","en":"The menu lists hot beverages and cold drinks.","zc":"菜单上列有热饮和冷饮。","tip":"比 drink 正式，常见于菜单、标签与营养说明。"},
+  {"g":"饮食与购物","w":"grocery","pos":"n.","uk":"/ˈɡrəʊsəri/","us":"/ˈɡroʊsəri/","cn":"食品杂货","p":"grocery shopping","pc":"采买食品杂货","en":"I do grocery shopping twice a week.","zc":"我每周采买两次食品杂货。","tip":"「杂货店」也说 grocery store， groceries 指买回的食材。"},
+  {"g":"饮食与购物","w":"affordable","pos":"adj.","uk":"/əˈfɔːdəbl/","us":"/əˈfɔːrdəbl/","cn":"负担得起的","p":"an affordable price","pc":"实惠的价格","en":"This café serves good coffee at an affordable price.","zc":"这家咖啡馆的咖啡好喝又实惠。","tip":"由 afford 加 -able 构成，反义是 pricey。"},
+  {"g":"饮食与购物","w":"portion","pos":"n.","uk":"/ˈpɔːʃn/","us":"/ˈpɔːrʃn/","cn":"一份；份量","p":"a small portion","pc":"一小份","en":"I ordered a small portion to avoid wasting food.","zc":"我点了一小份，避免浪费食物。","tip":"portion 指一份食物，part 泛指整体的一部分。"},
+
+  {"g":"出行交通","w":"platform","pos":"n.","uk":"/ˈplætfɔːm/","us":"/ˈplætfɔːrm/","cn":"站台；平台","p":"Platform 3","pc":"三号站台","en":"The metro to Liwan leaves from Platform 3.","zc":"去荔湾的地铁从三号站台发车。","tip":"火车站台、地铁站台都用 platform。"},
+  {"g":"出行交通","w":"ticket","pos":"n.","uk":"/ˈtɪkɪt/","us":"/ˈtɪkɪt/","cn":"车票；门票","p":"buy a ticket","pc":"买票","en":"I bought a return ticket online.","zc":"我在网上买了张往返票。","tip":"英式 return ticket = 美式 round-trip ticket。"},
+  {"g":"出行交通","w":"route","pos":"n.","uk":"/ruːt/","us":"/raʊt/","cn":"路线","p":"take the scenic route","pc":"走风景好的路线","en":"We took the scenic route along the river.","zc":"我们沿着河走了条风景更好的路。","tip":"美音常读 /raʊt/，与英音 /ruːt/ 差别明显。"},
+  {"g":"出行交通","w":"rush hour","pos":"n.","uk":"/rʌʃ ˈaʊə(r)/","us":"/rʌʃ ˈaʊər/","cn":"高峰时段","p":"during rush hour","pc":"在交通高峰期","en":"The roads are crowded during rush hour.","zc":"高峰期路上很拥堵。","tip":"复合名词，作定语可说 rush-hour traffic。"},
+  {"g":"出行交通","w":"pedestrian","pos":"n.","uk":"/pəˈdestriən/","us":"/pəˈdestriən/","cn":"行人","p":"pedestrian crossing","pc":"人行横道","en":"Slow down near the pedestrian crossing.","zc":"接近人行横道时请减速。","tip":"美式也说 crosswalk，英式常说 zebra crossing。"},
+
+  {"g":"天气与季节","w":"chill","pos":"n./v.","uk":"/tʃɪl/","us":"/tʃɪl/","cn":"寒意；使变冷","p":"a chill in the air","pc":"空气中的寒意","en":"There is a chill in the air this morning.","zc":"今早空气里带着一丝寒意。","tip":"a chill 是一阵凉意，chilly 是形容词「微冷的」。"},
+  {"g":"天气与季节","w":"frost","pos":"n.","uk":"/frɒst/","us":"/frɔːst/","cn":"霜；霜冻","p":"light frost","pc":"薄霜","en":"A light frost covered the grass before sunrise.","zc":"日出前草地上覆了一层薄霜。","tip":"frost 是霜，freeze 是结冰，程度不同。"},
+  {"g":"天气与季节","w":"overcast","pos":"adj.","uk":"/ˌəʊvəˈkɑːst/","us":"/ˌoʊvərˈkæst/","cn":"阴天的","p":"an overcast sky","pc":"阴沉的天空","en":"The sky stayed overcast all afternoon.","zc":"整个下午天都是阴的。","tip":"重音在后：o-ver-CAST，描述无阳光的云层。"},
+  {"g":"天气与季节","w":"drizzle","pos":"n./v.","uk":"/ˈdrɪzl/","us":"/ˈdrɪzl/","cn":"毛毛雨","p":"light drizzle","pc":"蒙蒙细雨","en":"A light drizzle started just before sunset.","zc":"日落前下起了蒙蒙细雨。","tip":"雨量由小到大：drizzle → shower → downpour。"},
+  {"g":"天气与季节","w":"muggy","pos":"adj.","uk":"/ˈmʌɡi/","us":"/ˈmʌɡi/","cn":"闷热潮湿的","p":"a muggy afternoon","pc":"闷热的午后","en":"Liwan gets muggy when the rain is on the way.","zc":"快下雨时荔湾会变得闷热潮湿。","tip":"muggy 强调又湿又热、不舒服，比 humid 更口语。"},
+
+  {"g":"职场与协作","w":"milestone","pos":"n.","uk":"/ˈmaɪlstəʊn/","us":"/ˈmaɪlstoʊn/","cn":"里程碑；关键节点","p":"hit a milestone","pc":"达成关键节点","en":"We hit a milestone with the first paying customer.","zc":"拿下第一位付费客户，我们达成了一个关键节点。","tip":"hit / reach a milestone 是常用搭配。"},
+  {"g":"职场与协作","w":"delegate","pos":"v.","uk":"/ˈdelɪɡeɪt/","us":"/ˈdelɪɡeɪt/","cn":"委派；授权","p":"delegate tasks","pc":"分派任务","en":"A solo founder must learn which tasks to delegate.","zc":"一人公司老板得学会把哪些任务外包出去。","tip":"delegate sth to sb 表示把某事交给某人。"},
+  {"g":"职场与协作","w":"proposal","pos":"n.","uk":"/prəˈpəʊzl/","us":"/prəˈpoʊzl/","cn":"提案；方案","p":"submit a proposal","pc":"提交方案","en":"I submitted a proposal to the client on Monday.","zc":"周一我向客户提交了一份方案。","tip":"动词 propose 重音在第二音节：pro-POSE。"},
+  {"g":"职场与协作","w":"workload","pos":"n.","uk":"/ˈwɜːkləʊd/","us":"/ˈwɜːrkloʊd/","cn":"工作量","p":"manage your workload","pc":"管理工作量","en":"I cap my daily workload at three deep tasks.","zc":"我把每天的深度任务量控制在三项以内。","tip":"heavy workload = 任务繁重；light workload = 轻松。"},
+  {"g":"职场与协作","w":"clarify","pos":"v.","uk":"/ˈklærəfaɪ/","us":"/ˈklærəfaɪ/","cn":"澄清；讲清楚","p":"clarify a point","pc":"澄清一点","en":"Could you clarify the delivery date?","zc":"你能把交付日期说清楚一点吗？","tip":"名词 clarification，邮件里很常用。"},
+
+  {"g":"效率与决策","w":"batch","pos":"n./v.","uk":"/bætʃ/","us":"/bætʃ/","cn":"一批；批量处理","p":"batch tasks","pc":"批量处理任务","en":"I batch similar tasks to save switching time.","zc":"我把同类任务批量处理，省下切换成本。","tip":"batching 是效率圈高频词，指集中处理同类事项。"},
+  {"g":"效率与决策","w":"streamline","pos":"v.","uk":"/ˈstriːmlaɪn/","us":"/ˈstriːmlaɪn/","cn":"精简；优化流程","p":"streamline the process","pc":"简化流程","en":"A checklist streamlines the publishing process.","zc":"一份清单让发布流程顺畅了许多。","tip":"原意是「使成流线型」，引申为去掉冗余步骤。"},
+  {"g":"效率与决策","w":"bottleneck","pos":"n.","uk":"/ˈbɒtlnek/","us":"/ˈbɑːtlnek/","cn":"瓶颈；卡点","p":"remove a bottleneck","pc":"消除瓶颈","en":"Manual approval became the main bottleneck.","zc":"人工审批成了最主要的卡点。","tip":"既可用于流程，也可用于产能、性能。"},
+  {"g":"效率与决策","w":"trade-off","pos":"n.","uk":"/ˈtreɪd ɒf/","us":"/ˈtreɪd ɔːf/","cn":"权衡；取舍","p":"make a trade-off","pc":"做出取舍","en":"Speed and quality always involve a trade-off.","zc":"速度和质量之间总需要权衡。","tip":"连字符不可省，复数是 trade-offs。"},
+  {"g":"效率与决策","w":"leverage","pos":"v./n.","uk":"/ˈlevərɪdʒ/","us":"/ˈlevərɪdʒ/","cn":"利用；杠杆","p":"leverage existing tools","pc":"利用现有工具","en":"Leverage templates instead of starting from scratch.","zc":"善用模板，而不是每次从零开始。","tip":"作动词比 use 更强调「借力放大产出」。"},
+
+  {"g":"数码与信息","w":"offline","pos":"adj./adv.","uk":"/ˌɒfˈlaɪn/","us":"/ˌɔːfˈlaɪn/","cn":"离线的；离线地","p":"work offline","pc":"离线工作","en":"The page falls back to a snapshot when offline.","zc":"离线时页面会回退到内置快照。","tip":"反义 online；「离线可用」常说 work offline。"},
+  {"g":"数码与信息","w":"sync","pos":"v./n.","uk":"/sɪŋk/","us":"/sɪŋk/","cn":"同步","p":"sync across devices","pc":"跨设备同步","en":"I sync my notes across phone and laptop.","zc":"我在手机和电脑之间同步笔记。","tip":"完整拼写 synchronize，口语几乎都用 sync。"},
+  {"g":"数码与信息","w":"cache","pos":"n.","uk":"/kæʃ/","us":"/kæʃ/","cn":"缓存","p":"clear the cache","pc":"清除缓存","en":"Clear the cache if the page looks outdated.","zc":"如果页面显示过旧，就清一下缓存。","tip":"读音与 cash 完全相同，靠语境区分。"},
+  {"g":"数码与信息","w":"upload","pos":"v.","uk":"/ˌʌpˈləʊd/","us":"/ˌʌpˈloʊd/","cn":"上传","p":"upload a backup","pc":"上传备份","en":"Upload a backup before switching devices.","zc":"换设备前先上传一份备份。","tip":"动词重音在后，名词重音常前置 /ˈʌpləʊd/。"},
+  {"g":"数码与信息","w":"shortcut","pos":"n.","uk":"/ˈʃɔːtkʌt/","us":"/ˈʃɔːrtkʌt/","cn":"快捷方式；捷径","p":"create a shortcut","pc":"创建快捷方式","en":"Add the site to your home screen as a shortcut.","zc":"把这个网站添加到主屏幕作为快捷入口。","tip":"既指电脑快捷键，也指手机桌面快捷方式。"},
+
+  {"g":"情绪与社交","w":"patient","pos":"adj.","uk":"/ˈpeɪʃnt/","us":"/ˈpeɪʃnt/","cn":"有耐心的","p":"stay patient with","pc":"对…保持耐心","en":"Stay patient with yourself when learning a language.","zc":"学语言时对自己要有耐心。","tip":"名词 patience /ˈpeɪʃns/，与 patient（病人）同形。"},
+  {"g":"情绪与社交","w":"relieved","pos":"adj.","uk":"/rɪˈliːvd/","us":"/rɪˈliːvd/","cn":"松了一口气的","p":"feel relieved","pc":"感到宽慰","en":"I felt relieved when the backup finished.","zc":"备份完成时我松了一口气。","tip":" relieve 是动词，relief 是名词「宽慰」。"},
+  {"g":"情绪与社交","w":"hesitate","pos":"v.","uk":"/ˈhezɪteɪt/","us":"/ˈhezɪteɪt/","cn":"犹豫","p":"don't hesitate to ask","pc":"有疑问尽管问","en":"Don't hesitate to ask if anything is unclear.","zc":"有不清楚的地方尽管问。","tip":"名词 hesitation，常见礼貌用语 don't hesitate to。"},
+  {"g":"情绪与社交","w":"generous","pos":"adj.","uk":"/ˈdʒenərəs/","us":"/ˈdʒenərəs/","cn":"慷慨的；宽厚的","p":"a generous offer","pc":"慷慨的提议","en":"That was a generous offer of help.","zc":"那是一次很慷慨的帮忙提议。","tip":"名词 generosity /ˌdʒenəˈrɒsəti/，重音在 ro。"},
+  {"g":"情绪与社交","w":"reassure","pos":"v.","uk":"/ˌriːəˈʃʊə(r)/","us":"/ˌriːəˈʃʊr/","cn":"使安心；打消顾虑","p":"reassure a client","pc":"让客户安心","en":"A quick status note reassures the client.","zc":"一条简短的进度说明能让客户安心。","tip":"re- 表「再次」+ assure（保证），语气比 promise 更温和。"},
+
+  {"g":"学习与成长","w":"retain","pos":"v.","uk":"/rɪˈteɪn/","us":"/rɪˈteɪn/","cn":"记住；保留","p":"retain new words","pc":"记住新词","en":"Reviewing next day helps you retain new words.","zc":"第二天复习有助于记住新词。","tip":"retain 强调长期留存，memorize 侧重背下来。"},
+  {"g":"学习与成长","w":"insight","pos":"n.","uk":"/ˈɪnsaɪt/","us":"/ˈɪnsaɪt/","cn":"洞见；领悟","p":"gain an insight","pc":"获得洞见","en":"A short journal yields surprising insights.","zc":"简短的复盘日志会带来意想不到的洞见。","tip":"常搭配 into：an insight into how people learn。"},
+  {"g":"学习与成长","w":"curriculum","pos":"n.","uk":"/kəˈrɪkjələm/","us":"/kəˈrɪkjələm/","cn":"课程体系","p":"a self-study curriculum","pc":"自学课程体系","en":"I follow a simple self-study curriculum each week.","zc":"我每周按一套简洁的自学体系推进。","tip":"复数拉丁形式为 curricula，但日常较少用。"},
+  {"g":"学习与成长","w":"mastery","pos":"n.","uk":"/ˈmɑːstəri/","us":"/ˈmæstəri/","cn":"精通；掌握","p":"reach mastery","pc":"达到精通","en":"Mastery comes from spaced repetition, not cramming.","zc":"精通来自间隔重复，而非临时突击。","tip":"动词 master，名词 mastery，形容词 masterful。"},
+  {"g":"学习与成长","w":"revise","pos":"v.","uk":"/rɪˈvaɪz/","us":"/rɪˈvaɪz/","cn":"复习；修订","p":"revise my notes","pc":"复习笔记","en":"I revise my notes every Friday evening.","zc":"我每周五晚上复习笔记。","tip":"英式 revise = 美式 review（复习）；修订文稿也用 revise。"}
+]

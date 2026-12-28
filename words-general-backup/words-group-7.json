@@ -1,0 +1,61 @@
+[
+  {"g":"日常起居","w":"fold","pos":"v.","uk":"/fəʊld/","us":"/foʊld/","cn":"折叠；叠起","p":"fold the laundry","pc":"叠衣服","en":"I fold the laundry while listening to a podcast.","zc":"我一边听播客一边叠衣服。","tip":"fold the clothes 与 fold the laundry 都很自然。"},
+  {"g":"日常起居","w":"clear","pos":"v.","uk":"/klɪə(r)/","us":"/klɪr/","cn":"清理；收拾","p":"clear the table","pc":"收拾餐桌","en":"I clear the table right after dinner.","zc":"晚饭后我马上收拾餐桌。","tip":"clear 强调把物品移走腾出空间，clean 强调擦洗。"},
+  {"g":"日常起居","w":"cabinet","pos":"n.","uk":"/ˈkæbɪnət/","us":"/ˈkæbɪnət/","cn":"柜子；储物柜","p":"store it in the cabinet","pc":"收进柜子","en":"I store extra tea in the kitchen cabinet.","zc":"我把备用茶叶放在厨房柜子里。","tip":"重音在首音节 CAB-i-net；抽屉是 drawer。"},
+  {"g":"日常起居","w":"doorbell","pos":"n.","uk":"/ˈdɔːbel/","us":"/ˈdɔːrbel/","cn":"门铃","p":"answer the doorbell","pc":"应门铃","en":"I answered the doorbell with slippers on.","zc":"我穿着拖鞋去开了门。","tip":"answer the doorbell 是「应门」，不是回答问题。"},
+  {"g":"日常起居","w":"slippers","pos":"n.","uk":"/ˈslɪpəz/","us":"/ˈslɪpərz/","cn":"拖鞋","p":"put on slippers","pc":"穿上拖鞋","en":"I put on slippers as soon as I get home.","zc":"一回到家我就换上拖鞋。","tip":"恒用复数 a pair of slippers；居家鞋也常叫 house shoes。"},
+
+  {"g":"作息与健康","w":"doze","pos":"v.","uk":"/dəʊz/","us":"/doʊz/","cn":"打瞌睡","p":"doze off on the sofa","pc":"在沙发上打瞌睡","en":"I dozed off on the sofa during the film.","zc":"看电影时我在沙发上睡着了。","tip":"doze off 是「不知不觉睡着」，比 fall asleep 更随意。"},
+  {"g":"作息与健康","w":"vitamin","pos":"n.","uk":"/ˈvɪtəmɪn/","us":"/ˈvaɪtəmɪn/","cn":"维生素","p":"a vitamin supplement","pc":"维生素补充剂","en":"A balanced diet usually covers your vitamin needs.","zc":"均衡饮食通常能满足维生素需求。","tip":"英音 /ˈvɪtəmɪn/，美音常读 /ˈvaɪtəmɪn/。"},
+  {"g":"作息与健康","w":"mobility","pos":"n.","uk":"/məʊˈbɪləti/","us":"/moʊˈbɪləti/","cn":"活动能力；灵活度","p":"joint mobility","pc":"关节灵活度","en":"Gentle stretching improves joint mobility.","zc":"温和拉伸能改善关节灵活度。","tip":"形容词 mobile；重音在 bi 上：mo-BIL-i-ty。"},
+  {"g":"作息与健康","w":"snore","pos":"v.","uk":"/snɔː(r)/","us":"/snɔːr/","cn":"打呼噜","p":"snore loudly","pc":"呼噜声很大","en":"I snore loudly when I sleep on my back.","zc":"仰睡时我呼噜声很大。","tip":"snore 是打鼾，sneeze 是打喷嚏，别混淆。"},
+  {"g":"作息与健康","w":"serene","pos":"adj.","uk":"/səˈriːn/","us":"/səˈriːn/","cn":"宁静的；安详的","p":"a serene morning","pc":"宁静的早晨","en":"The park is serene before eight in the morning.","zc":"早上八点前公园里十分宁静。","tip":"比 quiet 更有「平和、不受打扰」的画面感。"},
+
+  {"g":"饮食与购物","w":"bake","pos":"v.","uk":"/beɪk/","us":"/beɪk/","cn":"烘焙；烤制","p":"bake a cake","pc":"烤蛋糕","en":"I bake a simple cake on Sunday afternoons.","zc":"周日下午我会烤个简单的蛋糕。","tip":"baker 是面包师，bakery 是面包店，baking 是烘焙。"},
+  {"g":"饮食与购物","w":"grate","pos":"v.","uk":"/ɡreɪt/","us":"/ɡreɪt/","cn":"磨碎；擦成丝","p":"grate some cheese","pc":"擦些芝士碎","en":"Grate some cheese over the soup.","zc":"往汤上擦一点芝士碎。","tip":"与 great（很棒）同音，靠语境区分。"},
+  {"g":"饮食与购物","w":"pantry","pos":"n.","uk":"/ˈpæntri/","us":"/ˈpæntri/","cn":"食品储藏室","p":"stock the pantry","pc":"囤放干货","en":"I stock the pantry with rice, oats and tea.","zc":"我在储藏室里囤了米、燕麦和茶。","tip":"放的是干货与常温食材，冰箱才是 fridge。"},
+  {"g":"饮食与购物","w":"voucher","pos":"n.","uk":"/ˈvaʊtʃə(r)/","us":"/ˈvaʊtʃər/","cn":"代金券；优惠券","p":"redeem a voucher","pc":"兑换代金券","en":"I redeemed a voucher for a free coffee.","zc":"我用代金券换了一杯免费咖啡。","tip":"redeem 是「兑换」，coupon 偏折扣券，voucher 偏抵用券。"},
+  {"g":"饮食与购物","w":"wholesome","pos":"adj.","uk":"/ˈhəʊlsəm/","us":"/ˈhoʊlsəm/","cn":"有益健康的","p":"a wholesome meal","pc":"健康的一餐","en":"A wholesome meal keeps the afternoon steady.","zc":"一顿健康的饭能让下午状态更稳。","tip":"由 whole + -some 构成，兼指身体与心理上的健康。"},
+
+  {"g":"出行交通","w":"ferry","pos":"n.","uk":"/ˈferi/","us":"/ˈferi/","cn":"渡轮","p":"take the ferry","pc":"坐渡轮","en":"We took the ferry across the Pearl River.","zc":"我们坐渡轮过了珠江。","tip":" ferry 载人和车，跨江跨海短途航线常用。"},
+  {"g":"出行交通","w":"lane","pos":"n.","uk":"/leɪn/","us":"/leɪn/","cn":"车道；小巷","p":"change lanes","pc":"变道","en":"Check your mirror before changing lanes.","zc":"变道前先看后视镜。","tip":"bus lane 是公交专用道，bike lane 是自行车道。"},
+  {"g":"出行交通","w":"crossing","pos":"n.","uk":"/ˈkrɒsɪŋ/","us":"/ˈkrɔːsɪŋ/","cn":"过街处；十字路口","p":"a pedestrian crossing","pc":"人行横道","en":"Use the crossing instead of jaywalking.","zc":"走人行横道，别乱穿马路。","tip":"jaywalk 是「乱穿马路」，在交规语境中很常用。"},
+  {"g":"出行交通","w":"bicycle","pos":"n.","uk":"/ˈbaɪsɪkl/","us":"/ˈbaɪsɪkl/","cn":"自行车","p":"ride a bicycle","pc":"骑自行车","en":"I ride a bicycle around the neighborhood.","zc":"我在社区附近骑自行车。","tip":"口语多用 bike；正式标志与文字常用 bicycle。"},
+  {"g":"出行交通","w":"timetable","pos":"n.","uk":"/ˈtaɪmteɪbl/","us":"/ˈtaɪmteɪbl/","cn":"时刻表","p":"check the timetable","pc":"查时刻表","en":"Check the timetable before heading to the station.","zc":"出门去车站前先查时刻表。","tip":"英式 timetable = 美式 schedule（列车时刻表）。"},
+
+  {"g":"天气与季节","w":"soggy","pos":"adj.","uk":"/ˈsɒɡi/","us":"/ˈsɑːɡi/","cn":"湿透的；软塌的","p":"soggy shoes","pc":"湿透的鞋","en":"My shoes were soggy after the downpour.","zc":"暴雨过后我的鞋全湿透了。","tip":"比 wet 更强调「吸饱水、发沉变软」。"},
+  {"g":"天气与季节","w":"swelter","pos":"v.","uk":"/ˈsweltə(r)/","us":"/ˈsweltər/","cn":"热得难受","p":"swelter in the heat","pc":"在酷热中喘不过气","en":"We sweltered in the heat during the afternoon.","zc":"下午我们在酷热里热得难受。","tip":"比 hot 强烈得多，形容闷热到流汗不止。"},
+  {"g":"天气与季节","w":"windy","pos":"adj.","uk":"/ˈwɪndi/","us":"/ˈwɪndi/","cn":"有风的；刮风的","p":"a windy afternoon","pc":"刮风的午后","en":"It gets windy near the river after sunset.","zc":"日落后河边会起风。","tip":"wind 读 /wɪnd/，形容词 windy 读 /ˈwɪndi/。"},
+  {"g":"天气与季节","w":"haze","pos":"n.","uk":"/heɪz/","us":"/heɪz/","cn":"霾；薄雾","p":"heat haze","pc":"热浪氤氲","en":"A light haze hung over the city at noon.","zc":"中午城市上空浮着一层薄霾。","tip":"haze 比 fog 更淡、更朦胧，能见度下降较轻。"},
+  {"g":"天气与季节","w":"afterglow","pos":"n.","uk":"/ˈɑːftəɡləʊ/","us":"/ˈæftərɡloʊ/","cn":"余晖；晚霞","p":"the sunset afterglow","pc":"日落余晖","en":"We watched the sunset afterglow from the balcony.","zc":"我们在阳台上看日落余晖。","tip":"after + glow，既指天色余晖，也可指事后的美好感受。"},
+
+  {"g":"职场与协作","w":"quote","pos":"n./v.","uk":"/kwəʊt/","us":"/kwoʊt/","cn":"报价；引用","p":"send a quote","pc":"发报价单","en":"I sent a detailed quote within two hours.","zc":"我两小时内发了一份详细报价。","tip":"商务报价用 quote，估算约数用 estimate。"},
+  {"g":"职场与协作","w":"renewal","pos":"n.","uk":"/rɪˈnjuːəl/","us":"/rɪˈnuːəl/","cn":"续约；续订","p":"a contract renewal","pc":"合同续签","en":"The contract renewal starts in January.","zc":"合同续签从一月开始。","tip":"动词 renew；订阅自动续费叫 auto-renewal。"},
+  {"g":"职场与协作","w":"payment","pos":"n.","uk":"/ˈpeɪmənt/","us":"/ˈpeɪmənt/","cn":"付款；报酬","p":"request payment","pc":"请求付款","en":"I request payment upon delivery of the draft.","zc":"草稿交付后我即请款。","tip":"付款条件常说 payment terms，如 net 30（30天账期）。"},
+  {"g":"职场与协作","w":"kickoff","pos":"n.","uk":"/ˈkɪkɒf/","us":"/ˈkɪkɔːf/","cn":"启动会；开端","p":"a project kickoff","pc":"项目启动会","en":"We set the scope at the project kickoff.","zc":"我们在项目启动会上定下了范围。","tip":"源自足球「开球」，引申为项目正式启动。"},
+  {"g":"职场与协作","w":"debrief","pos":"n./v.","uk":"/ˈdiːbriːf/","us":"/ˈdiːbriːf/","cn":"总结汇报；复盘","p":"a project debrief","pc":"项目复盘会","en":"A short debrief captures what worked and what did not.","zc":"简短复盘能记下哪些有效、哪些无效。","tip":"与 brief（事前交代）相对，debrief 是事后总结。"},
+
+  {"g":"效率与决策","w":"allocate","pos":"v.","uk":"/ˈæləkeɪt/","us":"/ˈæləkeɪt/","cn":"分配；划拨","p":"allocate time to study","pc":"分配时间学习","en":"I allocate thirty minutes to vocabulary each morning.","zc":"我每天早上划出三十分钟背单词。","tip":"名词 allocation；常搭配 time / budget / resources。"},
+  {"g":"效率与决策","w":"boundary","pos":"n.","uk":"/ˈbaʊndri/","us":"/ˈbaʊndri/","cn":"边界；界限","p":"set clear boundaries","pc":"设立清晰边界","en":"Clear boundaries protect your focus and rest.","zc":"清晰的边界能保护你的专注与休息。","tip":"复数 boundaries；work-life boundaries 是「工作与生活界限」。"},
+  {"g":"效率与决策","w":"unfinished","pos":"adj.","uk":"/ʌnˈfɪnɪʃt/","us":"/ʌnˈfɪnɪʃt/","cn":"未完成的","p":"unfinished tasks","pc":"未完成事项","en":"Keep unfinished tasks in one place, not in your head.","zc":"把未完成事项集中记在一处，别全搁脑子里。","tip":"前缀 un- 表否定；与 incomplete 近义。"},
+  {"g":"效率与决策","w":"friction","pos":"n.","uk":"/ˈfrɪkʃn/","us":"/ˈfrɪkʃn/","cn":"摩擦；阻力","p":"reduce friction","pc":"降低阻力","en":"A default template reduces friction in daily writing.","zc":"默认模板能降低日常写作的启动阻力。","tip":"产品与流程中常指「让人费劲的步骤」。"},
+  {"g":"效率与决策","w":"dwell","pos":"v.","uk":"/dwel/","us":"/dwel/","cn":"停留；纠结","p":"dwell on mistakes","pc":"纠结于失误","en":"Do not dwell on one mistake; adjust and move on.","zc":"别揪着一个失误不放，调整后继续往前。","tip":"固定搭配 dwell on sth；过去式 dwelt 或 dwelled。"},
+
+  {"g":"数码与信息","w":"stream","pos":"v./n.","uk":"/striːm/","us":"/striːm/","cn":"流式传输；流媒体","p":"stream a video","pc":"在线播放视频","en":"I stream music while working without downloads.","zc":"我工作时在线听音乐，不下载文件。","tip":"streaming service 指「流媒体服务」。"},
+  {"g":"数码与信息","w":"device","pos":"n.","uk":"/dɪˈvaɪs/","us":"/dɪˈvaɪs/","cn":"设备；装置","p":"across devices","pc":"跨设备","en":"My notes are available across devices.","zc":"我的笔记可以在多个设备上查看。","tip":"与 devise（设计、谋划）拼写相近，注意区分。"},
+  {"g":"数码与信息","w":"dashboard","pos":"n.","uk":"/ˈdæʃbɔːd/","us":"/ˈdæʃbɔːrd/","cn":"仪表盘；工作台","p":"a personal dashboard","pc":"个人工作台","en":"A personal dashboard puts daily data in one view.","zc":"个人工作台把每日数据集中在一屏里。","tip":"原指汽车仪表板，引申为集中展示指标的管理页。"},
+  {"g":"数码与信息","w":"privacy","pos":"n.","uk":"/ˈprɪvəsi/","us":"/ˈpraɪvəsi/","cn":"隐私","p":"protect your privacy","pc":"保护隐私","en":"Local storage protects your privacy by staying on your device.","zc":"本地存储把数据留在设备上，有助于保护隐私。","tip":"英音 /ˈprɪvəsi/，美音常读 /ˈpraɪvəsi/。"},
+  {"g":"数码与信息","w":"prompt","pos":"n./v.","uk":"/prɒmpt/","us":"/prɑːmpt/","cn":"提示词；提示","p":"write a clear prompt","pc":"写一条清晰提示词","en":"A clear prompt saves several rounds of revision.","zc":"一条清晰的提示词能省下好几轮修改。","tip":"AI 语境下 prompt 专指「给模型的指令输入」。"},
+
+  {"g":"情绪与社交","w":"irritable","pos":"adj.","uk":"/ˈɪrɪtəbl/","us":"/ˈɪrɪtəbl/","cn":"易怒的；烦躁的","p":"irritable when tired","pc":"累了就烦躁","en":"I get irritable when I skip sleep.","zc":"缺觉的时候我容易烦躁。","tip":"动词 irritate，名词 irritability。"},
+  {"g":"情绪与社交","w":"courage","pos":"n.","uk":"/ˈkʌrɪdʒ/","us":"/ˈkɜːrɪdʒ/","cn":"勇气","p":"the courage to start","pc":"起步的勇气","en":"It takes courage to start a company alone.","zc":"独自创业需要起步的勇气。","tip":"形容词 courageous /kəˈreɪdʒəs/，重音移动到 ra。"},
+  {"g":"情绪与社交","w":"shy","pos":"adj.","uk":"/ʃaɪ/","us":"/ʃaɪ/","cn":"害羞的；不好意思的","p":"shy about speaking up","pc":"不好意思开口","en":"I was shy about asking for help at first.","zc":"一开始我不好意思开口求助。","tip":"be shy about doing sth 比 be shy to do 更常用。"},
+  {"g":"情绪与社交","w":"belong","pos":"v.","uk":"/bɪˈlɒŋ/","us":"/bɪˈlɔːŋ/","cn":"属于；有归属感","p":"feel like you belong","pc":"感到有归属感","en":"A small community helps you feel like you belong.","zc":"一个小社群能让你有归属感。","tip":"belong to 表「属于」，不用于被动语态。"},
+  {"g":"情绪与社交","w":"candid","pos":"adj.","uk":"/ˈkændɪd/","us":"/ˈkændɪd/","cn":"坦率的；直言的","p":"a candid conversation","pc":"坦诚交流","en":"A candid conversation cleared up the confusion.","zc":"一次坦诚交流化解了误会。","tip":"副词 candidly；candid photo 则是「抓拍照片」。"},
+
+  {"g":"学习与成长","w":"fluency","pos":"n.","uk":"/ˈfluːənsi/","us":"/ˈfluːənsi/","cn":"流利度","p":"speaking fluency","pc":"口语流利度","en":"Fluency grows from speaking, not only from reading.","zc":"流利度靠开口练出来，不单靠阅读。","tip":"第 3 组有 proficiency（熟练度），fluency 偏「顺畅不卡壳」。"},
+  {"g":"学习与成长","w":"lexicon","pos":"n.","uk":"/ˈleksɪkən/","us":"/ˈleksɪkən/","cn":"词汇库；词库","p":"an active lexicon","pc":"主动词汇库","en":"Reading widely expands your active lexicon.","zc":"广泛阅读能扩充你的主动词汇库。","tip":"active vocabulary 是「会用的词」，passive 是「认识但不用」。"},
+  {"g":"学习与成长","w":"shadow","pos":"v.","uk":"/ˈʃædəʊ/","us":"/ˈʃædoʊ/","cn":"跟读；影子跟读","p":"shadow a native speaker","pc":"跟读母语者","en":"Shadow a short clip for five minutes each day.","zc":"每天跟读一段五分钟短片。","tip":"shadowing 是公认提升语音语调与流利度的训练法。"},
+  {"g":"学习与成长","w":"retention","pos":"n.","uk":"/rɪˈtenʃn/","us":"/rɪˈtenʃn/","cn":"记忆留存；保留","p":"improve retention","pc":"提升记忆留存","en":"Spaced review improves long-term retention.","zc":"间隔复习能提升长期记忆留存。","tip":"第 2 组动词 retain；名词 retention 常用于学习与用户留存。"},
+  {"g":"学习与成长","w":"discipline","pos":"n.","uk":"/ˈdɪsəplɪn/","us":"/ˈdɪsəplɪn/","cn":"自律；纪律","p":"daily discipline","pc":"日常自律","en":"Daily discipline matters more than rare bursts of motivation.","zc":"日常自律比偶尔的激情更管用。","tip":"也可作动词「管教」，形容词 disciplined（自律的）。"}
+]

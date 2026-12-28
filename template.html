@@ -1,0 +1,1044 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<title>一人公司 · 工作台</title>
+<style>
+:root{
+  --bg:#f4f6fa; --card:#ffffff; --ink:#162032; --muted:#64748b; --line:#e5eaf2;
+  --brand:#3b5bdb; --brand-2:#5c7cfa; --brand-soft:#edf2ff;
+  --ok:#0ca678; --ok-soft:#e6f9f2; --warn:#e8590c; --warn-soft:#fff2e8;
+  --rose:#e64980; --rose-soft:#fff0f6; --amber:#f08c00; --amber-soft:#fff8e6;
+  --sidebar:#111827; --sidebar-2:#1f2937; --sidebar-ink:#cbd5e1;
+  --shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px rgba(16,24,40,.05);
+  --r:14px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-size:14px;line-height:1.6;-webkit-font-smoothing:antialiased}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+img,svg{max-width:100%}
+.num{font-variant-numeric:tabular-nums}
+
+.app{display:flex;min-height:100vh}
+.sidebar{width:236px;flex:0 0 236px;background:var(--sidebar);color:var(--sidebar-ink);
+  display:flex;flex-direction:column;position:sticky;top:0;height:100vh;padding:22px 14px 16px}
+.brand{display:flex;align-items:center;gap:11px;padding:4px 10px 20px;border-bottom:1px solid rgba(255,255,255,.08)}
+.brand-mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#5c7cfa,#3b5bdb);
+  display:grid;place-items:center;color:#fff;font-weight:700;font-size:15px;letter-spacing:-.5px;flex:0 0 36px}
+.brand-t{color:#fff;font-weight:700;font-size:15px;line-height:1.25}
+.brand-s{color:#94a3b8;font-size:11px;letter-spacing:.06em;margin-top:2px}
+.nav{margin-top:16px;display:flex;flex-direction:column;gap:3px;flex:1}
+.nav-label{font-size:10px;letter-spacing:.12em;color:#64748b;padding:8px 12px 6px;text-transform:uppercase}
+.nav button{display:flex;align-items:center;gap:11px;width:100%;border:0;background:transparent;color:#b6c2d4;
+  padding:10px 12px;border-radius:10px;text-align:left;font-size:13.5px;transition:.15s}
+.nav button:hover{background:rgba(255,255,255,.06);color:#fff}
+.nav button.active{background:var(--brand);color:#fff;font-weight:600;box-shadow:0 4px 14px rgba(59,91,219,.35)}
+.nav button svg{width:18px;height:18px;flex:0 0 18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.nav .badge{margin-left:auto;background:rgba(255,255,255,.14);color:#fff;font-size:10px;padding:1px 7px;border-radius:99px;line-height:1.6}
+.side-foot{border-top:1px solid rgba(255,255,255,.08);padding:14px 10px 2px;font-size:11px;color:#7d8ba1}
+.side-foot .dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:#40c057;margin-right:6px;vertical-align:middle}
+
+.main{flex:1;min-width:0;display:flex;flex-direction:column}
+.topbar{height:64px;background:rgba(255,255,255,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+  display:flex;align-items:center;gap:14px;padding:0 26px;position:sticky;top:0;z-index:20}
+.topbar h1{font-size:16px;margin:0;font-weight:700;letter-spacing:-.01em}
+.top-date{color:var(--muted);font-size:12.5px}
+.top-spacer{flex:1}
+.top-weather{display:flex;align-items:center;gap:8px;background:var(--amber-soft);color:#a15c00;
+  padding:5px 12px;border-radius:99px;font-size:12px;font-weight:600;white-space:nowrap}
+.top-weather svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.8}
+.ghost-btn{border:1px solid var(--line);background:#fff;border-radius:9px;padding:6px 11px;font-size:12px;color:var(--muted)}
+.ghost-btn:hover{border-color:var(--brand);color:var(--brand)}
+.content{padding:24px 26px 48px;max-width:1280px;width:100%;margin:0 auto}
+.view[hidden]{display:none}
+
+.section-head{display:flex;align-items:flex-end;gap:14px;margin-bottom:16px;flex-wrap:wrap}
+.section-head h2{font-size:20px;margin:0;letter-spacing:-.02em}
+.section-head p{margin:0;color:var(--muted);font-size:12.5px}
+.section-head .spacer{flex:1}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:18px 20px}
+.card-title{font-size:14px;font-weight:700;margin:0 0 12px;display:flex;align-items:center;gap:8px}
+.card-title .sub{font-weight:400;color:var(--muted);font-size:11.5px;margin-left:auto}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.stack{display:flex;flex-direction:column;gap:16px}
+
+.kpi{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;box-shadow:var(--shadow)}
+.kpi .k-label{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:7px}
+.kpi .k-val{font-size:27px;font-weight:750;letter-spacing:-.03em;margin-top:6px;line-height:1.2}
+.kpi .k-val small{font-size:13px;font-weight:500;color:var(--muted);margin-left:3px}
+.kpi .k-foot{font-size:11.5px;color:var(--muted);margin-top:6px}
+.kpi .k-icon{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;margin-left:auto}
+.kpi .k-icon svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.9}
+
+.btn{border:0;border-radius:9px;padding:8px 14px;font-size:13px;font-weight:600;background:var(--brand);color:#fff;transition:.15s}
+.btn:hover{background:#2f4bc4}
+.btn:active{transform:translateY(1px)}
+.btn.soft{background:var(--brand-soft);color:var(--brand)}
+.btn.soft:hover{background:#dfe7ff}
+.btn.ok{background:var(--ok)}
+.btn.ok:hover{background:#099268}
+.btn.line{background:#fff;border:1px solid var(--line);color:var(--ink)}
+.btn.line:hover{border-color:var(--brand);color:var(--brand)}
+.btn.sm{padding:5px 10px;font-size:12px;border-radius:8px}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+
+.pill{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap}
+.pill.blue{background:var(--brand-soft);color:var(--brand)}
+.pill.green{background:var(--ok-soft);color:var(--ok)}
+.pill.orange{background:var(--warn-soft);color:var(--warn)}
+.pill.rose{background:var(--rose-soft);color:var(--rose)}
+.pill.amber{background:var(--amber-soft);color:#b37400}
+.pill.gray{background:#f1f3f7;color:var(--muted)}
+
+.bar{height:8px;background:#edf0f5;border-radius:99px;overflow:hidden}
+.bar>i{display:block;height:100%;background:linear-gradient(90deg,#5c7cfa,#3b5bdb);border-radius:99px;transition:width .3s}
+.bar.ok>i{background:linear-gradient(90deg,#20c997,#0ca678)}
+.bar.water>i{background:linear-gradient(90deg,#4dabf7,#1c7ed6)}
+
+.muted{color:var(--muted)}
+.small{font-size:12px}
+.tiny{font-size:11px}
+.divider{height:1px;background:var(--line);margin:14px 0}
+.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.input,.select,.textarea{width:100%;border:1px solid var(--line);border-radius:9px;padding:8px 11px;background:#fff;outline:none;font-size:13px}
+.input:focus,.select:focus,.textarea:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(59,91,219,.1)}
+.textarea{resize:vertical;min-height:84px;line-height:1.6}
+.field-label{display:block;font-size:12px;color:var(--muted);margin-bottom:5px;font-weight:600}
+
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.tabs button{border:1px solid var(--line);background:#fff;border-radius:99px;padding:6px 13px;font-size:12px;color:var(--muted)}
+.tabs button:hover{border-color:var(--brand);color:var(--brand)}
+.tabs button.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+
+.news-item{border:1px solid var(--line);border-radius:13px;background:#fff;padding:16px 18px;box-shadow:var(--shadow)}
+.news-item h3{margin:0 0 8px;font-size:15px;line-height:1.45}
+.news-meta{display:flex;align-items:center;gap:9px;flex-wrap:wrap;font-size:11.5px;color:var(--muted);margin-bottom:9px}
+.news-summary{margin:0 0 10px;color:#334155;font-size:13px;line-height:1.75}
+.news-points{margin:0;padding-left:18px;color:var(--muted);font-size:12px;line-height:1.8}
+.news-points li{margin-bottom:2px}
+
+.timeline{display:flex;flex-direction:column;gap:8px;max-height:340px;overflow:auto}
+.tl-row{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:9px;background:#f8fafc;border:1px solid #eef1f6;font-size:12.5px}
+.tl-time{font-weight:700;color:var(--brand);min-width:42px}
+.tl-tag{padding:2px 7px;border-radius:6px;background:#e7ecf7;color:var(--brand);font-size:11px;font-weight:600}
+.tl-note{margin-left:auto;color:var(--muted);font-size:11.5px}
+.tl-del{border:0;background:transparent;color:#94a3b8;font-size:12px;padding:2px 5px}
+.tl-del:hover{color:var(--rose)}
+
+.badge-box{display:flex;gap:8px;flex-wrap:wrap}
+.badge{display:flex;align-items:center;gap:7px;padding:7px 11px;border-radius:10px;background:#f8fafc;border:1px solid var(--line);font-size:12px;color:#94a3b8}
+.badge.earned{background:var(--amber-soft);border-color:#ffe8b3;color:#a15c00;font-weight:600}
+.badge svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.8}
+
+.word-card{border:1px solid var(--line);border-radius:13px;background:#fff;padding:15px 16px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:9px}
+.word-card.done{border-color:#b2f2e0;background:#fbfefd}
+.word-top{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.word-w{font-size:20px;font-weight:750;letter-spacing:-.02em}
+.word-pos{font-size:11px;color:var(--brand);background:var(--brand-soft);padding:1px 6px;border-radius:5px;font-weight:600}
+.word-ipa{font-size:12px;color:var(--muted);font-family:"Segoe UI",Arial,sans-serif}
+.word-cn{font-size:13px;color:#334155}
+.word-phrase{background:#f8fafc;border:1px solid #eef1f6;border-radius:9px;padding:8px 10px;font-size:12.5px}
+.word-phrase b{color:var(--brand);font-weight:700}
+.word-phrase span{color:var(--muted)}
+.word-ex{font-size:12.5px;color:#334155;line-height:1.65}
+.word-ex .zh{color:var(--muted);display:block;font-size:12px}
+.word-tip{font-size:11.5px;color:#7c5c1f;background:var(--amber-soft);border-radius:7px;padding:6px 9px}
+.word-actions{display:flex;gap:6px;align-items:center;margin-top:auto;padding-top:4px}
+.speak-btn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:5px 9px;font-size:11.5px;color:var(--muted);display:inline-flex;align-items:center;gap:5px}
+.speak-btn:hover{border-color:var(--brand);color:var(--brand)}
+.speak-btn svg{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:1.8}
+.word-pager{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:16px}
+
+.journal-q{margin-bottom:16px}
+.journal-q label{display:block;font-weight:700;font-size:13.5px;margin-bottom:7px}
+.journal-q label span{color:var(--brand);margin-right:7px}
+
+.weather-hero{background:linear-gradient(135deg,#2b4570,#4c6ef5);color:#fff;border-radius:var(--r);padding:22px 24px;box-shadow:var(--shadow)}
+.weather-hero .wh-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.weather-hero .wh-temp{font-size:46px;font-weight:750;line-height:1;letter-spacing:-.04em;margin:10px 0 4px}
+.weather-hero .wh-desc{font-size:15px;font-weight:600}
+.weather-hero .wh-metrics{display:flex;gap:22px;flex-wrap:wrap;margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.2)}
+.weather-hero .wh-metrics div{font-size:12px;opacity:.85}
+.weather-hero .wh-metrics b{display:block;font-size:15px;opacity:1;font-weight:700;margin-top:2px}
+.alert-item{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border-radius:10px;background:var(--amber-soft);color:#8a4b00;font-size:12.5px;margin-bottom:8px}
+.alert-item.calm{background:var(--ok-soft);color:#087f5b}
+.alert-item svg{width:16px;height:16px;flex:0 0 16px;stroke:currentColor;fill:none;stroke-width:1.9;margin-top:2px}
+.forecast-row{display:grid;grid-template-columns:90px 1fr 70px 72px;align-items:center;gap:10px;padding:10px 4px;border-bottom:1px solid var(--line);font-size:12.5px}
+.forecast-row:last-child{border-bottom:0}
+.forecast-row .t-range{font-weight:700;text-align:right}
+.forecast-row .pop{color:var(--brand);text-align:right;font-weight:600}
+.temp-track{height:6px;border-radius:99px;background:#edf0f5;position:relative;overflow:hidden}
+.temp-track i{position:absolute;height:100%;border-radius:99px;background:linear-gradient(90deg,#74c0fc,#ffa94d)}
+
+.todo-row{display:flex;align-items:center;gap:9px;padding:7px 2px;border-bottom:1px solid #f1f4f8;font-size:13px}
+.todo-row:last-child{border-bottom:0}
+.todo-row input[type=checkbox]{width:16px;height:16px;accent-color:var(--brand)}
+.todo-row.done span{text-decoration:line-through;color:var(--muted)}
+.todo-row button{border:0;background:transparent;color:#94a3b8;margin-left:auto;font-size:14px}
+.todo-row button:hover{color:var(--rose)}
+
+.gh-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.gh-card{border:1px solid var(--line);border-radius:13px;background:#fff;padding:16px 18px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px}
+.gh-card.saved{border-color:#b2f2e0;background:#fbfefd}
+.gh-head{display:flex;align-items:flex-start;gap:10px}
+.gh-rank{width:26px;height:26px;flex:0 0 26px;border-radius:8px;background:var(--brand-soft);color:var(--brand);font-size:12px;font-weight:750;display:grid;place-items:center}
+.gh-rank.top{background:var(--amber-soft);color:#b37400}
+.gh-avatar{width:30px;height:30px;flex:0 0 30px;border-radius:8px;background:#f1f3f7;border:1px solid var(--line)}
+.gh-title{font-size:14.5px;font-weight:750;line-height:1.4;letter-spacing:-.01em;word-break:break-word}
+.gh-title a{color:var(--ink);text-decoration:none}
+.gh-title a:hover{color:var(--brand);text-decoration:underline}
+.gh-owner{font-size:11.5px;color:var(--muted);font-weight:500}
+.gh-desc{margin:0;font-size:12.5px;color:#334155;line-height:1.65}
+.gh-desc-en{font-size:11.5px;color:#94a3b8;line-height:1.55;padding-left:10px;border-left:2px solid #e2e8f0}
+.gh-metrics{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+.gh-metric{display:inline-flex;align-items:center;gap:4px;padding:3px 8px;border-radius:7px;background:#f8fafc;border:1px solid #eef1f6;font-size:11.5px;color:var(--muted)}
+.gh-metric b{color:var(--ink);font-weight:700}
+.gh-metric.hot{background:var(--ok-soft);border-color:#c3fae8;color:#087f5b}
+.gh-metric.hot b{color:#087f5b}
+.gh-lang-dot{width:8px;height:8px;border-radius:50%;display:inline-block;background:#94a3b8}
+.gh-tags{display:flex;gap:5px;flex-wrap:wrap}
+.gh-tag{font-size:10.5px;padding:2px 7px;border-radius:6px;background:#f1f5f9;color:#475569}
+.gh-meta-line{font-size:11px;color:#94a3b8;line-height:1.6}
+.gh-actions{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-top:auto;padding-top:4px}
+.gh-note-box{width:100%;min-height:62px;font-size:12px}
+.gh-ov-row{display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid #f1f4f8;font-size:12.5px}
+.gh-ov-row:last-child{border-bottom:0}
+.gh-ov-row .ov-rank{color:var(--brand);font-weight:750;min-width:20px}
+.gh-ov-row a{color:var(--ink);text-decoration:none;font-weight:600;word-break:break-all}
+.gh-ov-row a:hover{color:var(--brand)}
+.gh-ov-row .ov-gain{margin-left:auto;white-space:nowrap;color:#087f5b;font-weight:700;font-size:11.5px}
+
+.toast{position:fixed;right:22px;bottom:22px;background:#111827;color:#fff;padding:10px 16px;border-radius:10px;font-size:12.5px;
+  box-shadow:0 8px 28px rgba(0,0,0,.2);opacity:0;transform:translateY(10px);pointer-events:none;transition:.22s;z-index:99}
+.toast.show{opacity:1;transform:translateY(0)}
+.foot-note{font-size:11px;color:#94a3b8;margin-top:18px;line-height:1.7}
+.hint{background:var(--brand-soft);border:1px solid #dbe4ff;color:#364fc7;border-radius:10px;padding:10px 13px;font-size:12px;line-height:1.7}
+
+@media (max-width:980px){
+  .g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g2{grid-template-columns:1fr}
+}
+@media (max-width:720px){
+  .app{flex-direction:column}
+  .sidebar{width:100%;flex:none;height:auto;position:static;padding:12px}
+  .brand{padding:2px 6px 10px}
+  .nav{flex-direction:row;overflow-x:auto;margin-top:10px;padding-bottom:4px}
+  .nav-label,.side-foot{display:none}
+  .nav button{width:auto;flex:0 0 auto;white-space:nowrap;padding:8px 12px}
+  .topbar{padding:0 14px;height:56px}
+  .top-date,.top-weather{display:none}
+  .content{padding:16px 14px 40px}
+  .g4,.g3{grid-template-columns:1fr}
+  .gh-grid{grid-template-columns:1fr}
+  .forecast-row{grid-template-columns:74px 1fr 58px 58px;gap:6px}
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">一</div>
+      <div>
+        <div class="brand-t">一人公司 · 工作台</div>
+        <div class="brand-s">SOLO COMPANY DESK</div>
+      </div>
+    </div>
+    <nav class="nav" id="nav">
+      <div class="nav-label">每日运营</div>
+      <button data-view="overview" class="active"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>今日总览</button>
+      <button data-view="news"><svg viewBox="0 0 24 24"><path d="M4 5h13v14H4z"/><path d="M17 9h3v8a2 2 0 0 1-2 2h-1"/><path d="M7 9h7M7 13h7M7 16h4"/></svg>AI 每日资讯<span class="badge" id="nav-news-count">15</span></button>
+      <button data-view="life"><svg viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 10.5A6 6 0 0 1 6 13.5C6 9.5 12 3 12 3z"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5"/></svg>生活时间记录</button>
+      <button data-view="english"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21z"/><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M8 7h8M8 10h5"/></svg>每日 AI 英语 50 词</button>
+      <button data-view="journal"><svg viewBox="0 0 24 24"><path d="M5 4h11l3 3v13H5z"/><path d="M16 4v4h3M8 12h8M8 16h6"/></svg>每日学习日志</button>
+      <button data-view="weather"><svg viewBox="0 0 24 24"><circle cx="9" cy="9" r="3.2"/><path d="M9 3v1.5M9 13.5V15M3 9h1.5M13.5 9H15M4.8 4.8l1 1M12.2 12.2l1 1M13.2 4.8l-1 1M5.8 12.2l-1 1"/><path d="M8 19h9a3 3 0 0 0 .4-5.97A4.5 4.5 0 0 0 8.6 14 2.5 2.5 0 0 0 8 19z"/></svg>荔湾天气提醒</button>
+      <button data-view="github"><svg viewBox="0 0 24 24"><path d="M9 19c-4 1.3-4-2.3-5.5-2.8M15 21v-3.4a3 3 0 0 0-.8-2.3c2.7-.3 5.6-1.4 5.6-6a4.7 4.7 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.4 0C6.1 1.6 5 1.9 5 1.9a4.3 4.3 0 0 0-.1 3.2A4.7 4.7 0 0 0 3.6 8.3c0 4.6 2.9 5.7 5.6 6a3 3 0 0 0-.8 2.3V21"/></svg>GitHub 热门<span class="badge" id="nav-gh-count">__GH_DAILY_COUNT__</span></button>
+    </nav>
+    <div class="side-foot"><span class="dot"></span>数据仅保存在本机浏览器<br>广州 · 荔湾区 / 一人公司日常</div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <h1 id="top-title">今日总览</h1>
+      <span class="top-date" id="top-date"></span>
+      <span class="top-spacer"></span>
+      <button class="top-weather" id="top-weather" data-goto="weather"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span id="top-weather-text">天气加载中</span></button>
+      <button class="ghost-btn" id="export-data" title="导出本机记录">导出备份</button>
+    </header>
+
+    <div class="content">
+      <!-- 今日总览 -->
+      <section class="view" id="view-overview">
+        <div class="section-head">
+          <h2>今天，把一人公司运转好</h2>
+          <p id="overview-sub"></p>
+          <span class="spacer"></span>
+          <button class="btn sm soft" data-goto="journal">写今日复盘</button>
+        </div>
+        <div class="grid g4" id="kpi-grid"></div>
+        <div class="grid g2" style="margin-top:16px">
+          <div class="stack">
+            <div class="card">
+              <div class="card-title">荔湾天气提醒<span class="sub" id="ov-weather-time"></span></div>
+              <div id="ov-weather-alerts"></div>
+              <button class="btn sm line" data-goto="weather">查看 7 日预报</button>
+            </div>
+            <div class="card">
+              <div class="card-title">今日待办<span class="sub">一人公司 · 保持聚焦</span></div>
+              <div class="row" style="margin-bottom:10px">
+                <input class="input" id="todo-input" placeholder="输入一件今天要完成的事，回车添加" maxlength="80">
+                <button class="btn sm" id="todo-add">添加</button>
+              </div>
+              <div id="todo-list"></div>
+            </div>
+          </div>
+          <div class="stack">
+            <div class="card">
+              <div class="card-title">AI 今日速览<span class="sub">采集窗口 12-26 10:00 — 12-27 10:00</span></div>
+              <div id="ov-news" class="stack" style="gap:9px"></div>
+              <button class="btn sm soft" style="margin-top:12px" data-goto="news">阅读全部 15 条资讯</button>
+            </div>
+            <div class="card">
+              <div class="card-title">GitHub 今日热门<span class="sub">按今日新增 Star</span></div>
+              <div id="ov-github"></div>
+              <button class="btn sm soft" style="margin-top:10px" data-goto="github">查看日榜 / 周榜与学习清单</button>
+            </div>
+            <div class="card">
+              <div class="card-title">今日时间轴<span class="sub" id="ov-timeline-count"></span></div>
+              <div class="timeline" id="ov-timeline"></div>
+            </div>
+          </div>
+        </div>
+        <div class="foot-note">数据来源：AI 简报已落盘至「AI资讯简报/2026-12/AI日报-2026-12-27.md」；天气来自 Open-Meteo 公共接口（广州荔湾区 23.1246, 113.2407）；打卡、单词进度与日志保存在浏览器本地。</div>
+      </section>
+
+      <!-- AI 每日资讯 -->
+      <section class="view" id="view-news" hidden>
+        <div class="section-head">
+          <h2>AI 每日资讯简报</h2>
+          <p>__BRIEF_META__</p>
+        </div>
+        <div class="card" style="margin-bottom:16px">
+          <div class="card-title">今日速览</div>
+          <div id="news-highlights" class="stack" style="gap:6px"></div>
+        </div>
+        <div class="row" style="margin-bottom:14px">
+          <input class="input" id="news-search" placeholder="搜索标题、来源、摘要关键词" style="max-width:330px">
+          <span class="muted small" id="news-count"></span>
+        </div>
+        <div class="tabs" id="news-tabs"></div>
+        <div class="stack" id="news-list"></div>
+      </section>
+
+      <!-- 生活时间记录 -->
+      <section class="view" id="view-life" hidden>
+        <div class="section-head">
+          <h2>生活时间记录</h2>
+          <p id="life-date-label"></p>
+          <span class="spacer"></span>
+          <a class="btn sm" href="https://checkin-qrcode-tile.app.workbuddy.host/?sharecode=BQO4JDFT5D" target="_blank" rel="noopener">打开官方自律打卡工具</a>
+        </div>
+        <div class="hint">喝水、早睡早起、运动、学习、体重、步行等习惯也可在官方打卡工具中长期使用并累积成就徽章；本页用于在本机记录精确时间点与睡眠时长，两者互补。</div>
+        <div class="grid g2" style="margin-top:16px">
+          <div class="card">
+            <div class="card-title">喝水记录<span class="sub">目标 8 杯 / 2000 ml</span></div>
+            <div class="row" style="gap:18px;align-items:flex-end">
+              <div><div class="num" id="water-count" style="font-size:38px;font-weight:750;line-height:1">0</div><div class="small muted">已喝杯数 · 每杯 250 ml</div></div>
+              <div style="flex:1;min-width:120px"><div class="bar water" style="margin-bottom:8px"><i id="water-bar" style="width:0"></i></div><div class="tiny muted" id="water-ml">0 / 2000 ml</div></div>
+            </div>
+            <div class="row" style="margin-top:14px">
+              <button class="btn" id="water-add">+ 喝一杯水</button>
+              <button class="btn line sm" id="water-undo">撤销上一杯</button>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-title">睡觉与起床时间<span class="sub">自动计算睡眠时长</span></div>
+            <div class="grid g2" style="gap:12px">
+              <div><label class="field-label">入睡时间</label><input class="input" type="time" id="sleep-bed"></div>
+              <div><label class="field-label">起床时间</label><input class="input" type="time" id="sleep-wake"></div>
+            </div>
+            <div class="row" style="margin-top:12px">
+              <button class="btn ok" id="sleep-save">保存作息</button>
+              <span class="pill green" id="sleep-duration">尚未记录</span>
+            </div>
+            <div class="tiny muted" style="margin-top:9px">跨天自动处理：例如 23:30 入睡、07:10 起床计为 7 小时 40 分。</div>
+          </div>
+        </div>
+        <div class="grid g2" style="margin-top:16px">
+          <div class="card">
+            <div class="card-title">快捷打卡<span class="sub">点击即记录当前时间</span></div>
+            <div class="row" id="quick-checkins"></div>
+            <div class="divider"></div>
+            <div class="row">
+              <input class="input" id="custom-key" placeholder="自定义项目，如：冥想 / 散步" style="max-width:220px">
+              <input class="input" type="time" id="custom-time" style="max-width:120px">
+              <button class="btn sm soft" id="custom-add">添加记录</button>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-title">今日时间轴<span class="sub" id="life-tl-count"></span></div>
+            <div class="timeline" id="life-timeline"></div>
+          </div>
+        </div>
+        <div class="card" style="margin-top:16px">
+          <div class="card-title">成就徽章<span class="sub">按本机记录自动解锁</span></div>
+          <div class="badge-box" id="badge-box"></div>
+        </div>
+        <div class="card" style="margin-top:16px">
+          <div class="card-title">最近 7 天记录<span class="sub">有记录的日期会点亮</span></div>
+          <div class="row" id="week-strip"></div>
+        </div>
+      </section>
+
+      <!-- 每日英语 50 词 -->
+      <section class="view" id="view-english" hidden>
+        <div class="section-head">
+          <h2>每日 AI 英语 50 词</h2>
+          <p>__WORD_GROUP__ · 带英美 IPA 音标、常用短语、地道例句与记忆提示 · 10 个 AI 技术与应用主题</p>
+        </div>
+        <div class="card" style="margin-bottom:16px">
+          <div class="row" style="gap:18px;align-items:flex-end">
+            <div><div class="num" id="mastered-count" style="font-size:34px;font-weight:750;line-height:1">0</div><div class="small muted">已掌握 / __WORD_COUNT__ 词</div></div>
+            <div style="flex:1;min-width:160px"><div class="bar ok" style="margin-bottom:8px"><i id="mastered-bar" style="width:0"></i></div><div class="tiny muted" id="mastered-pct">0% 完成</div></div>
+            <button class="btn sm line" id="reset-mastered">重置全部掌握标记</button>
+          </div>
+          <div class="hint" style="margin-top:14px">教学建议：一次背 50 个新词遗忘负担较高，建议按主题分 2 组（25 + 25）学习，先过音标与短语，再例句跟读；优先复习已标记词，配合间隔重复（当天 / 次日 / 3 天后）。</div>
+        </div>
+        <div class="row" style="margin-bottom:12px">
+          <input class="input" id="word-search" placeholder="搜索单词、释义或短语" style="max-width:280px">
+          <select class="select" id="word-status" style="max-width:130px"><option value="all">全部状态</option><option value="todo">未掌握</option><option value="done">已掌握</option></select>
+          <span class="muted small" id="word-count"></span>
+          <span class="spacer" style="flex:1"></span>
+          <button class="btn sm line" id="word-toggle-page">每页 10 词 / 显示全部</button>
+        </div>
+        <div class="tabs" id="word-tabs"></div>
+        <div class="grid g3" id="word-grid"></div>
+        <div class="word-pager" id="word-pager"></div>
+        <div class="card" style="margin-top:18px">
+          <div class="card-title">每日四项技能最小练习方案<span class="sub">来自英语学习陪跑方法</span></div>
+          <div class="grid g4" id="skill-plan"></div>
+        </div>
+      </section>
+
+      <!-- 每日学习日志 -->
+      <section class="view" id="view-journal" hidden>
+        <div class="section-head">
+          <h2>每日学习日志</h2>
+          <p>用 4 个固定问题完成复盘 · 按统一格式保存，可导出 Markdown 归档</p>
+        </div>
+        <div class="card">
+          <div class="row" style="margin-bottom:16px">
+            <label class="field-label" style="margin:0">日志日期</label>
+            <input class="input" type="date" id="journal-date" style="max-width:170px">
+            <button class="btn sm line" type="button" id="journal-today">回到今天</button>
+            <span class="spacer" style="flex:1"></span>
+            <span class="pill blue" id="journal-status">尚未保存</span>
+          </div>
+          <form id="journal-form">
+            <div class="journal-q"><label><span>01</span>今天学到了什么</label><textarea class="textarea" id="jq1" placeholder="新知识、新技能、新认知…"></textarea></div>
+            <div class="journal-q"><label><span>02</span>今天遇到什么挑战</label><textarea class="textarea" id="jq2" placeholder="卡在哪一步？具体困难是什么…"></textarea></div>
+            <div class="journal-q"><label><span>03</span>今天最值得肯定的进展</label><textarea class="textarea" id="jq3" placeholder="完成了什么事、有什么突破…"></textarea></div>
+            <div class="journal-q"><label><span>04</span>明天准备做什么改进</label><textarea class="textarea" id="jq4" placeholder="只选一两个最值得改的变量…"></textarea></div>
+            <div class="row">
+              <button class="btn" type="submit" id="journal-save-btn">保存今日复盘</button>
+              <button class="btn line" type="button" id="journal-export">导出该日 Markdown</button>
+              <span class="small muted" id="journal-summary"></span>
+            </div>
+          </form>
+        </div>
+        <div class="card" style="margin-top:16px">
+          <div class="card-title">往期日志<span class="sub">点击日期回看或继续补充</span></div>
+          <div id="journal-history" class="row"></div>
+        </div>
+      </section>
+
+      <!-- 荔湾天气提醒 -->
+      <section class="view" id="view-weather" hidden>
+        <div class="section-head">
+          <h2>广州荔湾区 · 天气提醒</h2>
+          <p id="weather-updated"></p>
+          <span class="spacer"></span>
+          <button class="btn sm soft" id="weather-refresh">刷新实时天气</button>
+        </div>
+        <div class="weather-hero" id="weather-hero"></div>
+        <div class="grid g2" style="margin-top:16px">
+          <div class="card">
+            <div class="card-title">今日智能提醒<span class="sub">结合气温、降水、湿度与体感</span></div>
+            <div id="weather-alerts"></div>
+            <div class="tiny muted">提醒条件：降水概率 ≥ 30% 带伞 · 日温差 ≥ 8℃ 添衣 · 体感 ≤ 10℃ 保暖 · 湿度 &lt; 40% 补水 · 最高温 ≥ 25℃ 防暑</div>
+          </div>
+          <div class="card">
+            <div class="card-title">日出日落与穿衣建议<span class="sub">广州荔湾区</span></div>
+            <div id="weather-sun"></div>
+          </div>
+        </div>
+        <div class="card" style="margin-top:16px">
+          <div class="card-title">未来 7 天预报</div>
+          <div id="forecast-list"></div>
+        </div>
+      </section>
+
+      <!-- GitHub 热门项目 -->
+      <section class="view" id="view-github" hidden>
+        <div class="section-head">
+          <h2>GitHub 热门项目</h2>
+          <p>__GH_META__</p>
+        </div>
+        <div class="hint" style="margin-bottom:16px">日榜 / 周榜取自 GitHub Trending 官方「新增 Star 最多」排行，项目英文简介已译为中文（可一键切换显示英文原文），并补充 Topics、开源协议、官网与最近更新时间。看到感兴趣的项目可加入「学习清单」、标记已学并写学习笔记，方便按自己的节奏逐步了解。</div>
+        <div class="grid g3" style="margin-bottom:16px" id="gh-stats"></div>
+        <div class="tabs" id="gh-tabs"></div>
+        <div class="row" style="margin-bottom:14px">
+          <input class="input" id="gh-search" placeholder="搜索项目名、描述、语言、标签" style="max-width:300px">
+          <select class="select" id="gh-lang" style="max-width:140px"></select>
+          <select class="select" id="gh-sort" style="max-width:155px">
+            <option value="rank">榜单顺序</option>
+            <option value="period">新增 Star 最多</option>
+            <option value="stars">总 Star 最多</option>
+            <option value="forks">Fork 最多</option>
+          </select>
+          <span class="muted small" id="gh-count"></span>
+          <span class="spacer" style="flex:1"></span>
+          <button class="btn sm line" id="gh-en-toggle">隐藏英文原文</button>
+        </div>
+        <div class="gh-grid" id="gh-list"></div>
+      </section>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const WORDS = __WORDS_JSON__;
+const NEWS = __NEWS_JSON__;
+const NEWS_HIGHLIGHTS = __HIGHLIGHTS_JSON__;
+const WEATHER_SNAPSHOT = __WEATHER_JSON__;
+const GH = __GH_JSON__;
+
+const OFFICIAL_CHECKIN_URL = "https://checkin-qrcode-tile.app.workbuddy.host/?sharecode=BQO4JDFT5D";
+const PREFIX = "solo_desk_v1_";
+const $ = (s, root=document) => root.querySelector(s);
+const $$ = (s, root=document) => Array.from(root.querySelectorAll(s));
+const pad = n => String(n).padStart(2,"0");
+const todayKey = () => { const d=new Date(); return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate()); };
+const nowTime = () => { const d=new Date(); return pad(d.getHours())+":"+pad(d.getMinutes()); };
+const esc = s => String(s??"").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function read(k, def){ try{ const v=localStorage.getItem(PREFIX+k); return v?JSON.parse(v):def; }catch(e){ return def; } }
+function write(k, v){ try{ localStorage.setItem(PREFIX+k, JSON.stringify(v)); }catch(e){ toast("本地存储不可用，记录未能保存"); } }
+let toastTimer;
+function toast(msg){ const t=$("#toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(toastTimer); toastTimer=setTimeout(()=>t.classList.remove("show"),2400); }
+
+const VIEW_TITLES = {overview:"今日总览",news:"AI 每日资讯",life:"生活时间记录",english:"每日 AI 英语 50 词",journal:"每日学习日志",weather:"荔湾天气提醒",github:"GitHub 热门"};
+function goto(view){
+  if(!VIEW_TITLES[view]) view="overview";
+  $$(".view").forEach(el=>el.hidden = el.id !== "view-"+view);
+  $$("#nav button").forEach(b=>b.classList.toggle("active", b.dataset.view===view));
+  $("#top-title").textContent = VIEW_TITLES[view];
+  try{ location.hash = view; }catch(e){}
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+$("#nav").addEventListener("click", e=>{ const b=e.target.closest("button[data-view]"); if(b) goto(b.dataset.view); });
+document.addEventListener("click", e=>{ const b=e.target.closest("[data-goto]"); if(b) goto(b.dataset.goto); });
+
+/* ---------- 天气 ---------- */
+const WMO = {0:"晴",1:"大部晴朗",2:"局部多云",3:"阴",45:"雾",48:"冻雾",51:"小毛毛雨",53:"毛毛雨",55:"浓毛毛雨",56:"冻毛毛雨",57:"浓冻毛毛雨",61:"小雨",63:"中雨",65:"大雨",66:"冻雨",67:"强冻雨",71:"小雪",73:"中雪",75:"大雪",77:"雪粒",80:"小阵雨",81:"阵雨",82:"强阵雨",85:"小阵雪",86:"强阵雪",95:"雷阵雨",96:"雷暴伴冰雹",99:"强雷暴伴冰雹"};
+const wmoText = c => WMO[c] || ("天气代码 "+c);
+let weather = read("weather", WEATHER_SNAPSHOT);
+let weatherIsLive = false;
+function weatherUrl(){ return "https://api.open-meteo.com/v1/forecast?latitude=23.1246&longitude=113.2407&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,sunrise,sunset&timezone=Asia%2FShanghai&forecast_days=7"; }
+async function refreshWeather(silent){
+  try{
+    const c = new AbortController(); const tid=setTimeout(()=>c.abort(),8000);
+    const r = await fetch(weatherUrl(), {signal:c.signal}); clearTimeout(tid);
+    if(!r.ok) throw new Error("HTTP "+r.status);
+    const j = await r.json();
+    if(!j.current || !j.daily) throw new Error("返回数据不完整");
+    weather = {current:j.current, daily:j.daily, fetchedAt:new Date().toISOString()};
+    write("weather", weather); weatherIsLive = true;
+    renderWeather(); renderOverview();
+    if(!silent) toast("已获取荔湾区最新天气");
+  }catch(err){
+    weatherIsLive = false;
+    if(!silent) toast("实时天气暂不可用，显示最近一次可用数据");
+    renderWeather(); renderOverview();
+  }
+}
+function weatherAlerts(){
+  const c=weather.current, d=weather.daily, t=c.temperature_2m, feel=c.apparent_temperature, hum=c.relative_humidity_2m;
+  const max=d.temperature_2m_max[0], min=d.temperature_2m_min[0], pop=d.precipitation_probability_max[0]||0;
+  const a=[];
+  if(pop>=30) a.push({t:"降水概率 "+pop+"%，出门记得带伞，注意路面湿滑。",calm:false});
+  if(max-min>=8) a.push({t:"今日温差 "+(max-min).toFixed(1)+"℃，建议洋葱式穿衣，早晚加件外套。",calm:false});
+  if(feel<=10) a.push({t:"体感 "+feel.toFixed(1)+"℃，偏凉，注意颈部与手脚保暖。",calm:false});
+  if(hum<40) a.push({t:"相对湿度 "+hum+"%，空气干燥，记得按时喝水；<a href=\"#\" data-goto=\"life\" class=\"muted\" style=\"text-decoration:underline\">去打卡喝水</a>。",calm:false,html:true});
+  if(max>=25) a.push({t:"最高温 "+max.toFixed(1)+"℃，午后偏暖，注意防晒补水。",calm:false});
+  if(!a.length) a.push({t:"今日天气平稳，无明显降雨或剧烈温差，适合安排深度工作。",calm:true});
+  return a;
+}
+function renderWeather(){
+  const c=weather.current, d=weather.daily;
+  const src = weatherIsLive ? "实时数据" : "缓存快照";
+  $("#weather-updated").textContent = "数据时间 "+c.time.replace("T"," ")+" · "+src+" · 坐标 23.1246, 113.2407";
+  $("#top-weather-text").textContent = wmoText(c.weather_code)+" "+c.temperature_2m.toFixed(1)+"℃";
+  $("#weather-hero").innerHTML =
+    '<div class="wh-top"><div><div style="font-size:12px;opacity:.8">广州市 · 荔湾区</div>'+
+    '<div class="wh-temp num">'+c.temperature_2m.toFixed(1)+'<span style="font-size:20px;font-weight:500">℃</span></div>'+
+    '<div class="wh-desc">'+wmoText(c.weather_code)+' · 今日 '+d.temperature_2m_min[0].toFixed(1)+'℃ ~ '+d.temperature_2m_max[0].toFixed(1)+'℃</div></div>'+
+    '<span class="pill" style="background:rgba(255,255,255,.18);color:#fff">'+src+'</span></div>'+
+    '<div class="wh-metrics"><div>体感温度<b class="num">'+c.apparent_temperature.toFixed(1)+'℃</b></div>'+
+    '<div>相对湿度<b class="num">'+c.relative_humidity_2m+'%</b></div>'+
+    '<div>风速<b class="num">'+c.wind_speed_10m.toFixed(1)+' km/h</b></div>'+
+    '<div>当前降水<b class="num">'+c.precipitation.toFixed(1)+' mm</b></div>'+
+    '<div>今日降水概率<b class="num">'+(d.precipitation_probability_max[0]||0)+'%</b></div></div>';
+  const alerts = weatherAlerts();
+  const icon = '<svg viewBox="0 0 24 24"><path d="M12 3l7 12H5z"/><path d="M12 9v4M12 17h.01"/></svg>';
+  $("#weather-alerts").innerHTML = alerts.map(a=>'<div class="alert-item '+(a.calm?"calm":"")+'">'+icon+'<div>'+(a.html?a.t:esc(a.t))+'</div></div>').join("");
+  $("#ov-weather-alerts").innerHTML = $("#weather-alerts").innerHTML;
+  $("#ov-weather-time").textContent = c.time.replace("T"," ");
+  const rise=d.sunrise[0].slice(11), set=d.sunset[0].slice(11);
+  const minAll=Math.min(...d.temperature_2m_min), maxAll=Math.max(...d.temperature_2m_max);
+  let advice="早晚偏凉，建议薄外套加长袖；室内外温差不大。";
+  if(d.temperature_2m_max[0]>=22) advice="白天温暖，可穿单衣或薄衬衫，早晚备外套。";
+  else if(d.temperature_2m_max[0]<=14) advice="全天偏凉，建议毛衣或厚外套，注意保暖。";
+  if(d.precipitation_probability_max[0]>=30) advice+=" 有降水可能，备雨具。";
+  $("#weather-sun").innerHTML =
+    '<div class="grid g2" style="gap:10px;margin-bottom:14px"><div style="background:#f8fafc;padding:12px;border-radius:10px"><div class="tiny muted">日出</div><div class="num" style="font-size:22px;font-weight:700">'+rise+'</div></div>'+
+    '<div style="background:#f8fafc;padding:12px;border-radius:10px"><div class="tiny muted">日落</div><div class="num" style="font-size:22px;font-weight:700">'+set+'</div></div></div>'+
+    '<div class="small" style="color:#334155"><b>穿衣建议：</b>'+advice+'</div>'+
+    '<div class="tiny muted" style="margin-top:10px">未来 7 天最低 '+minAll.toFixed(1)+'℃，最高 '+maxAll.toFixed(1)+'℃。</div>';
+  $("#forecast-list").innerHTML = d.time.map((day,i)=>{
+    const lo=d.temperature_2m_min[i], hi=d.temperature_2m_max[i];
+    const left=(lo-minAll)/(maxAll-minAll||1)*100, width=(hi-lo)/(maxAll-minAll||1)*100;
+    return '<div class="forecast-row"><div>'+(i===0?"今天":day.slice(5))+'</div>'+
+      '<div><div class="small">'+wmoText(d.weather_code[i])+'</div><div class="temp-track" style="margin-top:5px"><i style="left:'+left.toFixed(1)+'%;width:'+Math.max(width,4).toFixed(1)+'%"></i></div></div>'+
+      '<div class="t-range num">'+hi.toFixed(0)+'° / '+lo.toFixed(0)+'°</div>'+
+      '<div class="pop num">'+(d.precipitation_probability_max[i]||0)+'%</div></div>';
+  }).join("");
+}
+$("#weather-refresh").onclick = ()=>refreshWeather(false);
+$("#top-weather").onclick = ()=>goto("weather");
+
+/* ---------- AI 资讯 ---------- */
+let newsCat="全部", newsQuery="";
+const CATS = ["全部","一、AI 技术突破与研究进展","二、行业动态与重大新闻","三、企业与机构产品发布更新","四、AI 政策法规变化","五、学术前沿论文摘要"];
+const catShort = c => c.replace(/^[一二三四五]、/,"").replace("AI 技术突破与研究进展","技术突破").replace("行业动态与重大新闻","行业动态").replace("企业与机构产品发布更新","产品发布").replace("AI 政策法规变化","政策法规").replace("学术前沿论文摘要","学术前沿");
+const catPill = c => ({技术突破:"blue",行业动态:"orange",产品发布:"green",政策法规:"rose",学术前沿:"amber"}[catShort(c)]||"gray");
+$("#nav-news-count").textContent = NEWS.length;
+$("#news-highlights").innerHTML = NEWS_HIGHLIGHTS.map((h,i)=>'<div class="small" style="color:#334155"><b style="color:var(--brand)">'+(i+1)+'.</b> 【'+esc(h.tag)+'】'+esc(h.text)+'</div>').join("");
+$("#ov-news").innerHTML = NEWS_HIGHLIGHTS.slice(0,5).map((h,i)=>'<div class="small" style="color:#334155"><b style="color:var(--brand)">'+(i+1)+'.</b> 【'+esc(h.tag)+'】'+esc(h.text)+'</div>').join("");
+function renderNews(){
+  $("#news-tabs").innerHTML = CATS.map(c=>'<button class="'+(newsCat===c?"active":"")+'" data-cat="'+esc(c)+'">'+(c==="全部"?"全部":catShort(c))+'</button>').join("");
+  const q=newsQuery.trim().toLowerCase();
+  const list=NEWS.filter(n=>(newsCat==="全部"||n.cat===newsCat)&&(!q||(n.title+n.source+n.summary+n.points.join(" ")).toLowerCase().includes(q)));
+  $("#news-count").textContent = "显示 "+list.length+" / "+NEWS.length+" 条";
+  $("#news-list").innerHTML = list.map(n=>
+    '<article class="news-item"><div class="row" style="margin-bottom:7px"><span class="pill '+catPill(n.cat)+'">'+catShort(n.cat)+'</span>'+
+    '<span class="tiny muted">'+esc(n.time)+'</span></div><h3>'+esc(n.title)+'</h3>'+
+    '<div class="news-meta"><span>来源：'+esc(n.source)+'</span><span>·</span><a href="'+esc(n.url)+'" target="_blank" rel="noopener">原文链接</a></div>'+
+    '<p class="news-summary">'+esc(n.summary)+'</p>'+
+    '<ul class="news-points">'+n.points.map(p=>'<li>'+esc(p)+'</li>').join("")+'</ul></article>').join("")
+    || '<div class="card muted">没有匹配的资讯条目</div>';
+}
+$("#news-tabs").addEventListener("click", e=>{ const b=e.target.closest("button[data-cat]"); if(b){ newsCat=b.dataset.cat; renderNews(); } });
+$("#news-search").addEventListener("input", e=>{ newsQuery=e.target.value; renderNews(); });
+
+/* ---------- 生活时间记录 ---------- */
+const QUICK = ["早起","运动","学习 30 分钟","专注工作","冥想","散步","早睡","复盘"];
+function lifeAll(){ return read("life", {}); }
+function lifeToday(){ const a=lifeAll(), k=todayKey(); if(!a[k]) a[k]={water:[],sleep:{},checkins:[],custom:[]}; return a[k]; }
+function saveLifeToday(d){ const a=lifeAll(); a[todayKey()]=d; write("life", a); }
+function dayEvents(d){
+  const ev=[];
+  (d.water||[]).forEach(w=>ev.push({t:w.t,tag:"喝水",note:w.ml+" ml",type:"water"}));
+  if(d.sleep&&d.sleep.bed) ev.push({t:d.sleep.bed,tag:"入睡",note:"",type:"sleep"});
+  if(d.sleep&&d.sleep.wake) ev.push({t:d.sleep.wake,tag:"起床",note:sleepText(d.sleep),type:"sleep"});
+  (d.checkins||[]).forEach(c=>ev.push({t:c.t,tag:c.k,note:"",type:"checkin"}));
+  (d.custom||[]).forEach(c=>ev.push({t:c.t,tag:c.k,note:c.note||"",type:"custom"}));
+  return ev.sort((a,b)=>a.t.localeCompare(b.t));
+}
+function sleepMin(s){
+  if(!s||!s.bed||!s.wake) return null;
+  const [bh,bm]=s.bed.split(":").map(Number), [wh,wm]=s.wake.split(":").map(Number);
+  let m=(wh*60+wm)-(bh*60+bm); if(m<=0) m+=1440; return m;
+}
+function sleepText(s){ const m=sleepMin(s); return m===null?"":(Math.floor(m/60)+" 小时 "+(m%60)+" 分"); }
+function renderLife(){
+  const d=lifeToday(), ev=dayEvents(d);
+  $("#life-date-label").textContent = todayKey()+" · 所有时间均为本机时区";
+  const cups=(d.water||[]).length;
+  $("#water-count").textContent=cups;
+  $("#water-bar").style.width=Math.min(100,cups/8*100)+"%";
+  $("#water-ml").textContent=(cups*250)+" / 2000 ml";
+  $("#sleep-bed").value=d.sleep?.bed||"";
+  $("#sleep-wake").value=d.sleep?.wake||"";
+  $("#sleep-duration").textContent = sleepMin(d.sleep)?("睡眠 "+sleepText(d.sleep)):"尚未记录";
+  $("#quick-checkins").innerHTML = QUICK.map(k=>'<button class="btn sm line" data-quick="'+esc(k)+'">'+esc(k)+'</button>').join("");
+  const tl = ev.map((x,i)=>'<div class="tl-row"><span class="tl-time num">'+esc(x.t)+'</span><span class="tl-tag">'+esc(x.tag)+'</span>'+
+    '<span class="tl-note">'+esc(x.note)+'</span>'+(x.type==="water"||x.type==="custom"||x.type==="checkin"?'<button class="tl-del" data-del="'+i+'" title="删除">×</button>':'')+'</div>').join("");
+  $("#life-timeline").innerHTML = tl || '<div class="muted small" style="padding:18px 0;text-align:center">今天还没有记录，先喝一杯水吧</div>';
+  $("#life-tl-count").textContent = "共 "+ev.length+" 条";
+  $("#ov-timeline").innerHTML = $("#life-timeline").innerHTML;
+  $("#ov-timeline-count").textContent = "共 "+ev.length+" 条";
+  const all=lifeAll();
+  const activeDays=Object.keys(all).filter(k=>dayEvents(all[k]).length>0);
+  let streak=0; const dt=new Date();
+  for(;;){ const k=dt.getFullYear()+"-"+pad(dt.getMonth()+1)+"-"+pad(dt.getDate());
+    if(activeDays.includes(k)){ streak++; dt.setDate(dt.getDate()-1); } else break; }
+  const badges=[
+    ["饮水达标", cups>=8],["睡眠 7 小时以上", (sleepMin(d.sleep)||0)>=420],
+    ["今日记录满 3 条", ev.length>=3],["连续记录 3 天", streak>=3],
+    ["连续记录 7 天", streak>=7]
+  ];
+  const star='<svg viewBox="0 0 24 24"><path d="M12 3l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 18l-5.8 3 1.1-6.5-4.7-4.6 6.5-.9z"/></svg>';
+  $("#badge-box").innerHTML = badges.map(([n,ok])=>'<div class="badge '+(ok?"earned":"")+'">'+star+esc(n)+'</div>').join("");
+  $("#week-strip").innerHTML = Array.from({length:7},(_,i)=>{
+    const dd=new Date(); dd.setDate(dd.getDate()-(6-i));
+    const k=dd.getFullYear()+"-"+pad(dd.getMonth()+1)+"-"+pad(dd.getDate());
+    const cnt=dayEvents(all[k]||{}).length;
+    return '<div style="text-align:center;min-width:62px"><div style="height:34px;width:34px;margin:0 auto;border-radius:9px;display:grid;place-items:center;font-weight:700;font-size:12px;'+
+      (cnt?'background:var(--ok-soft);color:var(--ok);border:1px solid #b2f2e0':'background:#f1f3f7;color:#94a3b8')+'">'+(cnt||"—")+'</div><div class="tiny muted" style="margin-top:4px">'+k.slice(5)+'</div></div>';
+  }).join("");
+}
+$("#water-add").onclick = ()=>{ const d=lifeToday(); d.water=d.water||[]; d.water.push({t:nowTime(),ml:250}); saveLifeToday(d); renderLife(); renderOverview(); toast("已记录喝水 250 ml"); };
+$("#water-undo").onclick = ()=>{ const d=lifeToday(); if(!d.water?.length){ toast("今天还没有喝水记录"); return; } d.water.pop(); saveLifeToday(d); renderLife(); renderOverview(); };
+$("#sleep-save").onclick = ()=>{ const d=lifeToday(); const bed=$("#sleep-bed").value, wake=$("#sleep-wake").value;
+  if(!bed||!wake){ toast("请填写入睡与起床时间"); return; } d.sleep={bed,wake}; saveLifeToday(d); renderLife(); renderOverview(); toast("作息已保存："+sleepText(d.sleep)); };
+$("#quick-checkins").addEventListener("click", e=>{ const b=e.target.closest("button[data-quick]"); if(!b) return;
+  const d=lifeToday(); d.checkins=d.checkins||[]; d.checkins.push({k:b.dataset.quick,t:nowTime()}); saveLifeToday(d); renderLife(); renderOverview(); toast("已打卡："+b.dataset.quick); });
+$("#custom-add").onclick = ()=>{ const k=$("#custom-key").value.trim(), t=$("#custom-time").value||nowTime();
+  if(!k){ toast("请填写自定义项目名称"); return; } const d=lifeToday(); d.custom=d.custom||[]; d.custom.push({k,t,note:""});
+  saveLifeToday(d); $("#custom-key").value=""; renderLife(); renderOverview(); toast("已添加记录"); };
+$("#life-timeline").addEventListener("click", e=>{
+  const b=e.target.closest("button[data-del]"); if(!b) return;
+  const idx=Number(b.dataset.del), ev=dayEvents(lifeToday()), item=ev[idx]; if(!item) return;
+  const d=lifeToday();
+  if(item.type==="water"){ const wi=(d.water||[]).findIndex(w=>w.t===item.t); if(wi>=0) d.water.splice(wi,1); }
+  else if(item.type==="custom"){ const ci=(d.custom||[]).findIndex(c=>c.t===item.t&&c.k===item.tag); if(ci>=0) d.custom.splice(ci,1); }
+  else if(item.type==="checkin"){ const ci=(d.checkins||[]).findIndex(c=>c.t===item.t&&c.k===item.tag); if(ci>=0) d.checkins.splice(ci,1); }
+  saveLifeToday(d); renderLife(); renderOverview();
+});
+
+/* ---------- 每日英语 50 词 ---------- */
+const mastered=read("mastered", {});
+let wordGroup="全部", wordQuery="", wordStatus="all", showAllWords=false, wordPage=1;
+const PAGE_SIZE=10;
+const groups=["全部",...Array.from(new Set(WORDS.map(w=>w.g)))];
+function speak(text, lang){
+  if(!("speechSynthesis" in window)){ toast("当前浏览器不支持语音朗读，请参考音标"); return; }
+  try{
+    window.speechSynthesis.cancel();
+    const u=new SpeechSynthesisUtterance(text);
+    u.lang=lang; u.rate=.9;
+    const vs=window.speechSynthesis.getVoices();
+    const pref=vs.find(v=>v.lang.toLowerCase()===lang.toLowerCase())||vs.find(v=>v.lang.toLowerCase().startsWith(lang.slice(0,2).toLowerCase()));
+    if(pref) u.voice=pref;
+    u.onerror=()=>toast("朗读被浏览器拦截，请参考音标");
+    window.speechSynthesis.speak(u);
+  }catch(e){ toast("朗读失败，请参考音标"); }
+}
+const speakerIcon='<svg viewBox="0 0 24 24"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+function renderWords(){
+  $("#mastered-count").textContent=Object.keys(mastered).filter(k=>mastered[k]).length;
+  const pct=Math.round(Object.keys(mastered).filter(k=>mastered[k]).length/WORDS.length*100);
+  $("#mastered-bar").style.width=pct+"%"; $("#mastered-pct").textContent=pct+"% 完成";
+  $("#word-tabs").innerHTML=groups.map(g=>'<button class="'+(wordGroup===g?"active":"")+'" data-g="'+esc(g)+'">'+esc(g)+'</button>').join("");
+  const q=wordQuery.trim().toLowerCase();
+  let list=WORDS.filter(w=>(wordGroup==="全部"||w.g===wordGroup)&&(!q||(w.w+w.cn+w.p+w.pc+w.en).toLowerCase().includes(q))
+    &&(wordStatus==="all"||(wordStatus==="done")===!!mastered[w.w]));
+  const total=list.length;
+  if(!showAllWords){ const maxPage=Math.max(1,Math.ceil(total/PAGE_SIZE)); if(wordPage>maxPage) wordPage=maxPage;
+    list=list.slice((wordPage-1)*PAGE_SIZE,wordPage*PAGE_SIZE); }
+  $("#word-count").textContent="匹配 "+total+" 词"+(showAllWords?"（全部显示）":" · 第 "+wordPage+" 页");
+  $("#word-grid").innerHTML=list.map(w=>{
+    const done=!!mastered[w.w], ipa=(w.uk===w.us)?("英·美 "+w.uk):("英 "+w.uk+" · 美 "+w.us);
+    return '<article class="word-card '+(done?"done":"")+'">'+
+      '<div class="word-top"><span class="word-w">'+esc(w.w)+'</span><span class="word-pos">'+esc(w.pos)+'</span>'+
+      (done?'<span class="pill green" style="margin-left:auto">已掌握</span>':'')+'</div>'+
+      '<div class="word-ipa">'+esc(ipa)+'</div>'+
+      '<div class="word-cn">'+esc(w.cn)+' <span class="tiny muted">· '+esc(w.g)+'</span></div>'+
+      '<div class="word-phrase"><b>'+esc(w.p)+'</b> <span>'+esc(w.pc)+'</span></div>'+
+      '<div class="word-ex">'+esc(w.en)+'<span class="zh">'+esc(w.zc)+'</span></div>'+
+      '<div class="word-tip">'+esc(w.tip)+'</div>'+
+      '<div class="word-actions"><button class="speak-btn" data-speak="'+esc(w.w)+'" data-lang="en-GB">'+speakerIcon+'英音</button>'+
+      '<button class="speak-btn" data-speak="'+esc(w.w)+'" data-lang="en-US">'+speakerIcon+'美音</button>'+
+      '<button class="speak-btn" data-speak="'+esc(w.en)+'" data-lang="en-US">'+speakerIcon+'例句</button>'+
+      '<button class="btn sm '+(done?"ok":"soft")+'" style="margin-left:auto" data-master="'+esc(w.w)+'">'+(done?"取消掌握":"标记掌握")+'</button></div></article>';
+  }).join("")||'<div class="card muted">没有匹配的单词</div>';
+  const maxPage=Math.max(1,Math.ceil(total/PAGE_SIZE));
+  $("#word-pager").innerHTML=showAllWords?"":('<button class="btn sm line" id="pg-prev" '+(wordPage<=1?"disabled":"")+'>上一页</button>'+
+    '<span class="small muted num">'+wordPage+' / '+maxPage+'</span>'+
+    '<button class="btn sm line" id="pg-next" '+(wordPage>=maxPage?"disabled":"")+'>下一页</button>');
+  $("#pg-prev")&&($("#pg-prev").onclick=()=>{wordPage--;renderWords();});
+  $("#pg-next")&&($("#pg-next").onclick=()=>{wordPage++;renderWords();});
+}
+$("#word-tabs").addEventListener("click", e=>{ const b=e.target.closest("button[data-g]"); if(b){ wordGroup=b.dataset.g; wordPage=1; renderWords(); } });
+$("#word-search").addEventListener("input", e=>{ wordQuery=e.target.value; wordPage=1; renderWords(); });
+$("#word-status").addEventListener("change", e=>{ wordStatus=e.target.value; wordPage=1; renderWords(); });
+$("#word-toggle-page").onclick=()=>{ showAllWords=!showAllWords; renderWords(); };
+$("#word-grid").addEventListener("click", e=>{
+  const s=e.target.closest("button[data-speak]"); if(s){ speak(s.dataset.speak,s.dataset.lang); return; }
+  const m=e.target.closest("button[data-master]"); if(m){ const w=m.dataset.master; mastered[w]=!mastered[w]; write("mastered",mastered); renderWords(); renderOverview(); }
+});
+$("#reset-mastered").onclick=()=>{ if(!confirm("确定清除所有掌握标记吗？")) return; Object.keys(mastered).forEach(k=>delete mastered[k]); write("mastered",mastered); renderWords(); renderOverview(); };
+
+const SKILLS=[
+  ["听力","精听 1 分钟材料，逐句听写后对照原文，标出没听出的连读弱读。"],
+  ["口语","影子跟读：延迟 1 秒跟读并录音，对比音准与节奏。"],
+  ["阅读","300 词分级读物 + 拆 2 至 3 个长难句，不逐词查词典。"],
+  ["写作","5 句仿写：照抄好句换内容，先仿写再创作。"]
+];
+function renderSkillPlan(){
+  const key="skillplan_"+todayKey(), st=read(key,{});
+  $("#skill-plan").innerHTML=SKILLS.map(([k,desc],i)=>
+    '<label style="background:#f8fafc;border:1px solid var(--line);border-radius:10px;padding:11px;cursor:pointer">'+
+    '<div class="row" style="gap:7px"><input type="checkbox" data-skill="'+i+'" '+(st[i]?"checked":"")+'><b>'+k+'</b></div>'+
+    '<div class="tiny muted" style="margin-top:6px">'+desc+'</div></label>').join("");
+}
+$("#skill-plan").addEventListener("change", e=>{ const cb=e.target.closest("input[data-skill]"); if(!cb) return;
+  const key="skillplan_"+todayKey(), st=read(key,{}); st[cb.dataset.skill]=cb.checked; write(key,st); });
+
+/* ---------- 每日学习日志 ---------- */
+const QS=["今天学到了什么","今天遇到什么挑战","今天最值得肯定的进展","明天准备做什么改进"];
+const QHEADS=["今天学到了什么","今天遇到了什么挑战","今天最值得肯定的进展","明天准备做什么改进"];
+function journalAll(){ return read("journal", {}); }
+function journalDraft(){
+  return {q0:$("#jq1").value.trim(),q1:$("#jq2").value.trim(),q2:$("#jq3").value.trim(),q3:$("#jq4").value.trim()};
+}
+function saveJournal(date, silent, force){
+  const all=journalAll(), draft=journalDraft(), prev=all[date]||{};
+  const changed=QS.some((_,i)=>(draft["q"+i]||"")!==(prev["q"+i]||""));
+  if(!changed && prev.savedAt && !force) return false;
+  all[date]=Object.assign({},draft,{savedAt:nowTime()});
+  write("journal",all);
+  if(!silent) toast("学习日志已保存");
+  return true;
+}
+function loadJournal(date){
+  const entry=journalAll()[date]||{};
+  $("#journal-date").value=date;
+  ["#jq1","#jq2","#jq3","#jq4"].forEach((s,i)=>{ $(s).value=entry["q"+i]||""; });
+  $("#journal-status").textContent=entry.savedAt?("已保存 "+entry.savedAt):"尚未保存";
+  const filled=QS.filter((_,i)=>(entry["q"+i]||"").trim()).length;
+  $("#journal-summary").textContent="已填写 "+filled+" / 4 题";
+  $("#journal-save-btn").textContent=date===todayKey()?"保存今日复盘":"保存 "+date+" 复盘";
+}
+function switchJournal(date){
+  if(!date) return;
+  const cur=$("#journal-date").value||todayKey();
+  if(cur!==date && saveJournal(cur,true,false)) toast("已自动保存 "+cur+" 的输入");
+  loadJournal(date); renderJournalHistory();
+}
+function renderJournalHistory(){
+  const all=journalAll(), keys=Object.keys(all).sort().reverse();
+  $("#journal-history").innerHTML=keys.length?keys.map(k=>{
+    const cnt=QS.filter((_,i)=>(all[k]["q"+i]||"").trim()).length;
+    return '<button class="btn sm '+(k===$("#journal-date").value?"":"line")+'" data-jdate="'+k+'">'+k+' · '+cnt+'/4</button>';
+  }).join(""):'<span class="small muted">还没有保存过日志</span>';
+}
+$("#journal-form").addEventListener("submit", e=>{
+  e.preventDefault(); const date=$("#journal-date").value||todayKey();
+  saveJournal(date,false,true); loadJournal(date); renderJournalHistory();
+});
+$("#journal-date").addEventListener("change", e=>{ switchJournal(e.target.value); });
+$("#journal-today").addEventListener("click", ()=>{ switchJournal(todayKey()); });
+$("#journal-history").addEventListener("click", e=>{ const b=e.target.closest("button[data-jdate]"); if(b){ switchJournal(b.dataset.jdate); } });
+function journalMarkdown(date){
+  const e=journalAll()[date]||{};
+  return "# 学习日志 · "+date+"\n\n"+QHEADS.map((h,i)=>"## "+(i+1)+". "+h+"\n\n"+((e["q"+i]||"").trim()||"（未填写）")+"\n").join("\n");
+}
+$("#journal-export").onclick=()=>{
+  const date=$("#journal-date").value||todayKey();
+  const blob=new Blob([journalMarkdown(date)],{type:"text/markdown;charset=utf-8"});
+  const a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download="学习日志-"+date+".md"; a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),1000); toast("已导出 Markdown 日志");
+};
+
+/* ---------- GitHub 热门项目与学习清单 ---------- */
+const GH_LANG_COLORS = {Python:"#3572A5",TypeScript:"#3178c6",JavaScript:"#f1e05a",Go:"#00ADD8",Rust:"#dea584","C++":"#f34b7d",C:"#555555",Java:"#b07219","C#":"#178600",HTML:"#e34c26",CSS:"#563d7c",Shell:"#89e051",Ruby:"#701516",Vue:"#41b883",Swift:"#F05138",Kotlin:"#A97BFF",Jupyter:"#DA5B0B"};
+const ghFmt = n => Number(n||0).toLocaleString("en-US");
+let ghTab="daily", ghQuery="", ghLang="", ghSort="rank", ghOpenNote="", ghShowEn=true;
+function ghBookmarks(){ return read("gh_bookmarks", {}); }
+function ghSaveBookmarks(v){ write("gh_bookmarks", v); }
+function ghSavedRepos(){ const bm=ghBookmarks(); return Object.keys(bm).map(k=>bm[k].repo).filter(Boolean); }
+function ghSetTab(t){ ghTab=t; ghOpenNote=""; renderGitHub(); }
+function ghItems(){
+  const bm=ghBookmarks();
+  if(ghTab==="saved"){
+    return Object.keys(bm).filter(k=>bm[k]&&bm[k].saved&&bm[k].repo)
+      .map(k=>Object.assign({},bm[k].repo,{addedAt:bm[k].addedAt||""}))
+      .sort((a,b)=>String(b.addedAt).localeCompare(String(a.addedAt)));
+  }
+  return (GH[ghTab]||[]).slice();
+}
+function ghRenderTabs(){
+  const saved=Object.values(ghBookmarks()).filter(x=>x&&x.saved).length;
+  const tabs=[["daily","日榜 · 今日新增 Star"],["weekly","周榜 · 本周新增 Star"],["saved","我的学习清单 ("+saved+")"]];
+  $("#gh-tabs").innerHTML=tabs.map(([k,label])=>'<button data-gh-tab="'+k+'" class="'+(ghTab===k?"active":"")+'">'+label+'</button>').join("");
+}
+function ghRenderStats(){
+  const bm=ghBookmarks(), vals=Object.values(bm).filter(x=>x&&x.saved);
+  const learned=vals.filter(x=>x.learned).length;
+  const cards=[
+    ["日榜热门",(GH.daily||[]).length,"个项目","按今日新增 Star 排行","#1c7ed6","#e7f5ff"],
+    ["周榜热门",(GH.weekly||[]).length,"个项目","按本周新增 Star 排行","#7048e8","#f3f0ff"],
+    ["我的学习清单",vals.length,"个已收藏",(vals.length-learned)+" 待学 · "+learned+" 已学","#0ca678","#e6f9f2"]
+  ];
+  $("#gh-stats").innerHTML=cards.map(([label,val,unit,foot,color,bg])=>
+    '<div class="kpi"><div class="k-label">'+label+'<span class="k-icon" style="color:'+color+';background:'+bg+'">'+
+    '<svg viewBox="0 0 24 24"><path d="M9 19c-4 1.3-4-2.3-5.5-2.8M15 21v-3.4a3 3 0 0 0-.8-2.3c2.7-.3 5.6-1.4 5.6-6a4.7 4.7 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.4 0C6.1 1.6 5 1.9 5 1.9a4.3 4.3 0 0 0-.1 3.2A4.7 4.7 0 0 0 3.6 8.3c0 4.6 2.9 5.7 5.6 6a3 3 0 0 0-.8 2.3V21"/></svg></span></div>'+
+    '<div class="k-val num">'+val+'<small>'+unit+'</small></div><div class="k-foot">'+foot+'</div></div>').join("");
+}
+function ghRenderLangOptions(){
+  const langs=Array.from(new Set((GH.daily||[]).concat(GH.weekly||[],ghSavedRepos()).map(x=>x.lang).filter(Boolean))).sort();
+  const sel=$("#gh-lang");
+  sel.innerHTML='<option value="">全部语言</option>'+langs.map(l=>'<option value="'+esc(l)+'"'+(ghLang===l?" selected":"")+'>'+esc(l)+'</option>').join("");
+}
+function ghCard(item, idx){
+  const bm=ghBookmarks()[item.full_name]||{};
+  const saved=!!bm.saved, learned=!!bm.learned, note=bm.note||"";
+  const tags=(item.topics||[]).slice(0,5).map(t=>'<span class="gh-tag">'+esc(t)+'</span>').join("");
+  const langColor=GH_LANG_COLORS[item.lang]||"#94a3b8";
+  const home=item.homepage&&/^https?:\/\//i.test(item.homepage)?'<a class="btn sm line" href="'+esc(item.homepage)+'" target="_blank" rel="noopener">项目主页</a>':"";
+  const meta=[item.license?("协议 "+item.license):"",item.pushed_at?("最近更新 "+item.pushed_at):"",item.created_at?("创建于 "+item.created_at):""].filter(Boolean).join(" · ");
+  const gain=item.period_stars?('+'+ghFmt(item.period_stars)):"+—";
+  return '<div class="gh-card'+(saved?" saved":"")+'">'+
+    '<div class="gh-head"><span class="gh-rank'+(idx<3?" top":"")+'">'+(idx+1)+'</span>'+
+    '<img class="gh-avatar" src="'+esc(item.avatar||"")+'" alt="" loading="lazy" onerror="this.style.opacity=0">'+
+    '<div style="min-width:0;flex:1"><div class="gh-title"><a href="'+esc(item.url)+'" target="_blank" rel="noopener">'+esc(item.full_name)+'</a></div>'+
+    '<div class="gh-owner">'+esc(item.owner)+' · GitHub 开源项目</div></div></div>'+
+    '<p class="gh-desc">'+esc(item.desc_cn||item.desc||"暂无项目描述")+'</p>'+
+    (ghShowEn&&item.desc_cn&&item.desc&&item.desc_cn!==item.desc?'<div class="gh-desc-en">EN · '+esc(item.desc)+'</div>':"")+
+    '<div class="gh-metrics"><span class="gh-metric hot">'+esc(item.period_label||"本期新增")+' <b>'+gain+'</b></span>'+
+    '<span class="gh-metric">总 Star <b>'+ghFmt(item.stars)+'</b></span>'+
+    '<span class="gh-metric">Fork <b>'+ghFmt(item.forks)+'</b></span>'+
+    (item.lang?'<span class="gh-metric"><i class="gh-lang-dot" style="background:'+langColor+'"></i><b>'+esc(item.lang)+'</b></span>':'')+'</div>'+
+    (tags?'<div class="gh-tags">'+tags+'</div>':'')+
+    (meta?'<div class="gh-meta-line">'+meta+'</div>':'')+
+    '<div class="gh-actions">'+
+      '<button class="btn sm '+(saved?"ok":"soft")+'" data-gh-save="'+esc(item.full_name)+'">'+(saved?"已在清单":"加入学习清单")+'</button>'+
+      (saved?'<button class="btn sm line" data-gh-learn="'+esc(item.full_name)+'">'+(learned?"已学完":"标记已学")+'</button>'+
+             '<button class="btn sm line" data-gh-note="'+esc(item.full_name)+'">'+(note?"查看笔记":"写笔记")+'</button>':"")+
+      '<a class="btn sm line" href="'+esc(item.url)+'#readme" target="_blank" rel="noopener">读 README</a>'+home+
+    '</div>'+
+    (saved&&ghOpenNote===item.full_name?'<textarea class="input textarea gh-note-box" data-gh-note-input="'+esc(item.full_name)+'" placeholder="记录学习要点、可复用的代码、后续计划…">'+esc(note)+'</textarea>':"")+
+    (saved&&note&&ghOpenNote!==item.full_name?'<div class="word-phrase" style="font-size:12px;white-space:pre-wrap">'+esc(note)+'</div>':"")+
+  '</div>';
+}
+function renderGitHub(){
+  ghRenderTabs(); ghRenderStats(); ghRenderLangOptions();
+  let list=ghItems();
+  const q=ghQuery.trim().toLowerCase();
+  if(q) list=list.filter(x=>[x.full_name,x.desc,x.lang,(x.topics||[]).join(" ")].join(" ").toLowerCase().includes(q));
+  if(ghLang) list=list.filter(x=>x.lang===ghLang);
+  if(ghSort==="period") list.sort((a,b)=>(b.period_stars||0)-(a.period_stars||0));
+  else if(ghSort==="stars") list.sort((a,b)=>(b.stars||0)-(a.stars||0));
+  else if(ghSort==="forks") list.sort((a,b)=>(b.forks||0)-(a.forks||0));
+  else if(ghTab!=="saved") list.sort((a,b)=>(a.rank||99)-(b.rank||99));
+  $("#gh-count").textContent="显示 "+list.length+" 个项目";
+  $("#gh-list").innerHTML=list.length?list.map(ghCard).join(""):'<div class="card muted small">没有符合条件的项目'+(ghTab==="saved"?"，先在日榜或周榜里点「加入学习清单」吧":"，换个关键词或语言试试")+'</div>';
+}
+function renderGhOverview(){
+  const top=(GH.daily||[]).slice().sort((a,b)=>(b.period_stars||0)-(a.period_stars||0)).slice(0,3);
+  $("#ov-github").innerHTML=top.length?top.map((x,i)=>
+    '<div class="gh-ov-row"><span class="ov-rank">'+(i+1)+'</span>'+
+    '<a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.full_name)+'</a>'+
+    '<span class="ov-gain">+'+ghFmt(x.period_stars)+' ★</span></div>').join(""):'<div class="small muted">暂无日榜数据</div>';
+}
+$("#gh-tabs").addEventListener("click", e=>{ const b=e.target.closest("[data-gh-tab]"); if(b) ghSetTab(b.dataset.ghTab); });
+$("#gh-search").addEventListener("input", e=>{ ghQuery=e.target.value; renderGitHub(); });
+$("#gh-lang").addEventListener("change", e=>{ ghLang=e.target.value; renderGitHub(); });
+$("#gh-sort").addEventListener("change", e=>{ ghSort=e.target.value; renderGitHub(); });
+$("#gh-en-toggle").addEventListener("click", ()=>{ ghShowEn=!ghShowEn; $("#gh-en-toggle").textContent=ghShowEn?"隐藏英文原文":"显示英文原文"; renderGitHub(); });
+$("#gh-list").addEventListener("click", e=>{
+  const save=e.target.closest("[data-gh-save]");
+  if(save){
+    const name=save.dataset.ghSave, bm=ghBookmarks();
+    if(bm[name]&&bm[name].saved){ delete bm[name]; ghOpenNote=""; toast("已从学习清单移除"); }
+    else{
+      const item=ghItems().find(x=>x.full_name===name)||(GH.daily||[]).concat(GH.weekly||[]).find(x=>x.full_name===name);
+      bm[name]={saved:true,learned:false,note:"",addedAt:new Date().toISOString(),repo:item};
+      toast("已加入学习清单");
+    }
+    ghSaveBookmarks(bm); renderGitHub(); return;
+  }
+  const learn=e.target.closest("[data-gh-learn]");
+  if(learn){ const name=learn.dataset.ghLearn, bm=ghBookmarks(); if(bm[name]){ bm[name].learned=!bm[name].learned; ghSaveBookmarks(bm); renderGitHub(); toast(bm[name].learned?"已标记学完":"已取消已学标记"); } return; }
+  const note=e.target.closest("[data-gh-note]");
+  if(note){ const name=note.dataset.ghNote; ghOpenNote=ghOpenNote===name?"":name; renderGitHub(); if(ghOpenNote){ const el=$('[data-gh-note-input]'); if(el) el.focus(); } return; }
+});
+$("#gh-list").addEventListener("input", e=>{
+  const ta=e.target.closest("[data-gh-note-input]"); if(!ta) return;
+  const name=ta.dataset.ghNoteInput, bm=ghBookmarks();
+  if(bm[name]){ bm[name].note=ta.value; ghSaveBookmarks(bm); }
+});
+
+/* ---------- 总览与待办 ---------- */
+function todos(){ return read("todos", {}); }
+function renderTodos(){
+  const all=todos(), k=todayKey(), list=all[k]||[];
+  $("#todo-list").innerHTML=list.length?list.map((t,i)=>'<div class="todo-row '+(t.done?"done":"")+'"><input type="checkbox" data-todo="'+i+'" '+(t.done?"checked":"")+'><span>'+esc(t.text)+'</span>'+
+    '<button data-todel="'+i+'" title="删除">×</button></div>').join(""):'<div class="small muted" style="padding:8px 0">暂无待办，写下今天最重要的一件事</div>';
+}
+function addTodo(){ const v=$("#todo-input").value.trim(); if(!v) return; const all=todos(), k=todayKey(); all[k]=all[k]||[]; all[k].push({text:v,done:false}); write("todos",all); $("#todo-input").value=""; renderTodos(); }
+$("#todo-add").onclick=addTodo;
+$("#todo-input").addEventListener("keydown", e=>{ if(e.key==="Enter") addTodo(); });
+$("#todo-list").addEventListener("change", e=>{ const cb=e.target.closest("input[data-todo]"); if(!cb) return;
+  const all=todos(), k=todayKey(); all[k][Number(cb.dataset.todo)].done=cb.checked; write("todos",all); renderTodos(); });
+$("#todo-list").addEventListener("click", e=>{ const b=e.target.closest("button[data-todel]"); if(!b) return;
+  const all=todos(), k=todayKey(); all[k].splice(Number(b.dataset.todel),1); write("todos",all); renderTodos(); });
+
+function renderOverview(){
+  const d=lifeToday(), cups=(d.water||[]).length, m=sleepMin(d.sleep);
+  const doneWords=Object.keys(mastered).filter(k=>mastered[k]).length;
+  const td=todos()[todayKey()]||[], doneTd=td.filter(t=>t.done).length;
+  const kpis=[
+    ["今日喝水",cups,"/ 8 杯","喝水记录","water","#1c7ed6","#e7f5ff"],
+    ["睡眠时长",m?(m/60).toFixed(1):"—",m?"小时":"尚未记录","作息记录","sleep","#0ca678","#e6f9f2"],
+    ["AI 词汇掌握",doneWords,"/ 50 词","今日学习","book","#7048e8","#f3f0ff"],
+    ["AI 资讯",NEWS.length,"条已核验","五大类简报","news","#e8590c","#fff2e8"]
+  ];
+  const icons={
+    water:'<svg viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 10.5A6 6 0 0 1 6 13.5C6 9.5 12 3 12 3z"/></svg>',
+    sleep:'<svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>',
+    book:'<svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21z"/><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/></svg>',
+    news:'<svg viewBox="0 0 24 24"><path d="M4 5h13v14H4z"/><path d="M17 9h3v8h-3"/><path d="M7 9h7M7 13h7"/></svg>'
+  };
+  const gotoMap={water:"life",sleep:"life",book:"english",news:"news"};
+  $("#kpi-grid").innerHTML=kpis.map(([label,val,unit,foot,ic,color,bg])=>
+    '<div class="kpi" style="cursor:pointer" data-goto="'+gotoMap[ic]+'"><div class="k-label">'+label+
+    '<span class="k-icon" style="color:'+color+';background:'+bg+'">'+icons[ic]+'</span></div>'+
+    '<div class="k-val num">'+val+'<small>'+unit+'</small></div><div class="k-foot">'+foot+'</div></div>').join("");
+  const a=weatherAlerts()[0];
+  $("#overview-sub").textContent="今日待办 "+doneTd+"/"+td.length+" · 天气 "+wmoText(weather.current.weather_code)+" "+weather.current.temperature_2m.toFixed(1)+"℃";
+  renderTodos(); renderLife(); renderSkillPlan(); renderGhOverview();
+}
+
+/* ---------- 导出备份 ---------- */
+$("#export-data").onclick=()=>{
+  const data={exportedAt:new Date().toISOString(),life:read("life",{}),todos:read("todos",{}),mastered:read("mastered",{}),journal:read("journal",{}),gh_bookmarks:read("gh_bookmarks",{})};
+  const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json;charset=utf-8"});
+  const a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download="一人公司工作台备份-"+todayKey()+".json"; a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),1000); toast("已导出本机记录备份");
+};
+
+/* ---------- 初始化 ---------- */
+const d=new Date();
+const week=["星期日","星期一","星期二","星期三","星期四","星期五","星期六"][d.getDay()];
+$("#top-date").textContent=todayKey()+" "+week;
+renderNews(); renderWords(); renderWeather(); loadJournal(todayKey()); renderJournalHistory(); renderGitHub(); renderOverview();
+refreshWeather(true);
+if(location.hash && VIEW_TITLES[location.hash.slice(1)]) goto(location.hash.slice(1));
+</script>
+</body>
+</html>
