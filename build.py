@@ -23,6 +23,7 @@ WEATHER_CACHE = os.path.join(ROOT, ".weather-snapshot.json")
 OUTPUT = os.path.join(ROOT, "index.html")
 DEPLOY_OUTPUT = os.path.join(ROOT, "deploy", "index.html")
 GH_DATA = os.path.join(ROOT, "github-trending.json")
+RADIO_DATA = os.path.join(ROOT, "music-stations.json")
 
 BASE_DATE = dt.date(2026, 12, 27)  # 第 1 组（words-50.json）对应日期
 GROUP_COUNT = len(WORDS_FILES)
@@ -165,6 +166,20 @@ def main():
         gh_payload["collectedAt"] or "采集时间未知", len(gh_payload["daily"]), len(gh_payload["weekly"])
     )
 
+    assert os.path.exists(RADIO_DATA), "no music-stations.json found"
+    with open(RADIO_DATA, encoding="utf-8") as f:
+        radio_raw = json.load(f)
+    radio_payload = {
+        "collectedAt": radio_raw.get("collectedAt", ""),
+        "categories": radio_raw.get("categories", []),
+        "stations": radio_raw.get("stations", []),
+    }
+    assert len(radio_payload["stations"]) >= 10, "too few radio stations"
+    radio_meta = "%s · 精选 %d 个音乐电台（%d 个流派）· 来源 Radio Browser 公开目录，均为 HTTPS 直播流" % (
+        radio_payload["collectedAt"] or "采集时间未知",
+        len(radio_payload["stations"]), len(radio_payload["categories"])
+    )
+
     with open(TEMPLATE, encoding="utf-8") as f:
         html_text = f.read()
 
@@ -215,6 +230,9 @@ def main():
     html_text = html_text.replace("__GH_JSON__", dumps(gh_payload))
     html_text = html_text.replace("__GH_META__", html.escape(gh_meta))
     html_text = html_text.replace("__GH_DAILY_COUNT__", str(len(gh_payload["daily"])))
+    html_text = html_text.replace("__RADIO_JSON__", dumps(radio_payload))
+    html_text = html_text.replace("__RADIO_META__", html.escape(radio_meta))
+    html_text = html_text.replace("__RADIO_COUNT__", str(len(radio_payload["stations"])))
 
     assert not re.search(r"__[A-Z_]+__", html_text), "unreplaced placeholder left"
 
@@ -227,6 +245,7 @@ def main():
     print("  date=%s words=%s group=%d/%d" % (args.date, os.path.basename(words_path), group_no, GROUP_COUNT))
     print("  brief=%s (%d news, %d highlights) weather=%s" % (os.path.basename(brief_path), len(news), len(highlights), weather_mode))
     print("  github=%s (daily=%d weekly=%d) %s" % (gh_payload["collectedAt"], len(gh_payload["daily"]), len(gh_payload["weekly"]), gh_raw.get("warnings") or "no warnings"))
+    print("  radio=%s (%d stations, %d categories)" % (radio_payload["collectedAt"], len(radio_payload["stations"]), len(radio_payload["categories"])))
     print("  synced=%s" % DEPLOY_OUTPUT)
 
 

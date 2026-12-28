@@ -35,6 +35,9 @@ def main():
     rc_gh = run("fetch_github.py")
     if rc_gh != 0:
         print("WARN: GitHub collector failed; build.py will keep the last cache", flush=True)
+    rc_radio = run("fetch_radio.py")
+    if rc_radio != 0:
+        print("WARN: radio collector failed; build.py will keep the last cache", flush=True)
     rc_build = run("build.py", "--date", today, "--skip-gh")
     if rc_build != 0:
         print("ERROR: build failed", flush=True)

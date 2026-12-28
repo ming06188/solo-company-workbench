@@ -225,10 +225,40 @@ img,svg{max-width:100%}
 .foot-note{font-size:11px;color:#94a3b8;margin-top:18px;line-height:1.7}
 .hint{background:var(--brand-soft);border:1px solid #dbe4ff;color:#364fc7;border-radius:10px;padding:10px 13px;font-size:12px;line-height:1.7}
 
+.radio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.radio-card{border:1px solid var(--line);border-radius:12px;background:#fff;padding:13px 15px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--shadow);cursor:pointer;transition:.15s}
+.radio-card:hover{border-color:#b9c8ff;transform:translateY(-1px)}
+.radio-card.active{border-color:var(--brand);background:#f7f9ff;box-shadow:0 0 0 2px rgba(59,91,219,.12)}
+.radio-card-head{display:flex;align-items:flex-start;gap:9px}
+.radio-icon{width:34px;height:34px;flex:0 0 34px;border-radius:9px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center}
+.radio-icon svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.8}
+.radio-name{font-size:13.5px;font-weight:700;line-height:1.4;word-break:break-word}
+.radio-orig{font-size:11px;color:#94a3b8;margin-top:2px;line-height:1.4}
+.radio-desc{font-size:11.8px;color:#475569;line-height:1.55}
+.radio-meta{display:flex;gap:5px;flex-wrap:wrap;align-items:center;margin-top:auto}
+.radio-fav{margin-left:auto;border:0;background:none;color:#cbd5e1;font-size:18px;line-height:1;cursor:pointer;padding:2px 4px}
+.radio-fav.on{color:#f59f00}
+.radio-status{font-size:11.5px;color:var(--muted);min-height:18px;margin-bottom:8px}
+.radio-bar{position:sticky;bottom:12px;z-index:20;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 28px rgba(15,23,42,.10);padding:13px 16px;display:flex;align-items:center;gap:13px;flex-wrap:wrap;margin-top:16px}
+.radio-play{width:46px;height:46px;flex:0 0 46px;border-radius:50%;border:0;background:var(--brand);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 4px 12px rgba(59,91,219,.28)}
+.radio-play svg{width:20px;height:20px;fill:currentColor;stroke:none}
+.radio-play:hover{background:#2f4bc4}
+.radio-now{min-width:170px;flex:1 1 210px}
+.radio-now-name{font-size:14px;font-weight:750;line-height:1.35}
+.radio-now-sub{font-size:11.5px;color:var(--muted);margin-top:3px;display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+.radio-eq{display:inline-flex;align-items:flex-end;gap:2px;height:12px}
+.radio-eq i{width:3px;background:var(--ok);border-radius:2px;animation:radioBounce .9s ease-in-out infinite}
+.radio-eq i:nth-child(2){animation-delay:.15s}
+.radio-eq i:nth-child(3){animation-delay:.3s}
+@keyframes radioBounce{0%,100%{height:4px}50%{height:12px}}
+.radio-vol{display:flex;align-items:center;gap:8px;flex:0 0 auto}
+.radio-vol input{width:92px;accent-color:var(--brand)}
+
 @media (max-width:980px){
   .g4{grid-template-columns:repeat(2,minmax(0,1fr))}
   .g3{grid-template-columns:repeat(2,minmax(0,1fr))}
   .g2{grid-template-columns:1fr}
+  .radio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:720px){
   .app{flex-direction:column}
@@ -241,7 +271,9 @@ img,svg{max-width:100%}
   .top-date,.top-weather{display:none}
   .content{padding:16px 14px 40px}
   .g4,.g3{grid-template-columns:1fr}
-  .gh-grid{grid-template-columns:1fr}
+  .gh-grid,.radio-grid{grid-template-columns:1fr}
+  .radio-bar{padding:11px 13px;gap:10px}
+  .radio-vol{display:none}
   .forecast-row{grid-template-columns:74px 1fr 58px 58px;gap:6px}
 }
 </style>
@@ -265,6 +297,7 @@ img,svg{max-width:100%}
       <button data-view="journal"><svg viewBox="0 0 24 24"><path d="M5 4h11l3 3v13H5z"/><path d="M16 4v4h3M8 12h8M8 16h6"/></svg>每日学习日志</button>
       <button data-view="weather"><svg viewBox="0 0 24 24"><circle cx="9" cy="9" r="3.2"/><path d="M9 3v1.5M9 13.5V15M3 9h1.5M13.5 9H15M4.8 4.8l1 1M12.2 12.2l1 1M13.2 4.8l-1 1M5.8 12.2l-1 1"/><path d="M8 19h9a3 3 0 0 0 .4-5.97A4.5 4.5 0 0 0 8.6 14 2.5 2.5 0 0 0 8 19z"/></svg>荔湾天气提醒</button>
       <button data-view="github"><svg viewBox="0 0 24 24"><path d="M9 19c-4 1.3-4-2.3-5.5-2.8M15 21v-3.4a3 3 0 0 0-.8-2.3c2.7-.3 5.6-1.4 5.6-6a4.7 4.7 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.4 0C6.1 1.6 5 1.9 5 1.9a4.3 4.3 0 0 0-.1 3.2A4.7 4.7 0 0 0 3.6 8.3c0 4.6 2.9 5.7 5.6 6a3 3 0 0 0-.8 2.3V21"/></svg>GitHub 热门<span class="badge" id="nav-gh-count">__GH_DAILY_COUNT__</span></button>
+      <button data-view="radio"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.2"/><path d="M7.8 7.8a6 6 0 0 0 0 8.4M16.2 16.2a6 6 0 0 0 0-8.4M4.9 4.9a10 10 0 0 0 0 14.2M19.1 19.1a10 10 0 0 0 0-14.2"/></svg>音乐电台<span class="badge" id="nav-radio-count">__RADIO_COUNT__</span></button>
     </nav>
     <div class="side-foot"><span class="dot"></span>数据仅保存在本机浏览器<br>广州 · 荔湾区 / 一人公司日常</div>
   </aside>
@@ -314,6 +347,11 @@ img,svg{max-width:100%}
               <div class="card-title">GitHub 今日热门<span class="sub">按今日新增 Star</span></div>
               <div id="ov-github"></div>
               <button class="btn sm soft" style="margin-top:10px" data-goto="github">查看日榜 / 周榜与学习清单</button>
+            </div>
+            <div class="card">
+              <div class="card-title">音乐电台速选<span class="sub">工作 / 学习背景音</span></div>
+              <div id="ov-radio"></div>
+              <button class="btn sm soft" style="margin-top:10px" data-goto="radio">打开电台栏目 · 播放</button>
             </div>
             <div class="card">
               <div class="card-title">今日时间轴<span class="sub" id="ov-timeline-count"></span></div>
@@ -514,6 +552,35 @@ img,svg{max-width:100%}
         </div>
         <div class="gh-grid" id="gh-list"></div>
       </section>
+
+      <!-- 音乐电台 -->
+      <section class="view" id="view-radio" hidden>
+        <div class="section-head">
+          <h2>音乐电台</h2>
+          <p>__RADIO_META__</p>
+        </div>
+        <div class="hint" style="margin-bottom:16px">精选音乐类网络电台，涵盖华语、LoFi、爵士、古典、流行与世界音乐，均为可直接播放的 HTTPS 直播流。点击卡片即可收听，支持收藏、最近收听、随机换台与音量调节；收藏记录保存在本机浏览器并纳入导出备份。想按国家/省市检索更多电台、看正在播放曲目或录音，可打开「全球电台 FM 完整版」。</div>
+        <div class="row" style="margin-bottom:12px">
+          <input class="input" id="radio-search" placeholder="搜索电台名、流派、国家或描述" style="max-width:300px">
+          <span class="spacer" style="flex:1"></span>
+          <button class="btn sm line" id="radio-random">随机换台</button>
+          <a class="btn sm soft" href="https://wbapp-ioiqbtqqzq0vvqaamjybcx.app.workbuddy.host/?sharecode=ITWGUFT6A5" target="_blank" rel="noopener">全球电台 FM 完整版 ↗</a>
+        </div>
+        <div class="tabs" id="radio-tabs"></div>
+        <div class="radio-status" id="radio-status"></div>
+        <div class="radio-grid" id="radio-list"></div>
+        <div class="radio-bar">
+          <button class="radio-play" id="radio-play-btn" aria-label="播放或暂停"><svg id="radio-play-icon" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></button>
+          <div class="radio-now">
+            <div class="radio-now-name" id="radio-now-name">尚未选择电台</div>
+            <div class="radio-now-sub" id="radio-now-sub">点击上方任意电台卡片开始收听</div>
+          </div>
+          <div class="radio-vol"><span class="small muted">音量</span><input type="range" id="radio-volume" min="0" max="1" step="0.05" value="0.7"></div>
+          <button class="btn sm line" id="radio-fav-now">☆ 收藏</button>
+          <button class="btn sm line" id="radio-stop">停止</button>
+        </div>
+        <audio id="radio-audio" preload="none"></audio>
+      </section>
     </div>
   </main>
 </div>
@@ -525,6 +592,7 @@ const NEWS = __NEWS_JSON__;
 const NEWS_HIGHLIGHTS = __HIGHLIGHTS_JSON__;
 const WEATHER_SNAPSHOT = __WEATHER_JSON__;
 const GH = __GH_JSON__;
+const RADIO = __RADIO_JSON__;
 
 const OFFICIAL_CHECKIN_URL = "https://checkin-qrcode-tile.app.workbuddy.host/?sharecode=BQO4JDFT5D";
 const PREFIX = "solo_desk_v1_";
@@ -539,7 +607,7 @@ function write(k, v){ try{ localStorage.setItem(PREFIX+k, JSON.stringify(v)); }c
 let toastTimer;
 function toast(msg){ const t=$("#toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(toastTimer); toastTimer=setTimeout(()=>t.classList.remove("show"),2400); }
 
-const VIEW_TITLES = {overview:"今日总览",news:"AI 每日资讯",life:"生活时间记录",english:"每日 AI 英语 50 词",journal:"每日学习日志",weather:"荔湾天气提醒",github:"GitHub 热门"};
+const VIEW_TITLES = {overview:"今日总览",news:"AI 每日资讯",life:"生活时间记录",english:"每日 AI 英语 50 词",journal:"每日学习日志",weather:"荔湾天气提醒",github:"GitHub 热门",radio:"音乐电台"};
 function goto(view){
   if(!VIEW_TITLES[view]) view="overview";
   $$(".view").forEach(el=>el.hidden = el.id !== "view-"+view);
@@ -998,6 +1066,108 @@ $("#todo-list").addEventListener("change", e=>{ const cb=e.target.closest("input
 $("#todo-list").addEventListener("click", e=>{ const b=e.target.closest("button[data-todel]"); if(!b) return;
   const all=todos(), k=todayKey(); all[k].splice(Number(b.dataset.todel),1); write("todos",all); renderTodos(); });
 
+/* ---------- 音乐电台 ---------- */
+const RADIO_STATIONS = RADIO.stations || [];
+const RADIO_CATS = RADIO.categories || [];
+const RADIO_BY_UUID = {};
+RADIO_STATIONS.forEach(s=>{ RADIO_BY_UUID[s.uuid]=s; });
+let radioTab="all", radioQuery="", radioCurrent="", radioPlaying=false, radioStatusMsg="";
+let radioFav = read("radio_fav", {}), radioRecent = read("radio_recent", []);
+const radioAudio = $("#radio-audio");
+const radioPlayIcon = {play:'<path d="M8 5.5v13l11-6.5z"/>', pause:'<path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/>'};
+const radioCatName = k => { const c=RADIO_CATS.find(x=>x.k===k); return c?c.n:k; };
+const radioPlayingMarkup = () => radioPlaying ? '<span class="radio-eq"><i></i><i></i><i></i></span>' : '';
+
+function renderRadioTabs(){
+  const tabs=[{k:"all",n:"全部推荐"},{k:"fav",n:"☆ 我的收藏 ("+Object.keys(radioFav).filter(k=>radioFav[k]).length+")"},{k:"recent",n:"最近收听"}]
+    .concat(RADIO_CATS.map(c=>({k:c.k,n:c.n})));
+  $("#radio-tabs").innerHTML=tabs.map(t=>'<button data-radio-tab="'+t.k+'" class="'+(radioTab===t.k?"active":"")+'">'+esc(t.n)+'</button>').join("");
+}
+function radioFiltered(){
+  let list=RADIO_STATIONS.slice();
+  if(radioTab==="fav") list=list.filter(s=>radioFav[s.uuid]);
+  else if(radioTab==="recent") list=radioRecent.map(u=>RADIO_BY_UUID[u]).filter(Boolean);
+  else if(radioTab!=="all") list=list.filter(s=>s.cat===radioTab);
+  const q=radioQuery.trim().toLowerCase();
+  if(q) list=list.filter(s=>[s.name,s.orig,s.desc,s.country,s.tags,radioCatName(s.cat)].join(" ").toLowerCase().includes(q));
+  return list;
+}
+function renderRadioList(){
+  renderRadioTabs();
+  const list=radioFiltered();
+  $("#radio-status").textContent = radioStatusMsg || ("共 "+list.length+" 个音乐台 · 点击卡片即播，☆ 可收藏");
+  $("#radio-list").innerHTML = list.length ? list.map(s=>{
+    const active=s.uuid===radioCurrent, fav=!!radioFav[s.uuid];
+    return '<div class="radio-card'+(active?" active":"")+'" data-radio-play="'+s.uuid+'">'+
+      '<div class="radio-card-head"><div class="radio-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M7.8 7.8a6 6 0 0 0 0 8.4M16.2 16.2a6 6 0 0 0 0-8.4"/></svg></div>'+
+      '<div style="min-width:0;flex:1"><div class="radio-name">'+esc(s.name)+'</div>'+
+      (s.orig && s.orig!==s.name ? '<div class="radio-orig">'+esc(s.orig)+'</div>' : '')+'</div>'+
+      '<button class="radio-fav'+(fav?" on":"")+'" data-radio-fav="'+s.uuid+'" title="收藏">'+(fav?"★":"☆")+'</button></div>'+
+      '<div class="radio-desc">'+esc(s.desc)+'</div>'+
+      '<div class="radio-meta"><span class="pill blue">'+esc(radioCatName(s.cat))+'</span>'+
+      (s.country?'<span class="pill gray">'+esc(s.country)+'</span>':'')+
+      (s.codec?'<span class="pill gray">'+esc(s.codec)+(s.bitrate?' '+s.bitrate+'k':'')+'</span>':'')+
+      (active&&radioPlaying?'<span class="pill green">正在播放</span>':'')+'</div></div>';
+  }).join("") : '<div class="card"><span class="muted small">这里还没有电台，换个分类或清空搜索试试。</span></div>';
+}
+function renderRadioBar(){
+  const st=RADIO_BY_UUID[radioCurrent];
+  $("#radio-play-icon").innerHTML = radioPlaying ? radioPlayIcon.pause : radioPlayIcon.play;
+  $("#radio-now-name").innerHTML = st ? radioPlayingMarkup()+" "+esc(st.name) : "尚未选择电台";
+  $("#radio-now-sub").textContent = st ? (st.desc+" · "+(st.codec||"")+(st.bitrate?" "+st.bitrate+"k":"")) : "点击上方任意电台卡片开始收听";
+  $("#radio-fav-now").textContent = st && radioFav[st.uuid] ? "★ 已收藏" : "☆ 收藏";
+}
+function toggleRadioFav(uuid){
+  if(!RADIO_BY_UUID[uuid]) return;
+  if(radioFav[uuid]) delete radioFav[uuid]; else radioFav[uuid]=true;
+  write("radio_fav",radioFav); renderRadioBar(); renderRadioList();
+  toast(radioFav[uuid]?"已收藏："+RADIO_BY_UUID[uuid].name:"已取消收藏");
+}
+function playStation(uuid, switchView){
+  const st=RADIO_BY_UUID[uuid]; if(!st) return;
+  if(switchView) goto("radio");
+  const switching=radioCurrent!==uuid;
+  radioCurrent=uuid; radioStatusMsg="";
+  if(switching){
+    radioAudio.pause(); radioAudio.src=st.url; radioAudio.load();
+    radioRecent=[uuid,...radioRecent.filter(x=>x!==uuid)].slice(0,12);
+    write("radio_recent",radioRecent);
+    try{ fetch("https://de1.api.radio-browser.info/json/url/"+uuid,{mode:"no-cors"}).catch(()=>{}); }catch(e){}
+  }
+  radioAudio.volume=parseFloat($("#radio-volume").value||"0.7");
+  const p=radioAudio.play();
+  if(p && typeof p.then==="function"){
+    p.then(()=>{ radioPlaying=true; renderRadioBar(); renderRadioList(); toast("正在播放："+st.name); })
+     .catch(()=>{ radioPlaying=false; radioStatusMsg="播放被浏览器拦截或该电台暂时不可用，请再点一次或换一个台。"; renderRadioBar(); renderRadioList(); toast("播放失败，试试换一个台"); });
+  }
+}
+function renderRadioOverview(){
+  const picks=RADIO_STATIONS.filter(s=>s.cat==="cn"||s.cat==="chill").slice(0,3);
+  $("#ov-radio").innerHTML=picks.map((s,i)=>'<div class="gh-ov-row"><span class="ov-rank">'+(i+1)+'</span><button class="btn sm soft" data-radio-ov="'+s.uuid+'">▶ 播放</button><span style="font-weight:600">'+esc(s.name)+'</span><span class="ov-gain">'+esc(s.codec||"")+'</span></div>').join("");
+}
+radioAudio.addEventListener("playing",()=>{ radioPlaying=true; radioStatusMsg=""; renderRadioBar(); renderRadioList(); });
+radioAudio.addEventListener("pause",()=>{ radioPlaying=false; renderRadioBar(); renderRadioList(); });
+radioAudio.addEventListener("error",()=>{ radioPlaying=false; radioStatusMsg="当前电台暂时无法连接，请换一个台或稍后重试。"; renderRadioBar(); renderRadioList(); });
+$("#radio-volume").value = read("radio_volume", 0.7);
+radioAudio.volume = parseFloat($("#radio-volume").value);
+$("#radio-volume").addEventListener("input", e=>{ radioAudio.volume=parseFloat(e.target.value); write("radio_volume",radioAudio.volume); });
+$("#radio-play-btn").onclick=()=>{
+  if(!radioCurrent){ const first=radioFiltered()[0]||RADIO_STATIONS[0]; if(first) playStation(first.uuid); return; }
+  if(radioPlaying) radioAudio.pause(); else playStation(radioCurrent);
+};
+$("#radio-stop").onclick=()=>{ radioAudio.pause(); radioAudio.removeAttribute("src"); radioAudio.load(); radioCurrent=""; radioPlaying=false; radioStatusMsg=""; renderRadioBar(); renderRadioList(); toast("已停止播放"); };
+$("#radio-fav-now").onclick=()=>{ if(!radioCurrent){ toast("请先选一个电台"); return; } toggleRadioFav(radioCurrent); };
+$("#radio-random").onclick=()=>{ const list=radioFiltered().length?radioFiltered():RADIO_STATIONS; const pick=list[Math.floor(Math.random()*list.length)]; if(pick) playStation(pick.uuid); };
+$("#radio-tabs").addEventListener("click", e=>{ const b=e.target.closest("[data-radio-tab]"); if(b){ radioTab=b.dataset.radioTab; radioStatusMsg=""; renderRadioList(); } });
+$("#radio-search").addEventListener("input", e=>{ radioQuery=e.target.value; radioStatusMsg=""; renderRadioList(); });
+$("#radio-list").addEventListener("click", e=>{
+  const fav=e.target.closest("[data-radio-fav]");
+  if(fav){ e.stopPropagation(); toggleRadioFav(fav.dataset.radioFav); return; }
+  const card=e.target.closest("[data-radio-play]");
+  if(card) playStation(card.dataset.radioPlay);
+});
+$("#ov-radio").addEventListener("click", e=>{ const b=e.target.closest("[data-radio-ov]"); if(b) playStation(b.dataset.radioOv); });
+
 function renderOverview(){
   const d=lifeToday(), cups=(d.water||[]).length, m=sleepMin(d.sleep);
   const doneWords=Object.keys(mastered).filter(k=>mastered[k]).length;
@@ -1021,12 +1191,12 @@ function renderOverview(){
     '<div class="k-val num">'+val+'<small>'+unit+'</small></div><div class="k-foot">'+foot+'</div></div>').join("");
   const a=weatherAlerts()[0];
   $("#overview-sub").textContent="今日待办 "+doneTd+"/"+td.length+" · 天气 "+wmoText(weather.current.weather_code)+" "+weather.current.temperature_2m.toFixed(1)+"℃";
-  renderTodos(); renderLife(); renderSkillPlan(); renderGhOverview();
+  renderTodos(); renderLife(); renderSkillPlan(); renderGhOverview(); renderRadioOverview();
 }
 
 /* ---------- 导出备份 ---------- */
 $("#export-data").onclick=()=>{
-  const data={exportedAt:new Date().toISOString(),life:read("life",{}),todos:read("todos",{}),mastered:read("mastered",{}),journal:read("journal",{}),gh_bookmarks:read("gh_bookmarks",{})};
+  const data={exportedAt:new Date().toISOString(),life:read("life",{}),todos:read("todos",{}),mastered:read("mastered",{}),journal:read("journal",{}),gh_bookmarks:read("gh_bookmarks",{}),radio_fav:read("radio_fav",{}),radio_recent:read("radio_recent",[])};
   const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json;charset=utf-8"});
   const a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download="一人公司工作台备份-"+todayKey()+".json"; a.click();
   setTimeout(()=>URL.revokeObjectURL(a.href),1000); toast("已导出本机记录备份");
@@ -1036,7 +1206,7 @@ $("#export-data").onclick=()=>{
 const d=new Date();
 const week=["星期日","星期一","星期二","星期三","星期四","星期五","星期六"][d.getDay()];
 $("#top-date").textContent=todayKey()+" "+week;
-renderNews(); renderWords(); renderWeather(); loadJournal(todayKey()); renderJournalHistory(); renderGitHub(); renderOverview();
+renderNews(); renderWords(); renderWeather(); loadJournal(todayKey()); renderJournalHistory(); renderGitHub(); renderRadioList(); renderRadioBar(); renderOverview();
 refreshWeather(true);
 if(location.hash && VIEW_TITLES[location.hash.slice(1)]) goto(location.hash.slice(1));
 </script>
