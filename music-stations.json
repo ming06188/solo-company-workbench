@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-28T23:59+08:00",
+  "collectedAt": "2026-12-29T17:52+08:00",
   "source": "Radio Browser 公开目录（https://www.radio-browser.info）",
   "categories": [
     {
@@ -38,11 +38,10 @@
       "tags": "internet radio",
       "homepage": "https://www.fm891.net/",
       "favicon": "https://pic.qtfm.cn/2025/1001/20251001070637.png",
-      "clickcount": 294,
+      "clickcount": 283,
       "cat": "cn",
       "name": "891 线上音乐台 · 高清",
-      "desc": "华语流行与经典歌曲，192k 高清 AAC 流",
-      "ok": true
+      "desc": "华语流行与经典歌曲，192k 高清 AAC 流"
     },
     {
       "uuid": "7078d270-62b8-49c3-a729-ad325d60d29c",
@@ -54,11 +53,10 @@
       "tags": "c-pop,cantonese,chinese pop,cpop,hong kong music,j-pop,japanese music,jpop,k-pop,korean music,kpop,multicultural,pop,taiwanese pop",
       "homepage": "https://www.sbs.com.au/popasia/",
       "favicon": "https://www.sbs.com.au/_next/static/img/language/app-icon_128x128-18ef105.png",
-      "clickcount": 45,
+      "clickcount": 44,
       "cat": "cn",
       "name": "SBS PopAsia",
-      "desc": "澳洲 SBS 亚洲流行：华语、粤语与日韩流行",
-      "ok": true
+      "desc": "澳洲 SBS 亚洲流行：华语、粤语与日韩流行"
     },
     {
       "uuid": "836b2af3-7941-4c02-b5bc-ed28e46cda43",
@@ -70,11 +68,10 @@
       "tags": "classical",
       "homepage": "https://radi.fm/ZhongwenGudianYinyue/",
       "favicon": "https://www.xpand.website/assets/images/Radifm_0600.png",
-      "clickcount": 41,
+      "clickcount": 38,
       "cat": "cn",
       "name": "Radi.fm 中文古典音乐",
-      "desc": "中文古典音乐与民族乐曲",
-      "ok": true
+      "desc": "中文古典音乐与民族乐曲"
     },
     {
       "uuid": "1cd42497-caf3-448c-a322-7023c0f2afe4",
@@ -89,8 +86,7 @@
       "clickcount": 15,
       "cat": "cn",
       "name": "幻想乡电台 Gensokyo Radio",
-      "desc": "中文东方 Project 同人音乐与二次元精选",
-      "ok": true
+      "desc": "中文东方 Project 同人音乐与二次元精选"
     },
     {
       "uuid": "d7fc828c-4305-4fa0-8ca5-2131e26c312f",
@@ -102,11 +98,10 @@
       "tags": "anime radio,denpa,japanese music,jpop",
       "homepage": "https://157.254.194.202/rajio/nanahira-releases/",
       "favicon": "https://cdn.comic.studio/avatars/37112.3f07b3e0a35911883b8180c5658acbe0.png",
-      "clickcount": 80,
+      "clickcount": 75,
       "cat": "cn",
       "name": "Chiafuru 日本音乐台",
-      "desc": "日本 J-Pop 与动画歌曲",
-      "ok": true
+      "desc": "日本 J-Pop 与动画歌曲"
     },
     {
       "uuid": "ba5af88c-6fa9-4f56-990f-c0eaaf7c37ba",
@@ -118,11 +113,10 @@
       "tags": "jpop",
       "homepage": "https://listen.moe/",
       "favicon": "https://listen.moe/favicon.ico",
-      "clickcount": 46,
+      "clickcount": 59,
       "cat": "cn",
       "name": "Listen.Moe J-Pop",
-      "desc": "日本流行音乐 24 小时轮播",
-      "ok": true
+      "desc": "日本流行音乐 24 小时轮播"
     },
     {
       "uuid": "2a81bde3-9c8f-44a7-8674-dd57510040f1",
@@ -134,11 +128,10 @@
       "tags": "acoustic,chill,citypop,indie,k-indie,seoul",
       "homepage": "https://radio.verthi.me/?channel=kr-music",
       "favicon": "https://radio.verthi.me/assets/brand/podcast-kr-music.png",
-      "clickcount": 49,
+      "clickcount": 44,
       "cat": "cn",
       "name": "VERTHI 首尔独立与 City Pop",
-      "desc": "韩国独立音乐与复古 City Pop",
-      "ok": true
+      "desc": "韩国独立音乐与复古 City Pop"
     },
     {
       "uuid": "80e86ed2-df7c-4378-bda7-4ba5e5aae1bb",
@@ -150,11 +143,10 @@
       "tags": "kpop",
       "homepage": "https://092007.xyz/",
       "favicon": "https://092007.xyz/apple-touch-icon.png",
-      "clickcount": 20,
+      "clickcount": 18,
       "cat": "cn",
       "name": "Soshi-Subs K-Pop",
-      "desc": "韩国 K-Pop 精选",
-      "ok": true
+      "desc": "韩国 K-Pop 精选"
     },
     {
       "uuid": "938c6c51-3ad8-4fcf-a344-d40f932ba2a5",
@@ -169,8 +161,7 @@
       "clickcount": 19,
       "cat": "cn",
       "name": "AMC+ 动漫音乐台",
-      "desc": "日本动漫歌曲与 J-Rock",
-      "ok": true
+      "desc": "日本动漫歌曲与 J-Rock"
     },
     {
       "uuid": "e35e3676-58e2-48ba-94bf-e32cc024b7cb",
@@ -182,11 +173,10 @@
       "tags": "ambient,chillwave,citypop,disco,electronic,elevatormusic,futurefunk,japanesedisco,lofi,mallsoft,plunderphonics,retrowave,signalwave,slowed,synthwave,vaporwave",
       "homepage": "https://plaza.one/",
       "favicon": "",
-      "clickcount": 120,
+      "clickcount": 129,
       "cat": "chill",
       "name": "Nightwave Plaza",
-      "desc": "深夜蒸汽波 / Vaporwave 频道",
-      "ok": true
+      "desc": "深夜蒸汽波 / Vaporwave 频道"
     },
     {
       "uuid": "be9dcb42-f365-11e8-a471-52543be04c81",
@@ -198,11 +188,10 @@
       "tags": "ambient,chillout,easy listening,electro",
       "homepage": "http://www.0nradio.com/",
       "favicon": "https://www.0nradio.com/logos/0n-chillout_600x600.jpg",
-      "clickcount": 132,
+      "clickcount": 151,
       "cat": "chill",
       "name": "0N Chillout",
-      "desc": "德国弛放与氛围电子",
-      "ok": true
+      "desc": "德国弛放与氛围电子"
     },
     {
       "uuid": "dfaf9dd9-6705-494d-bf96-ce7fbdbba021",
@@ -214,11 +203,10 @@
       "tags": "chill,chilled",
       "homepage": "https://capitalchill.co.uk/",
       "favicon": "",
-      "clickcount": 27,
+      "clickcount": 22,
       "cat": "chill",
       "name": "Capital Chill",
-      "desc": "英国 Capital 舒缓弛放频道",
-      "ok": true
+      "desc": "英国 Capital 舒缓弛放频道"
     },
     {
       "uuid": "cec943ac-b310-4fad-a958-4392843bd343",
@@ -230,11 +218,10 @@
       "tags": "chillout,deep house,organic house,pop dance",
       "homepage": "https://www.chillout.de/",
       "favicon": "https://www.chillout.de/logos/station-chillout-antenne/apple-touch-icon.png",
-      "clickcount": 27,
+      "clickcount": 32,
       "cat": "chill",
       "name": "Chillout Antenne",
-      "desc": "德国 Chillout 与 Deep House",
-      "ok": true
+      "desc": "德国 Chillout 与 Deep House"
     },
     {
       "uuid": "4ea5195a-7223-4cdd-9e39-5f91206a0681",
@@ -246,11 +233,10 @@
       "tags": "afro house,chillout,deep house,house,lounge,tech house",
       "homepage": "https://ibiza.fm/",
       "favicon": "https://ibiza.fm/img/logo_ibizadotfm_directory.png",
-      "clickcount": 30,
+      "clickcount": 38,
       "cat": "chill",
       "name": "Ibiza.fm",
-      "desc": "伊比萨酒廊、Deep House 与 Lounge",
-      "ok": true
+      "desc": "伊比萨酒廊、Deep House 与 Lounge"
     },
     {
       "uuid": "8754a436-59e9-4393-a51f-7ee0ffb1db42",
@@ -262,11 +248,10 @@
       "tags": "chillout,deep,deep house,lounge",
       "homepage": "https://radiogoose.ru/",
       "favicon": "https://radiogoose.ru/res/logo/deep.png",
-      "clickcount": 38,
+      "clickcount": 42,
       "cat": "chill",
       "name": "Gus Deep House",
-      "desc": "Deep House 与酒廊律动",
-      "ok": true
+      "desc": "Deep House 与酒廊律动"
     },
     {
       "uuid": "7447e2c1-959e-4a33-8d91-8915841ea614",
@@ -278,11 +263,10 @@
       "tags": "chill house,soulful house",
       "homepage": "https://www.radiorecord.ru/",
       "favicon": "https://www.radiorecord.ru/icons/apple-touch-icon.png",
-      "clickcount": 37,
+      "clickcount": 34,
       "cat": "chill",
       "name": "Record Chill House",
-      "desc": "Chill House 与灵魂浩室",
-      "ok": true
+      "desc": "Chill House 与灵魂浩室"
     },
     {
       "uuid": "86468748-3045-4b88-97ef-e6d266c901f5",
@@ -294,11 +278,10 @@
       "tags": "chillout,deep house,jazz,lounge music,organic house,progressive house,relax",
       "homepage": "https://radiosamui.online/",
       "favicon": "",
-      "clickcount": 28,
+      "clickcount": 26,
       "cat": "chill",
       "name": "Samui Online 酒廊",
-      "desc": "泰国苏梅岛 Chillout、Deep House 与酒廊音乐",
-      "ok": true
+      "desc": "泰国苏梅岛 Chillout、Deep House 与酒廊音乐"
     },
     {
       "uuid": "6f2d8af2-4a49-4918-978d-dd95cbea7bea",
@@ -310,11 +293,10 @@
       "tags": "lounge",
       "homepage": "https://deluxemusic.de/",
       "favicon": "https://deluxemusic.de/wp-content/uploads/sites/4/2023/01/DLXM_LOUNGE_LOGO.png",
-      "clickcount": 17,
+      "clickcount": 21,
       "cat": "chill",
       "name": "Deluxe Lounge Radio",
-      "desc": "德国精选酒廊与轻音乐",
-      "ok": true
+      "desc": "德国精选酒廊与轻音乐"
     },
     {
       "uuid": "99a2654f-97ae-45d9-a5c9-60f1ba914192",
@@ -329,8 +311,7 @@
       "clickcount": 37,
       "cat": "chill",
       "name": "Lux FM Chill & Relax",
-      "desc": "舒缓放松与轻电子氛围",
-      "ok": true
+      "desc": "舒缓放松与轻电子氛围"
     },
     {
       "uuid": "439fafd7-b35b-4a6c-b22f-d9e4fbd9dfd4",
@@ -342,11 +323,10 @@
       "tags": "1960s,1970s,1980s,70s disco,black,black music,disco,funk,funky,motown,oldies,p-funk,rare groove,rnb,soul",
       "homepage": "https://funky.radio/",
       "favicon": "",
-      "clickcount": 364,
+      "clickcount": 350,
       "cat": "jazz",
       "name": "FUNKY RADIO",
-      "desc": "60/70 年代放克与灵魂乐精选",
-      "ok": true
+      "desc": "60/70 年代放克与灵魂乐精选"
     },
     {
       "uuid": "42dde628-c031-4090-a586-23c32a73496b",
@@ -358,11 +338,10 @@
       "tags": "jazz",
       "homepage": "https://www.jazzradio.fr/",
       "favicon": "https://www.jazzradio.fr/apple-touch-icon-120x120.png",
-      "clickcount": 183,
+      "clickcount": 206,
       "cat": "jazz",
       "name": "Jazz Radio",
-      "desc": "法国 Jazz Radio 爵士广播",
-      "ok": true
+      "desc": "法国 Jazz Radio 爵士广播"
     },
     {
       "uuid": "1d730b8a-49e2-403d-870c-07b1e27be7fd",
@@ -374,11 +353,10 @@
       "tags": "",
       "homepage": "https://www.jazz24.org/",
       "favicon": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.ugUKdyft-8Fo--PIPAXzGgAAAA%3Fpid%3DApi&f=1&ipt=f09f5c58d86f560fb392db2af56b9af0d7f4c9f2ae3401b90488c35484eba2cb&ipo=images",
-      "clickcount": 142,
+      "clickcount": 134,
       "cat": "jazz",
       "name": "Jazz24",
-      "desc": "美国 24 小时爵士电台",
-      "ok": true
+      "desc": "美国 24 小时爵士电台"
     },
     {
       "uuid": "ac80d266-8184-48bd-b227-4cff08c72886",
@@ -386,15 +364,14 @@
       "country": "GB",
       "url": "https://stream-al.hellorayo.co.uk/jazzhigh.aac?direct=true&aw_0_1st.skey=1602676850",
       "codec": "AAC",
-      "bitrate": 127,
+      "bitrate": 128,
       "tags": "blues,jazz,soul",
       "homepage": "https://www.hellorayo.co.uk/jazz-fm",
       "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1611760753/brand_manager/stations/opvujcfdxb0moorzdjl6.png",
-      "clickcount": 93,
+      "clickcount": 130,
       "cat": "jazz",
       "name": "Jazz FM",
-      "desc": "英国爵士、蓝调与灵魂乐",
-      "ok": true
+      "desc": "英国爵士、蓝调与灵魂乐"
     },
     {
       "uuid": "389011a1-3a96-11e9-9b4e-52543be04c81",
@@ -406,11 +383,10 @@
       "tags": "chillout,easy listening,jazz,smooth,smoothjazz",
       "homepage": "http://www.0nradio.com/",
       "favicon": "https://www.0nradio.com/logos/0n-smooth-jazz_600x600.jpg",
-      "clickcount": 128,
+      "clickcount": 135,
       "cat": "jazz",
       "name": "0N Smooth Jazz",
-      "desc": "德国丝滑爵士与轻松聆听",
-      "ok": true
+      "desc": "德国丝滑爵士与轻松聆听"
     },
     {
       "uuid": "0fa1bfa4-f365-11e8-a471-52543be04c81",
@@ -422,11 +398,10 @@
       "tags": "jazz,smooth jazz,swing",
       "homepage": "http://www.0nradio.com/",
       "favicon": "https://www.0nradio.com/logos/0n-jazz_600x600.jpg",
-      "clickcount": 37,
+      "clickcount": 40,
       "cat": "jazz",
       "name": "0N Jazz",
-      "desc": "德国爵士、摇摆与 Smooth Jazz",
-      "ok": true
+      "desc": "德国爵士、摇摆与 Smooth Jazz"
     },
     {
       "uuid": "de92b7cc-45ef-4437-8c56-4b9558cab937",
@@ -441,8 +416,7 @@
       "clickcount": 48,
       "cat": "jazz",
       "name": "KJazz Bebop Channel",
-      "desc": "美国洛杉矶比波普爵士频道",
-      "ok": true
+      "desc": "美国洛杉矶比波普爵士频道"
     },
     {
       "uuid": "03636116-d1d3-4ef9-86e8-3ce1ef35b9ab",
@@ -454,11 +428,10 @@
       "tags": "bossa,bossa nova,bossanova,jazz,latin,latin jazz",
       "homepage": "https://montecarlo.ru/online/monte-carlo-bossa",
       "favicon": "",
-      "clickcount": 38,
+      "clickcount": 54,
       "cat": "jazz",
       "name": "Monte Carlo Bossa Nova",
-      "desc": "巴西 Bossa Nova 与拉丁爵士",
-      "ok": true
+      "desc": "巴西 Bossa Nova 与拉丁爵士"
     },
     {
       "uuid": "9f61ef81-bf7d-4bc4-8135-3fc8be52dafb",
@@ -470,11 +443,10 @@
       "tags": "1950s,1960s,1970s,classic soul,oldies,soul",
       "homepage": "https://soulradio.uk/",
       "favicon": "",
-      "clickcount": 62,
+      "clickcount": 53,
       "cat": "jazz",
       "name": "Classic Soul Radio",
-      "desc": "英美经典灵魂乐",
-      "ok": true
+      "desc": "英美经典灵魂乐"
     },
     {
       "uuid": "bd1c441c-132a-4d48-a3f3-bdb386f4b09a",
@@ -486,11 +458,10 @@
       "tags": "classical",
       "homepage": "https://www.classicfm.com/",
       "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/bd/a7/bf/bda7bf4f-16e9-6b60-0d87-a39d432b505e/AppIcon-1x_U007emarketing-0-7-0-85-220.png/492x0w.webp",
-      "clickcount": 413,
+      "clickcount": 435,
       "cat": "classical",
       "name": "Classic FM HD",
-      "desc": "英国 Classic FM 高清古典频道",
-      "ok": true
+      "desc": "英国 Classic FM 高清古典频道"
     },
     {
       "uuid": "d18943f2-7c18-4e1d-8cf2-9ce1c5616f86",
@@ -502,11 +473,10 @@
       "tags": "classical music",
       "homepage": "https://www.hellorayo.co.uk/magic-classical",
       "favicon": "",
-      "clickcount": 21,
+      "clickcount": 18,
       "cat": "classical",
       "name": "Magic Classical",
-      "desc": "英国 Magic Classical 经典名曲",
-      "ok": true
+      "desc": "英国 Magic Classical 经典名曲"
     },
     {
       "uuid": "a2bdf19f-b5b8-4ab6-b12b-591d415897d6",
@@ -518,11 +488,10 @@
       "tags": "classical,classical music",
       "homepage": "https://www.king.org/",
       "favicon": "https://dehayf5mhw1h7.cloudfront.net/wp-content/uploads/sites/1108/2019/05/15152826/cropped-favico-192x192.png",
-      "clickcount": 97,
+      "clickcount": 95,
       "cat": "classical",
       "name": "Classical King FM",
-      "desc": "西雅图 Classical King 常青古典频道",
-      "ok": true
+      "desc": "西雅图 Classical King 常青古典频道"
     },
     {
       "uuid": "e847f0b7-4694-4d96-a56a-3bc9543c5705",
@@ -534,11 +503,10 @@
       "tags": "classical",
       "homepage": "https://www.classicfm.com/",
       "favicon": "https://www.radio.de/images/broadcasts/a1/f8/126083/1/c300.png",
-      "clickcount": 53,
+      "clickcount": 52,
       "cat": "classical",
       "name": "Classic FM Essential",
-      "desc": "英国 Classic FM 精选古典名曲",
-      "ok": true
+      "desc": "英国 Classic FM 精选古典名曲"
     },
     {
       "uuid": "1cedf594-9460-47c9-ad66-1c3bda41901b",
@@ -550,11 +518,10 @@
       "tags": "classical",
       "homepage": "https://www.classicfm.com/",
       "favicon": "https://www.classicfm.com/assets_v4r/classic/img/favicon-196x196.png",
-      "clickcount": 43,
+      "clickcount": 40,
       "cat": "classical",
       "name": "Classic FM 游戏音乐",
-      "desc": "经典电子游戏配乐与交响改编",
-      "ok": true
+      "desc": "经典电子游戏配乐与交响改编"
     },
     {
       "uuid": "fb8c37c6-6c5a-4252-9b74-87b868783ca5",
@@ -566,11 +533,10 @@
       "tags": "classical piano,easy,easy listening,easy music,piano,solo piano",
       "homepage": "https://www.yourclassical.org/",
       "favicon": "https://img.apmcdn.org/1c913ad25eb3d0eebfda08e6ee2f3f4034346dad/square/a79a44-20210225-peaceful-piano-webp400.webp",
-      "clickcount": 25,
+      "clickcount": 23,
       "cat": "classical",
       "name": "Peaceful Piano",
-      "desc": "美国古典电台宁静钢琴频道",
-      "ok": true
+      "desc": "美国古典电台宁静钢琴频道"
     },
     {
       "uuid": "f92c89e2-5fbd-41f4-a890-631e63f19163",
@@ -582,11 +548,10 @@
       "tags": "classical,melodic,piano,relaxing",
       "homepage": "https://www.solopianoradio.com/",
       "favicon": "",
-      "clickcount": 23,
+      "clickcount": 20,
       "cat": "classical",
       "name": "Whisperings 独奏钢琴",
-      "desc": "纯钢琴独奏与疗愈旋律",
-      "ok": true
+      "desc": "纯钢琴独奏与疗愈旋律"
     },
     {
       "uuid": "040fa36f-0ddf-4a56-95eb-73af08bd509c",
@@ -598,11 +563,10 @@
       "tags": "classical",
       "homepage": "https://newageradio.gr/",
       "favicon": "https://newageradio.gr/1st_Greek_Classical_FLAC_Radio_2200x2200.png",
-      "clickcount": 26,
+      "clickcount": 16,
       "cat": "classical",
       "name": "Greek Classical 320k",
-      "desc": "希腊古典音乐高清广播",
-      "ok": true
+      "desc": "希腊古典音乐高清广播"
     },
     {
       "uuid": "af0682ee-3a81-40d6-b474-70e3f2ce5468",
@@ -614,11 +578,10 @@
       "tags": "classical,classical music,folk,jazz,opera,public radio,world music",
       "homepage": "https://sverigesradio.se/p2",
       "favicon": "https://www.sverigesradio.se/dist/images/apple-touch-icon-p2.png",
-      "clickcount": 18,
+      "clickcount": 16,
       "cat": "classical",
       "name": "瑞典广播 P2",
-      "desc": "瑞典古典、歌剧与爵士公共广播",
-      "ok": true
+      "desc": "瑞典古典、歌剧与爵士公共广播"
     },
     {
       "uuid": "4ad5bdc7-01e5-47c9-a1f9-751671b4707e",
@@ -630,11 +593,10 @@
       "tags": "capital,capital fm,contemporary hits radio,dab+,entertainment,global radio,london,pop,top hits",
       "homepage": "https://www.capitalfm.com/",
       "favicon": "https://cdn-profiles.tunein.com/s241396/images/logod.jpg",
-      "clickcount": 730,
+      "clickcount": 783,
       "cat": "pop",
       "name": "Capital UK",
-      "desc": "英国 Capital 当代热门流行",
-      "ok": true
+      "desc": "英国 Capital 当代热门流行"
     },
     {
       "uuid": "c6c204d3-3ffd-4e85-b0f9-29bf6de7ddf4",
@@ -646,11 +608,10 @@
       "tags": "1980s",
       "homepage": "https://www.hellorayo.co.uk/absolute-80s",
       "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1717682143/brand_manager/stations/d8fpii0yfv7fimdhxqp1.png",
-      "clickcount": 109,
+      "clickcount": 88,
       "cat": "pop",
       "name": "Absolute Radio 80s",
-      "desc": "英国 80 年代流行与摇滚",
-      "ok": true
+      "desc": "英国 80 年代流行与摇滚"
     },
     {
       "uuid": "141e0cdb-5e31-40ad-955d-2c2c006c30b8",
@@ -662,11 +623,10 @@
       "tags": "1990s,90s pop,90s rock",
       "homepage": "https://www.hellorayo.co.uk/absolute-radio-90s",
       "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1678796943/brand_manager/stations/ptydn13uvtcw7aa0t3cx.png",
-      "clickcount": 29,
+      "clickcount": 22,
       "cat": "pop",
       "name": "Absolute Radio 90s",
-      "desc": "英国 90 年代英伦流行与摇滚",
-      "ok": true
+      "desc": "英国 90 年代英伦流行与摇滚"
     },
     {
       "uuid": "1bfae443-4fa5-45ed-92a5-8aecd6a70756",
@@ -681,8 +641,7 @@
       "clickcount": 108,
       "cat": "pop",
       "name": "Greatest Hits Radio",
-      "desc": "英国经典金曲连播",
-      "ok": true
+      "desc": "英国经典金曲连播"
     },
     {
       "uuid": "9f6625fe-b0a4-4f27-a876-fe53d7460226",
@@ -694,11 +653,10 @@
       "tags": "1980s",
       "homepage": "https://www.magicfm.ro/magic-80s-hits",
       "favicon": "https://api.magicfm.ro/resized/streams/2024/04/19/magic-80s-hits-1e54d0_663a0daa2427fb8374951086d4b03106.jpg?w=120&h=120&c=1",
-      "clickcount": 82,
+      "clickcount": 81,
       "cat": "pop",
       "name": "Magic FM 80s Hits",
-      "desc": "英国 80 年代金曲精选",
-      "ok": true
+      "desc": "英国 80 年代金曲精选"
     },
     {
       "uuid": "52b80cd2-f52a-47b6-b293-9d666489c36e",
@@ -710,11 +668,10 @@
       "tags": "1970s,1980s,70 80 hits,70s disco,classic hits 60s 70a 80s,dance pop,disco,pop,pop dance",
       "homepage": "https://101.ru/radio/user/1785788",
       "favicon": "https://cdn2.101.ru/proxy/vardata/modules/channel/dynamics/personal/178/1785788.jpg?w=300&h=300&pos=center&t=1681310271",
-      "clickcount": 69,
+      "clickcount": 59,
       "cat": "pop",
       "name": "ABBA Radio",
-      "desc": "70/80 年代欧陆流行与迪斯科金曲",
-      "ok": true
+      "desc": "70/80 年代欧陆流行与迪斯科金曲"
     },
     {
       "uuid": "4f11fb5d-ecd1-4808-a5be-fa9342e901a1",
@@ -726,11 +683,10 @@
       "tags": "dance,euro disco,italo disco",
       "homepage": "https://101.ru/radio/channel/161",
       "favicon": "https://radiocenter.pro/files/stations/1478/italo-disco-101-md.webp",
-      "clickcount": 69,
+      "clickcount": 59,
       "cat": "pop",
       "name": "Italo Disco",
-      "desc": "80 年代欧陆 Italo Disco 舞曲",
-      "ok": true
+      "desc": "80 年代欧陆 Italo Disco 舞曲"
     },
     {
       "uuid": "42c0308b-908d-4243-92e5-05d658ecb781",
@@ -742,11 +698,10 @@
       "tags": "afrobeats,alternative,alternative rock,ambient,dj mixes,dj remix,djs,electronic,folk,highlife,hip hop,indie,indie rock,jazz,live sessions,local music,mrcrosby,punk,rock,talk",
       "homepage": "https://www.kexp.org/",
       "favicon": "https://www.kexp.org/static/assets/img/logo-header.svg",
-      "clickcount": 671,
+      "clickcount": 809,
       "cat": "world",
       "name": "KEXP 90.3 FM",
-      "desc": "西雅图独立音乐名台，现场演出与新歌发现",
-      "ok": true
+      "desc": "西雅图独立音乐名台，现场演出与新歌发现"
     },
     {
       "uuid": "1651c32f-55d8-4429-995d-872ea0dcf520",
@@ -758,11 +713,10 @@
       "tags": "electronica,jazz,progressive,underground music,world music",
       "homepage": "https://www.worldwidefm.net/",
       "favicon": "https://scontent-fra5-2.xx.fbcdn.net/v/t39.30808-1/450237294_942043604601681_3306132891557988504_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=109&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=Ur-AWGYdJIEQ7kNvwHfsWWi&_nc_oc=Adn31I1juFGVfOprAsE1UsSz-7_H0ISFLok1gNrhmWqzfmlI6AbPJgNZB15dkduTEq4&_nc_zt=24&_nc_ht=scontent-fra5-2.xx&_nc_gid=60spXN55S49um4k8ceAfcA&oh=00_AfrO3IOBFCxwn4Bqxc2mOFTcigubLSqRjTY1N2cfbWsvxg&oe=696ED4DC",
-      "clickcount": 78,
+      "clickcount": 75,
       "cat": "world",
       "name": "Worldwide FM",
-      "desc": "伦敦全球独立、跨界与爵士精选，320k AAC",
-      "ok": true
+      "desc": "伦敦全球独立、跨界与爵士精选，320k AAC"
     },
     {
       "uuid": "a96f83d1-d225-4eda-91cd-1a99dc230032",
@@ -774,11 +728,10 @@
       "tags": "classical",
       "homepage": "https://www.alemfm.com/",
       "favicon": "https://www.alemfm.com/assets/img/alemfm-apple-touch-icon.png",
-      "clickcount": 505,
+      "clickcount": 537,
       "cat": "world",
       "name": "Alem FM",
-      "desc": "土耳其古典与融合音乐广播",
-      "ok": true
+      "desc": "土耳其古典与融合音乐广播"
     },
     {
       "uuid": "a2eaae1f-2471-49ef-9e9c-0fc303f5c4b7",
@@ -790,11 +743,10 @@
       "tags": "alternative,indie,public radio,rock",
       "homepage": "https://www.thecurrent.org/",
       "favicon": "https://www.thecurrent.org/images/the-current-default-social-image.png",
-      "clickcount": 20,
+      "clickcount": 25,
       "cat": "world",
       "name": "The Current 89.3",
-      "desc": "美国明尼苏达独立音乐与另类摇滚",
-      "ok": true
+      "desc": "美国明尼苏达独立音乐与另类摇滚"
     },
     {
       "uuid": "21a282be-44f4-4b8e-aae9-b4c2041af4a5",
@@ -806,11 +758,10 @@
       "tags": "eclectic,free,internet,non-commercial,world music",
       "homepage": "https://radioparadise.com/",
       "favicon": "https://radioparadise.com/apple-touch-icon.png",
-      "clickcount": 50,
+      "clickcount": 56,
       "cat": "world",
       "name": "Radio Paradise 世界音乐",
-      "desc": "非商业电台精选世界音乐与跨界佳作",
-      "ok": true
+      "desc": "非商业电台精选世界音乐与跨界佳作"
     },
     {
       "uuid": "648b2abd-92a0-11e9-a605-52543be04c81",
@@ -822,11 +773,10 @@
       "tags": "club dance electronic house trance",
       "homepage": "https://dancewave.online/",
       "favicon": "https://dancewave.online/dw_logo.png",
-      "clickcount": 44,
+      "clickcount": 49,
       "cat": "world",
       "name": "Dance Wave!",
-      "desc": "电子舞曲与浩室精选",
-      "ok": true
+      "desc": "电子舞曲与浩室精选"
     }
   ],
   "warnings": []
