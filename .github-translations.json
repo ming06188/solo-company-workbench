@@ -59,5 +59,17 @@
   "cc16873e4c771397fc35d3e8ead00cee": "从零开始打造，追求极致速度。Flectar Mail 提供原生性能、即时启动，并在空闲时占用约 20 MB 的专用内存。",
   "b31ddde2ba6f77a884291fdba6c0d959": "使用知名书籍中的方法解决业务、设计和代码问题。67 项代理技能，其中 14 项为引导式项目，适用于 Claude、ChatGPT、Codex、Gemini、Grok、Cursor、Copilot 和其他 AI 代理。",
   "a145194204dd56029804697c25c7a1a4": "超过4,028项可重复使用的人工智能代理技能，适用于Claude Code、Codex、Cursor和Gemini CLI。AAS Core 新增了本地目录发现、代理所有选择和计划预览功能。CLI、MCP 和插件。",
-  "6ffe7f26f6837a79547a073bf27e816f": "基于已修补的Chromium构建的开源反检测指纹浏览器——为AI代理（Claude、GPT/Codex、Antigravity和MCP）提供隔离的配置文件、代理和本地运行时。"
+  "6ffe7f26f6837a79547a073bf27e816f": "基于已修补的Chromium构建的开源反检测指纹浏览器——为AI代理（Claude、GPT/Codex、Antigravity和MCP）提供隔离的配置文件、代理和本地运行时。",
+  "7b0050f4f506ed41bd0f7da19650f400": "一个触手可及的完整人工智能代理——从前端巫师到 Reddit 社区忍者，从奇思妙想注入者到现实核查员。每个代理都是一位专业专家，具备个性、流程和经过验证的交付成果。",
+  "50bd347fe66fad1ccb828080ebacdc1a": "一款开源的远景SuperAgent框架，具备研究、编码和创作能力。在沙盒、记忆、工具、技能、子代理和消息网关的帮助下，它可以处理不同级别的任务，这些任务可能需要几分钟到几小时的时间。",
+  "af477f51e42e9bf49005a991ddabfe0d": "在任何消费级硬件上运行大型 AI 模型：一键安装，适用于 Windows/Linux/Mac。Strata 推理引擎支持所有英特尔、AMD、Nvidia 和苹果硬件。",
+  "58b926555fa87d69ad372e882bf1cbcb": "适用于 Claude Code 和 AI 代理的营销技能。转化率优化 (CRO)、文案撰写、搜索引擎优化 (SEO)、分析和增长工程。",
+  "e4c83c4c6f36896eb23f04d561db90d3": "NVIDIA Open Computer Agent (NOCA)：一种计算机使用代理和 CLI，用于隔离目标机器上的桌面、浏览器和终端工作流。",
+  "b1f6d72bd875c47766945a17cf803a0b": "Render Anything引擎：告诉您的AI要制作什么。使用 TypeScript、Solid 和 Three.js 创建视频、动态图形、3D 和游戏，并在您自己的 GPU 上渲染。支持 macOS、Linux 和 Windows。",
+  "d66bfb7fddfa51289509de8dcd447b1e": "代理性能优化系统。针对Claude Code、Codex、Opencode、Cursor等工具的技能、直觉、记忆、安全性和研究先行开发。",
+  "198a4e0aceecfcd91f8cb7b7f06c63f0": "与您共同成长的代理商",
+  "3f7484b15223dbf4c691fbb4b1bc2c15": "从任何电脑或手机控制 Claude Code、Codex 等的最佳方式",
+  "2b4dee23d382de98c2e3d0ac56f1b848": "适用于您的编码代理的设计词汇。使用“润色”和“加粗”进行引导，使用“点评”和“审核”进行审阅，在交付之前发现 AI 瑕疵。",
+  "301f735e0c87e124da2af3bfac6bd035": "适用于 Windows、Linux、Hackintosh 和所有 EFI 可引导系统的 UEFI 驱动程序前 NVIDIA GPU 解锁器（SS+rebar+TPC 等）（Rust）：SEC2 清洗器 -> FWSEC/WPR2 -> 签名引导程序 -> 通用任意 PLM 攻击 falcgen 负载。已在大多数 RTX 20、30、40 和 GTX 16 系列上验证。",
+  "e4563b5e40c312e1a4d6fa08b73cd82e": "dsh-purge 社区 · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨/YuJunZhiXue 的 dsh-purge。"
 }

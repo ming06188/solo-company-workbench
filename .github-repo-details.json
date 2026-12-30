@@ -11,10 +11,10 @@
     "homepage": "https://www.horizon1123.top",
     "license": "MIT",
     "created_at": "2026-02-20",
-    "pushed_at": "2026-12-27",
-    "open_issues": 45,
+    "pushed_at": "2026-12-30",
+    "open_issues": 48,
     "archived": false,
-    "_cached_at": "2026-12-27T22:25+08:00"
+    "_cached_at": "2026-12-30T17:42+08:00"
   },
   "0x0funky/agent-sprite-forge": {
     "topics": [
@@ -28,10 +28,10 @@
     "homepage": "",
     "license": "MIT",
     "created_at": "2026-04-23",
-    "pushed_at": "2026-12-27",
+    "pushed_at": "2026-12-29",
     "open_issues": 21,
     "archived": false,
-    "_cached_at": "2026-12-27T22:25+08:00"
+    "_cached_at": "2026-12-30T17:42+08:00"
   },
   "Panniantong/Agent-Reach": {
     "topics": [
@@ -45,10 +45,10 @@
     "homepage": "https://agent-reach.ai",
     "license": "MIT",
     "created_at": "2026-02-24",
-    "pushed_at": "2026-12-24",
-    "open_issues": 278,
+    "pushed_at": "2026-12-28",
+    "open_issues": 323,
     "archived": false,
-    "_cached_at": "2026-12-27T22:25+08:00"
+    "_cached_at": "2026-12-30T17:42+08:00"
   },
   "sergebulaev/linkedin-skills": {
     "topics": [
@@ -62,10 +62,10 @@
     "homepage": "https://cccrafts.ai",
     "license": "MIT",
     "created_at": "2026-04-14",
-    "pushed_at": "2026-12-23",
-    "open_issues": 15,
+    "pushed_at": "2026-12-29",
+    "open_issues": 30,
     "archived": false,
-    "_cached_at": "2026-12-27T22:25+08:00"
+    "_cached_at": "2026-12-30T17:42+08:00"
   },
   "google/or-tools": {
     "topics": [
@@ -78,10 +78,10 @@
     "homepage": "https://developers.google.com/optimization/",
     "license": "Apache-2.0",
     "created_at": "2015-02-21",
-    "pushed_at": "2026-12-24",
-    "open_issues": 141,
+    "pushed_at": "2026-12-30",
+    "open_issues": 159,
     "archived": false,
-    "_cached_at": "2026-12-27T22:25+08:00"
+    "_cached_at": "2026-12-30T17:42+08:00"
   },
   "opendatalab/MinerU": {
     "topics": [
@@ -89,16 +89,16 @@
       "document-analysis",
       "docx",
       "extract-data",
-      "layout-analysis",
-      "ocr"
+      "iwork",
+      "layout-analysis"
     ],
     "homepage": "https://opendatalab.github.io/MinerU/",
     "license": "自定义协议",
     "created_at": "2024-02-29",
-    "pushed_at": "2026-12-27",
-    "open_issues": 12,
+    "pushed_at": "2026-12-30",
+    "open_issues": 11,
     "archived": false,
-    "_cached_at": "2026-12-27T22:25+08:00"
+    "_cached_at": "2026-12-30T17:42+08:00"
   },
   "google-gemini/demolab": {
     "topics": [],
@@ -106,9 +106,9 @@
     "license": "Apache-2.0",
     "created_at": "2026-10-20",
     "pushed_at": "2026-12-24",
-    "open_issues": 13,
+    "open_issues": 14,
     "archived": false,
-    "_cached_at": "2026-12-27T22:25+08:00"
+    "_cached_at": "2026-12-30T17:42+08:00"
   },
   "openai/whisper": {
     "topics": [],
@@ -133,9 +133,9 @@
     "license": "MIT",
     "created_at": "2026-10-13",
     "pushed_at": "2026-12-18",
-    "open_issues": 87,
+    "open_issues": 99,
     "archived": false,
-    "_cached_at": "2026-12-27T22:25+08:00"
+    "_cached_at": "2026-12-30T17:42+08:00"
   },
   "agegr/pi-web": {
     "topics": [],
@@ -159,10 +159,10 @@
     "homepage": "https://lusor.ai",
     "license": "MIT",
     "created_at": "2026-10-01",
-    "pushed_at": "2026-12-27",
-    "open_issues": 15,
+    "pushed_at": "2026-12-30",
+    "open_issues": 13,
     "archived": false,
-    "_cached_at": "2026-12-27T22:25+08:00"
+    "_cached_at": "2026-12-30T17:42+08:00"
   },
   "NVIDIA/warp": {
     "topics": [
@@ -191,10 +191,10 @@
     "homepage": "https://google.github.io/GNM/",
     "license": "Apache-2.0",
     "created_at": "2026-03-23",
-    "pushed_at": "2026-12-21",
-    "open_issues": 78,
+    "pushed_at": "2026-12-29",
+    "open_issues": 88,
     "archived": false,
-    "_cached_at": "2026-12-27T22:26+08:00"
+    "_cached_at": "2026-12-30T17:42+08:00"
   },
   "openhackai/OpenHack": {
     "topics": [
@@ -208,10 +208,10 @@
     "homepage": "https://openhack.com",
     "license": "AGPL-3.0",
     "created_at": "2026-05-23",
-    "pushed_at": "2026-12-27",
-    "open_issues": 98,
+    "pushed_at": "2026-12-28",
+    "open_issues": 110,
     "archived": false,
-    "_cached_at": "2026-12-27T22:26+08:00"
+    "_cached_at": "2026-12-30T17:42+08:00"
   },
   "Leonxlnx/cinetic": {
     "topics": [
@@ -228,7 +228,7 @@
     "pushed_at": "2026-12-26",
     "open_issues": 72,
     "archived": false,
-    "_cached_at": "2026-12-27T22:26+08:00"
+    "_cached_at": "2026-12-30T17:42+08:00"
   },
   "deepseek-ai/3FS": {
     "topics": [
@@ -251,10 +251,10 @@
     "homepage": "https://reverseapi.dev",
     "license": "MIT",
     "created_at": "2025-12-23",
-    "pushed_at": "2026-12-26",
-    "open_issues": 23,
+    "pushed_at": "2026-12-28",
+    "open_issues": 22,
     "archived": false,
-    "_cached_at": "2026-12-27T22:26+08:00"
+    "_cached_at": "2026-12-30T17:42+08:00"
   },
   "fastrepl/anarlog": {
     "topics": [
@@ -268,10 +268,10 @@
     "homepage": "https://anarlog.so",
     "license": "MIT",
     "created_at": "2024-12-09",
-    "pushed_at": "2026-12-27",
-    "open_issues": 31,
+    "pushed_at": "2026-12-30",
+    "open_issues": 58,
     "archived": false,
-    "_cached_at": "2026-12-27T22:26+08:00"
+    "_cached_at": "2026-12-30T17:42+08:00"
   },
   "sickn33/agentic-awesome-skills": {
     "topics": [
@@ -302,10 +302,10 @@
     "homepage": "https://vibetrading.wiki/",
     "license": "MIT",
     "created_at": "2026-04-01",
-    "pushed_at": "2026-12-27",
-    "open_issues": 127,
+    "pushed_at": "2026-12-30",
+    "open_issues": 141,
     "archived": false,
-    "_cached_at": "2026-12-27T22:26+08:00"
+    "_cached_at": "2026-12-30T17:42+08:00"
   },
   "mlflow/mlflow": {
     "topics": [
@@ -337,9 +337,9 @@
     "license": "AGPL-3.0",
     "created_at": "2023-09-24",
     "pushed_at": "2026-12-27",
-    "open_issues": 57,
+    "open_issues": 64,
     "archived": false,
-    "_cached_at": "2026-12-27T22:26+08:00"
+    "_cached_at": "2026-12-30T17:42+08:00"
   },
   "NVIDIA/garak": {
     "topics": [
@@ -386,10 +386,10 @@
     "homepage": "https://argustask.com",
     "license": "AGPL-3.0",
     "created_at": "2026-10-12",
-    "pushed_at": "2026-12-27",
-    "open_issues": 245,
+    "pushed_at": "2026-12-30",
+    "open_issues": 299,
     "archived": false,
-    "_cached_at": "2026-12-27T22:35+08:00"
+    "_cached_at": "2026-12-30T17:42+08:00"
   },
   "Jakubantalik/transitions.dev": {
     "topics": [
@@ -910,5 +910,187 @@
     "open_issues": 7,
     "archived": false,
     "_cached_at": "2026-12-29T17:52+08:00"
+  },
+  "NVIDIA/NOCA": {
+    "topics": [],
+    "homepage": "https://docs.nvidia.com/noca/docs/overview",
+    "license": "Apache-2.0",
+    "created_at": "2026-07-21",
+    "pushed_at": "2026-12-29",
+    "open_issues": 126,
+    "archived": false,
+    "_cached_at": "2026-12-30T17:42+08:00"
+  },
+  "pingdotgg/t3code": {
+    "topics": [
+      "agent-orchestration",
+      "agents",
+      "ai",
+      "chatgpt",
+      "claude",
+      "claude-code"
+    ],
+    "homepage": "https://t3.codes",
+    "license": "MIT",
+    "created_at": "2026-02-08",
+    "pushed_at": "2026-12-30",
+    "open_issues": 3438,
+    "archived": false,
+    "_cached_at": "2026-12-30T17:42+08:00"
+  },
+  "affaan-m/ECC": {
+    "topics": [
+      "ai-agents",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "developer-tools",
+      "llm"
+    ],
+    "homepage": "https://ecc.tools",
+    "license": "MIT",
+    "created_at": "2026-01-18",
+    "pushed_at": "2026-12-30",
+    "open_issues": 335,
+    "archived": false,
+    "_cached_at": "2026-12-30T17:42+08:00"
+  },
+  "Niko1221/Strata": {
+    "topics": [],
+    "homepage": "",
+    "license": "MIT",
+    "created_at": "2026-09-24",
+    "pushed_at": "2026-12-29",
+    "open_issues": 2592,
+    "archived": false,
+    "_cached_at": "2026-12-30T17:42+08:00"
+  },
+  "pbakaus/impeccable": {
+    "topics": [
+      "agent-skills",
+      "ai",
+      "anti-slop",
+      "design",
+      "slop"
+    ],
+    "homepage": "https://impeccable.style",
+    "license": "Apache-2.0",
+    "created_at": "2025-11-16",
+    "pushed_at": "2026-12-29",
+    "open_issues": 79,
+    "archived": false,
+    "_cached_at": "2026-12-30T17:42+08:00"
+  },
+  "physicsdolphin/nv-uefi-unlocker": {
+    "topics": [
+      "ada",
+      "ampere",
+      "gpu-unlock",
+      "linux",
+      "nv-uefi-unlocker",
+      "nvidia-gpu"
+    ],
+    "homepage": "https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html",
+    "license": "GPL-2.0",
+    "created_at": "2026-10-26",
+    "pushed_at": "2026-12-30",
+    "open_issues": 77,
+    "archived": false,
+    "_cached_at": "2026-12-30T17:42+08:00"
+  },
+  "bytedance/deer-flow": {
+    "topics": [
+      "agent",
+      "agentic",
+      "agentic-framework",
+      "agentic-workflow",
+      "ai",
+      "ai-agents"
+    ],
+    "homepage": "https://deerflow.tech",
+    "license": "MIT",
+    "created_at": "2025-05-07",
+    "pushed_at": "2026-12-30",
+    "open_issues": 924,
+    "archived": false,
+    "_cached_at": "2026-12-30T17:42+08:00"
+  },
+  "NousResearch/hermes-agent": {
+    "topics": [
+      "ai",
+      "ai-agent",
+      "ai-agents",
+      "anthropic",
+      "chatgpt",
+      "claude"
+    ],
+    "homepage": "https://hermesagent.com",
+    "license": "自定义协议",
+    "created_at": "2025-07-22",
+    "pushed_at": "2026-12-30",
+    "open_issues": 58150,
+    "archived": false,
+    "_cached_at": "2026-12-30T17:42+08:00"
+  },
+  "coreyhaines31/marketingskills": {
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-seo",
+      "claude",
+      "claude-code",
+      "claude-code-plugin"
+    ],
+    "homepage": "https://marketing-skills.com",
+    "license": "MIT",
+    "created_at": "2026-01-15",
+    "pushed_at": "2026-12-29",
+    "open_issues": 121,
+    "archived": false,
+    "_cached_at": "2026-12-30T17:42+08:00"
+  },
+  "kingcharleslzy-ai/dsh-purge": {
+    "topics": [
+      "agent-tools",
+      "backup",
+      "deepseek",
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin"
+    ],
+    "homepage": "https://github.com/kingcharleslzy-ai/dsh-purge/releases",
+    "license": "MIT",
+    "created_at": "2026-10-16",
+    "pushed_at": "2026-12-30",
+    "open_issues": 57,
+    "archived": false,
+    "_cached_at": "2026-12-30T17:42+08:00"
+  },
+  "msitarzewski/agency-agents": {
+    "topics": [],
+    "homepage": "",
+    "license": "MIT",
+    "created_at": "2025-10-13",
+    "pushed_at": "2026-12-29",
+    "open_issues": 303,
+    "archived": false,
+    "_cached_at": "2026-12-30T17:42+08:00"
+  },
+  "shinyobjectz/raea": {
+    "topics": [
+      "3d",
+      "agent-skills",
+      "ai-agents",
+      "ai-video",
+      "bevy",
+      "claude-code"
+    ],
+    "homepage": "https://renderanything.ai",
+    "license": "自定义协议",
+    "created_at": "2026-10-18",
+    "pushed_at": "2026-12-30",
+    "open_issues": 14,
+    "archived": false,
+    "_cached_at": "2026-12-30T17:42+08:00"
   }
 }
