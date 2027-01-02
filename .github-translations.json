@@ -82,5 +82,22 @@
   "766dc739be461bdbcbaf068415445193": "对任何事物进行逆向工程，重塑一切。从应用程序行为到原生二进制文件，对任何内容进行逆向工程。Discord：https://discord.gg/reatools",
   "ff2a53c3b045029babe29f8d7f27413c": "开源的 CapCut 替代品（带 MCP）。",
   "fbde7384f78238f2b98230539330ea29": "适用于 Windows、Linux、Hackintosh 和所有可从 EFI 启动的系统（Rust）的 UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）：SEC2 清洗器 -> FWSEC/WPR2 -> 签名引导程序 -> 通用任意 PLM 攻击 falcgen 负载。已在大多数 RTX 20、30、40 和 GTX 16 系列上验证。",
-  "2908d33779a82691327e0be88775b148": "每月约 118 亿个免费代币。541 家提供商，其中 78 家提供免费访问。311 个免费模型。一个与OpenAI兼容的端点。智能路由、配额感知备用方案、缓存、令牌压缩、加密密钥。免费且开源（MIT）。可与 Claude Code、Codex、Cursor、Cline 和 Copilot 配合使用。"
+  "2908d33779a82691327e0be88775b148": "每月约 118 亿个免费代币。541 家提供商，其中 78 家提供免费访问。311 个免费模型。一个与OpenAI兼容的端点。智能路由、配额感知备用方案、缓存、令牌压缩、加密密钥。免费且开源（MIT）。可与 Claude Code、Codex、Cursor、Cline 和 Copilot 配合使用。",
+  "199979a8cbe7a637bf7f3a4720812c8b": "制作2D游戏资源的Agent技能：像素画角色、精灵图集、角色动画、瓦片地图、特效以及您可以在浏览器中游玩的完整游戏。一款适用于 Claude Code、Codex、Grok 和 Antigravity 的 AI 精灵生成器，可导出到 Godot、Unity 和 Tiled。",
+  "76712e15bf525dc3458c4e5be476f3f8": "一个开源的单人运营业务指挥中心：通过一个实时仪表板，以 AI 辅助部门（沟通、漏斗、社交、财务、代理和知识图谱）的形式运营一家由一人运营的公司。",
+  "0aa9e79501b8b4d2a04c0c624dae5e04": "适用于 Windows、macOS 和 Linux 的免费开源 IDM 替代品，现也适用于 Android 和 iPhone（测试版）——最多 32 个连接、浏览器集成、视频和 MP3 下载、种子文件、防崩溃断点续传。",
+  "802b4695149c77a285a107822d6f3022": "开源 LLM 知识平台：将原始文档转换为可查询的 RAG、自主推理代理和自我维护的 Wiki。",
+  "ce4a2ceff0f36649c5ff8ec6053ccd64": "在本地运行和训练 LLM 和扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。",
+  "abf28b946830ca9b87bd4a251f070b85": "在思考和行动的同时，看、听和说。",
+  "c5f6a93c19f23951507450b3a5136698": "自托管的自主渗透测试平台，具备可重放的证据包、确定性Go验证器和隔离的沙盒。",
+  "ab6c13a65070d4324fabdc500acb2cbd": "使用 PUT/POST 向您的手机或桌面发送推送通知",
+  "fa781262b5dd54f23c8ec36f68fa2e3d": "Shannon是一款用于Web应用程序和API的AI渗透测试工具。它会分析您的源代码，识别攻击向量，并执行真实的漏洞利用，以便在漏洞进入生产环境之前证明其存在。",
+  "a674b7930fe80897566601b73509fa75": "十六种 Claude Code 技能，可用于制作短视频动画，无需素材：PS2、模拟人生、Roblox、Anthropic、Vox、低多边形、我的世界、Kurzgesagt 等。输入技能名称和您的创意。",
+  "753daf19ae60a922386cf597d22cfd1b": "这是规模最大的开源库，其中包含动画、交互式和可定制的 React 和 Next.js 组件，用于构建出众的 Web 产品和体验。专为人类和 AI 代理打造。",
+  "9b7b3ab4a2d8387bb0203097ab1a2d93": "将任何想法、计划或代码库转化为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。适用于 Claude Code、Codex、Cursor 等的 Agent Skill 和 MCP 服务器。",
+  "296ea91a5e90fb4e39a09be95497bab1": "面向 AI 代理的视频编辑：说出需要更改的内容，一次调用即可在您的计算机上使用 FFmpeg 完成操作并检查文件。字幕、竖屏、去除停顿、音量。适用于 Claude Code、Cursor 和 Codex。无需云，无需 API 密钥。",
+  "f4197a27940bde742c83dab84f142fa8": "真正快速的程序化视频渲染框架",
+  "dbb21f2a7fc3005ce193f030cc2bbb1c": "收录某些奇怪的视频。",
+  "cf1ed12972b84e105fbc9dd61e32eed2": "🕵️‍♂️ 从 3 万个网站上按用户名收集某人的档案",
+  "ba1705569f7652a62e44eba7a63908d0": "🪓用于后台任务、AI 代理和持久工作流的编排引擎"
 }

@@ -11,27 +11,27 @@
     "homepage": "https://www.horizon1123.top",
     "license": "MIT",
     "created_at": "2026-02-20",
-    "pushed_at": "2026-12-30",
-    "open_issues": 48,
+    "pushed_at": "2027-01-02",
+    "open_issues": 7,
     "archived": false,
-    "_cached_at": "2026-12-30T17:42+08:00"
+    "_cached_at": "2027-01-02T17:28+08:00"
   },
   "0x0funky/agent-sprite-forge": {
     "topics": [
+      "2d-game",
       "agent-skills",
       "antigravity",
       "claude-code",
-      "codex",
-      "gemini",
-      "grok"
+      "claude-skills",
+      "codex"
     ],
-    "homepage": "",
+    "homepage": "https://asf.suixu.ai",
     "license": "MIT",
     "created_at": "2026-04-23",
-    "pushed_at": "2026-12-29",
-    "open_issues": 21,
+    "pushed_at": "2027-01-02",
+    "open_issues": 8,
     "archived": false,
-    "_cached_at": "2026-12-30T17:42+08:00"
+    "_cached_at": "2027-01-02T17:28+08:00"
   },
   "Panniantong/Agent-Reach": {
     "topics": [
@@ -46,9 +46,9 @@
     "license": "MIT",
     "created_at": "2026-02-24",
     "pushed_at": "2026-12-28",
-    "open_issues": 323,
+    "open_issues": 343,
     "archived": false,
-    "_cached_at": "2026-12-30T17:42+08:00"
+    "_cached_at": "2027-01-02T17:28+08:00"
   },
   "sergebulaev/linkedin-skills": {
     "topics": [
@@ -63,9 +63,9 @@
     "license": "MIT",
     "created_at": "2026-04-14",
     "pushed_at": "2026-12-29",
-    "open_issues": 30,
+    "open_issues": 34,
     "archived": false,
-    "_cached_at": "2026-12-30T17:42+08:00"
+    "_cached_at": "2027-01-02T17:28+08:00"
   },
   "google/or-tools": {
     "topics": [
@@ -95,10 +95,10 @@
     "homepage": "https://opendatalab.github.io/MinerU/",
     "license": "自定义协议",
     "created_at": "2024-02-29",
-    "pushed_at": "2026-12-30",
-    "open_issues": 11,
+    "pushed_at": "2027-01-02",
+    "open_issues": 17,
     "archived": false,
-    "_cached_at": "2026-12-30T17:42+08:00"
+    "_cached_at": "2027-01-02T17:28+08:00"
   },
   "google-gemini/demolab": {
     "topics": [],
@@ -106,9 +106,9 @@
     "license": "Apache-2.0",
     "created_at": "2026-10-20",
     "pushed_at": "2026-12-24",
-    "open_issues": 14,
+    "open_issues": 17,
     "archived": false,
-    "_cached_at": "2026-12-30T17:42+08:00"
+    "_cached_at": "2027-01-02T17:28+08:00"
   },
   "openai/whisper": {
     "topics": [],
@@ -133,9 +133,9 @@
     "license": "MIT",
     "created_at": "2026-10-13",
     "pushed_at": "2026-12-18",
-    "open_issues": 99,
+    "open_issues": 109,
     "archived": false,
-    "_cached_at": "2026-12-30T17:42+08:00"
+    "_cached_at": "2027-01-02T17:28+08:00"
   },
   "agegr/pi-web": {
     "topics": [],
@@ -226,9 +226,9 @@
     "license": "MIT",
     "created_at": "2026-09-28",
     "pushed_at": "2026-12-26",
-    "open_issues": 72,
+    "open_issues": 75,
     "archived": false,
-    "_cached_at": "2026-12-30T17:42+08:00"
+    "_cached_at": "2027-01-02T17:28+08:00"
   },
   "deepseek-ai/3FS": {
     "topics": [
@@ -251,10 +251,10 @@
     "homepage": "https://reverseapi.dev",
     "license": "MIT",
     "created_at": "2025-12-23",
-    "pushed_at": "2026-12-28",
-    "open_issues": 22,
+    "pushed_at": "2027-01-01",
+    "open_issues": 24,
     "archived": false,
-    "_cached_at": "2026-12-30T17:42+08:00"
+    "_cached_at": "2027-01-02T17:28+08:00"
   },
   "fastrepl/anarlog": {
     "topics": [
@@ -386,10 +386,10 @@
     "homepage": "https://argustask.com",
     "license": "AGPL-3.0",
     "created_at": "2026-10-12",
-    "pushed_at": "2026-12-30",
-    "open_issues": 299,
+    "pushed_at": "2027-01-02",
+    "open_issues": 318,
     "archived": false,
-    "_cached_at": "2026-12-30T17:42+08:00"
+    "_cached_at": "2027-01-02T17:28+08:00"
   },
   "Jakubantalik/transitions.dev": {
     "topics": [
@@ -906,10 +906,10 @@
     "homepage": "https://moltskin.org/zh/",
     "license": "MIT",
     "created_at": "2026-10-25",
-    "pushed_at": "2026-12-29",
-    "open_issues": 7,
+    "pushed_at": "2027-01-02",
+    "open_issues": 15,
     "archived": false,
-    "_cached_at": "2026-12-29T17:52+08:00"
+    "_cached_at": "2027-01-02T17:28+08:00"
   },
   "NVIDIA/NOCA": {
     "topics": [],
@@ -933,10 +933,10 @@
     "homepage": "https://t3.codes",
     "license": "MIT",
     "created_at": "2026-02-08",
-    "pushed_at": "2026-12-30",
-    "open_issues": 3438,
+    "pushed_at": "2027-01-02",
+    "open_issues": 3782,
     "archived": false,
-    "_cached_at": "2026-12-30T17:42+08:00"
+    "_cached_at": "2027-01-02T17:28+08:00"
   },
   "affaan-m/ECC": {
     "topics": [
@@ -950,20 +950,20 @@
     "homepage": "https://ecc.tools",
     "license": "MIT",
     "created_at": "2026-01-18",
-    "pushed_at": "2026-12-30",
-    "open_issues": 335,
+    "pushed_at": "2027-01-02",
+    "open_issues": 358,
     "archived": false,
-    "_cached_at": "2026-12-30T17:42+08:00"
+    "_cached_at": "2027-01-02T17:28+08:00"
   },
   "Niko1221/Strata": {
     "topics": [],
     "homepage": "",
     "license": "MIT",
     "created_at": "2026-09-24",
-    "pushed_at": "2026-12-29",
-    "open_issues": 2592,
+    "pushed_at": "2027-01-01",
+    "open_issues": 1832,
     "archived": false,
-    "_cached_at": "2026-12-30T17:42+08:00"
+    "_cached_at": "2027-01-02T17:28+08:00"
   },
   "pbakaus/impeccable": {
     "topics": [
@@ -976,27 +976,27 @@
     "homepage": "https://impeccable.style",
     "license": "Apache-2.0",
     "created_at": "2025-11-16",
-    "pushed_at": "2026-12-29",
-    "open_issues": 79,
+    "pushed_at": "2027-01-02",
+    "open_issues": 91,
     "archived": false,
-    "_cached_at": "2026-12-30T17:42+08:00"
+    "_cached_at": "2027-01-02T17:28+08:00"
   },
   "physicsdolphin/nv-uefi-unlocker": {
     "topics": [
+      "ad10x",
       "ada",
       "ampere",
-      "gpu-unlock",
-      "linux",
-      "nv-uefi-unlocker",
-      "nvidia-gpu"
+      "ga10x",
+      "gpc",
+      "gpu-unlock"
     ],
     "homepage": "https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html",
     "license": "GPL-2.0",
     "created_at": "2026-10-26",
-    "pushed_at": "2026-12-30",
-    "open_issues": 77,
+    "pushed_at": "2027-01-02",
+    "open_issues": 107,
     "archived": false,
-    "_cached_at": "2026-12-30T17:42+08:00"
+    "_cached_at": "2027-01-02T17:28+08:00"
   },
   "bytedance/deer-flow": {
     "topics": [
@@ -1045,9 +1045,9 @@
     "license": "MIT",
     "created_at": "2026-01-15",
     "pushed_at": "2026-12-29",
-    "open_issues": 121,
+    "open_issues": 144,
     "archived": false,
-    "_cached_at": "2026-12-30T17:42+08:00"
+    "_cached_at": "2027-01-02T17:28+08:00"
   },
   "kingcharleslzy-ai/dsh-purge": {
     "topics": [
@@ -1061,10 +1061,10 @@
     "homepage": "https://github.com/kingcharleslzy-ai/dsh-purge/releases",
     "license": "MIT",
     "created_at": "2026-10-16",
-    "pushed_at": "2026-12-30",
-    "open_issues": 57,
+    "pushed_at": "2027-01-02",
+    "open_issues": 55,
     "archived": false,
-    "_cached_at": "2026-12-30T17:42+08:00"
+    "_cached_at": "2027-01-02T17:28+08:00"
   },
   "msitarzewski/agency-agents": {
     "topics": [],
@@ -1088,10 +1088,10 @@
     "homepage": "https://renderanything.ai",
     "license": "自定义协议",
     "created_at": "2026-10-18",
-    "pushed_at": "2026-12-30",
-    "open_issues": 14,
+    "pushed_at": "2027-01-02",
+    "open_issues": 26,
     "archived": false,
-    "_cached_at": "2026-12-30T17:42+08:00"
+    "_cached_at": "2027-01-02T17:28+08:00"
   },
   "cursor/plugins": {
     "topics": [],
@@ -1224,5 +1224,253 @@
     "open_issues": 464,
     "archived": false,
     "_cached_at": "2026-12-31T17:43+08:00"
+  },
+  "RxinnotRstar/Rxinns-video-museum": {
+    "topics": [
+      "bilibili",
+      "collection",
+      "video"
+    ],
+    "homepage": "",
+    "license": "",
+    "created_at": "2021-05-20",
+    "pushed_at": "2027-01-01",
+    "open_issues": 23,
+    "archived": false,
+    "_cached_at": "2027-01-02T17:28+08:00"
+  },
+  "soxoj/maigret": {
+    "topics": [
+      "cli",
+      "cybersecurity",
+      "identification",
+      "information-gathering",
+      "infosec",
+      "investigation"
+    ],
+    "homepage": "https://maigret.app/gh",
+    "license": "MIT",
+    "created_at": "2020-06-27",
+    "pushed_at": "2027-01-02",
+    "open_issues": 82,
+    "archived": false,
+    "_cached_at": "2027-01-02T17:28+08:00"
+  },
+  "tt-a1i/archify": {
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "architecture-diagram",
+      "claude-code",
+      "claude-skills",
+      "code-analysis"
+    ],
+    "homepage": "https://archify.si",
+    "license": "Apache-2.0",
+    "created_at": "2026-04-15",
+    "pushed_at": "2027-01-01",
+    "open_issues": 365,
+    "archived": false,
+    "_cached_at": "2027-01-02T17:28+08:00"
+  },
+  "KeygraphHQ/shannon": {
+    "topics": [
+      "ai-penetration-testing",
+      "ai-security",
+      "api-security",
+      "appsec",
+      "ci-cd",
+      "cybersecurity"
+    ],
+    "homepage": "https://keygraph.io/",
+    "license": "AGPL-3.0",
+    "created_at": "2025-09-27",
+    "pushed_at": "2026-12-30",
+    "open_issues": 33,
+    "archived": false,
+    "_cached_at": "2027-01-02T17:28+08:00"
+  },
+  "kajisho5/ffmpeg-skill": {
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "audio-processing",
+      "captions",
+      "claude-code",
+      "codex"
+    ],
+    "homepage": "https://kajisho5.github.io/ffmpeg-skill/",
+    "license": "自定义协议",
+    "created_at": "2026-09-03",
+    "pushed_at": "2027-01-02",
+    "open_issues": 18,
+    "archived": false,
+    "_cached_at": "2027-01-02T17:28+08:00"
+  },
+  "DavidHDev/react-bits": {
+    "topics": [
+      "3d",
+      "animations",
+      "component-library",
+      "components",
+      "components-library",
+      "components-react"
+    ],
+    "homepage": "https://reactbits.dev",
+    "license": "自定义协议",
+    "created_at": "2024-08-06",
+    "pushed_at": "2027-01-01",
+    "open_issues": 13,
+    "archived": false,
+    "_cached_at": "2027-01-02T17:28+08:00"
+  },
+  "OpenBMB/MiniCPM-o": {
+    "topics": [
+      "minicpm",
+      "minicpm-o",
+      "minicpm-v",
+      "multi-modal"
+    ],
+    "homepage": "",
+    "license": "Apache-2.0",
+    "created_at": "2024-01-29",
+    "pushed_at": "2026-12-31",
+    "open_issues": 87,
+    "archived": false,
+    "_cached_at": "2027-01-02T17:28+08:00"
+  },
+  "hatchet-dev/hatchet": {
+    "topics": [
+      "concurrency",
+      "dag",
+      "distributed",
+      "distributed-systems",
+      "durable-execution",
+      "event-driven"
+    ],
+    "homepage": "https://hatchet.run",
+    "license": "MIT",
+    "created_at": "2023-12-15",
+    "pushed_at": "2027-01-02",
+    "open_issues": 62,
+    "archived": false,
+    "_cached_at": "2027-01-02T17:28+08:00"
+  },
+  "Tencent/WeKnora": {
+    "topics": [
+      "agent",
+      "agentic",
+      "ai",
+      "chatbot",
+      "dsh-plugin",
+      "embeddings"
+    ],
+    "homepage": "https://weknora.weixin.qq.com",
+    "license": "自定义协议",
+    "created_at": "2025-07-22",
+    "pushed_at": "2027-01-01",
+    "open_issues": 1678,
+    "archived": false,
+    "_cached_at": "2027-01-02T17:28+08:00"
+  },
+  "artemnovitckii/claude-animation-skills": {
+    "topics": [
+      "animation",
+      "claude-code",
+      "claude-skills",
+      "hyperframes",
+      "low-poly",
+      "motion-graphics"
+    ],
+    "homepage": "https://novitckii.com/resources/animation-skills/",
+    "license": "MIT",
+    "created_at": "2026-11-01",
+    "pushed_at": "2026-12-14",
+    "open_issues": 18,
+    "archived": false,
+    "_cached_at": "2027-01-02T17:28+08:00"
+  },
+  "FortoGraphy/prism-download-manager": {
+    "topics": [
+      "android",
+      "bittorrent",
+      "browser-extension",
+      "cross-platform",
+      "download-accelerator",
+      "download-manager"
+    ],
+    "homepage": "https://prismdl.site",
+    "license": "MIT",
+    "created_at": "2026-10-15",
+    "pushed_at": "2027-01-01",
+    "open_issues": 114,
+    "archived": false,
+    "_cached_at": "2027-01-02T17:28+08:00"
+  },
+  "dmtrKovalenko/fframes": {
+    "topics": [
+      "agentic-ai",
+      "motion-graphics",
+      "remotion",
+      "video"
+    ],
+    "homepage": "https://fframes.studio/",
+    "license": "MIT",
+    "created_at": "2021-11-22",
+    "pushed_at": "2027-01-02",
+    "open_issues": 50,
+    "archived": false,
+    "_cached_at": "2027-01-02T17:28+08:00"
+  },
+  "binwiederhier/ntfy": {
+    "topics": [
+      "curl",
+      "notifications",
+      "ntfy",
+      "ntfysh",
+      "pubsub",
+      "push-notifications"
+    ],
+    "homepage": "https://ntfy.sh",
+    "license": "Apache-2.0",
+    "created_at": "2021-10-23",
+    "pushed_at": "2027-01-02",
+    "open_issues": 415,
+    "archived": false,
+    "_cached_at": "2027-01-02T17:28+08:00"
+  },
+  "unslothai/unsloth": {
+    "topics": [
+      "agent",
+      "ai",
+      "chatgpt",
+      "deepseek",
+      "fine-tuning",
+      "gemma"
+    ],
+    "homepage": "https://unsloth.ai",
+    "license": "Apache-2.0",
+    "created_at": "2023-11-29",
+    "pushed_at": "2027-01-02",
+    "open_issues": 1214,
+    "archived": false,
+    "_cached_at": "2027-01-02T17:28+08:00"
+  },
+  "Bennettxai/FounderOS": {
+    "topics": [
+      "ai-agents",
+      "dashboard",
+      "founder-os",
+      "nextjs",
+      "open-source",
+      "operator-os"
+    ],
+    "homepage": "https://founderos.sh",
+    "license": "Apache-2.0",
+    "created_at": "2026-07-07",
+    "pushed_at": "2026-12-28",
+    "open_issues": 26,
+    "archived": false,
+    "_cached_at": "2027-01-02T17:28+08:00"
   }
 }
